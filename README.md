@@ -1,9 +1,10 @@
 # 📘 AI ShabdKosh — एआई शब्दकोश
 
 **English → Hindi dictionary of AI, Machine Learning and Data Science technical terms.**
-A free, open, Streamlit-powered dictionary that translates and explains technical jargon in simple Hindi.
+A free, open, Streamlit-powered dictionary that translates and explains technical jargon in simple Hindi —
+from core ML terms to the working vocabulary of current AI-safety research papers.
 
-> **423 curated terms · 12 categories · Devanagari + roman pronunciation · Hinglish explanations · examples · related terms**
+> **580 curated terms · 13 categories · Devanagari + roman pronunciation · Hinglish explanations · examples · related terms**
 
 ---
 
@@ -63,7 +64,7 @@ docker run -p 8501:8501 ai-shabdkosh
 ai-shabdkosh/
 ├── app.py                    # Streamlit app (all UI + logic)
 ├── data/
-│   └── ai_dictionary.json    # 423 terms — the source of truth
+│   └── ai_dictionary.json    # 580 terms — the source of truth
 ├── requirements.txt
 ├── Dockerfile
 ├── .streamlit/
@@ -79,7 +80,7 @@ ai-shabdkosh/
 
 ```json
 {
-  "meta":    { "title": "AI ShabdKosh", "version": "1.0.0", "sources": [...] },
+  "meta":    { "title": "AI ShabdKosh", "version": "1.2.0", "sources": [...] },
   "categories": { "ml": "Machine Learning (मशीन लर्निंग)", ... },
   "terms": [
     {
@@ -110,6 +111,9 @@ This dictionary was built after reviewing AI terminology references and glossari
 - **openl-translate/ai-dictionary (GitHub)** — common AI terms with pronunciation and definitions.
 - **BuildFastWithAI — AI Terms in Hindi** — Hindi (Devanagari) + Hinglish explanations and office/business context.
 - **NIST AI RMF, ISO/IEC 22989, EU AI Act** terminology — AI safety, risk and governance terms.
+- **AI-safety research literature (arXiv cs.CY / cs.LG, Anthropic, OpenAI, DeepMind, ARC, METR)** — the vocabulary actually used in safety papers: misalignment, reward misspecification, ELK, debate, model organisms, alignment tax, elicitation, uplift, capability thresholds, refusal directions, sparse autoencoders, RLAIF, and more.
+- **Frontier safety policies (RSP / FSF / Preparedness, NIST AI RMF, EU AI Act)** — system cards, threat models, AI audit, AI assurance, compute governance and incident response.
+- **arXiv / ACL / NeurIPS–ICML author guidelines** — research-paper vocabulary: abstract, methodology, ablation study, effect size, statistical significance, preregistration.
 - **CNET / University of North Texas AI glossaries** — plain-language definitions for modern terms (agents, MCP, evals, vibe coding, etc.).
 - **Streamlit docs & deployment guides** — UI/UX best practices and Community Cloud / Docker deployment.
 
