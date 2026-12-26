@@ -10,3 +10,4 @@ venv/
 # local caches
 .cache/
 .local/
+.gitconfig
