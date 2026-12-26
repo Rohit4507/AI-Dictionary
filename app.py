@@ -145,7 +145,8 @@ STR = {
 # Data loading
 # ----------------------------------------------------------------------------
 @st.cache_data(show_spinner=False)
-def load_data(path=str(DATA_FILE)):
+def load_data(path=str(DATA_FILE), mtime: float = 0.0):
+    # mtime is part of the cache key so edits to the JSON show up without a restart
     with open(path, encoding="utf-8") as f:
         raw = json.load(f)
     cats = raw["categories"]
@@ -156,7 +157,7 @@ def load_data(path=str(DATA_FILE)):
     return raw["meta"], cats, terms
 
 
-META, CATS, TERMS = load_data()
+META, CATS, TERMS = load_data(str(DATA_FILE), DATA_FILE.stat().st_mtime)
 ALL_LETTERS = sorted({t["term"][0].upper() for t in TERMS if t["term"] and t["term"][0].isalpha()})
 CAT_OPTIONS = [CATS[k] for k in CATS]
 

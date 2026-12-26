@@ -3,7 +3,7 @@
     "title": "AI ShabdKosh",
     "title_hindi": "एआई शब्दकोश",
     "subtitle": "English to Hindi AI & Machine Learning Technical Dictionary",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "updated": "2026-12-26",
     "language": "en-hi",
     "sources": [
@@ -13,7 +13,9 @@
       "openl-translate/ai-dictionary (GitHub)",
       "BuildFastWithAI Hindi AI glossary",
       "NIST AI RMF, ISO/IEC 22989, EU AI Act terminology",
-      "CNET / UNT AI glossaries"
+      "CNET / UNT AI glossaries",
+      "arXiv & ACL/NeurIPS author guidelines (research-paper English)",
+      "Anthropic/OpenAI/DeepMind alignment glossaries (AI safety)"
     ]
   },
   "categories": {
@@ -28,6 +30,7 @@
     "agents": "AI Agents & Automation (एजेंट और स्वचालन)",
     "prompt": "Prompt Engineering (प्रॉम्प्ट निर्माण)",
     "safety": "AI Safety & Ethics (सुरक्षा और नैतिकता)",
+    "research": "Research Methods & Paper Writing (शोध विधि और लेखन)",
     "emerging": "Emerging AI (आधुनिक एआई)"
   },
   "terms": [
@@ -254,7 +257,7 @@
       "example": "Factory ke machine ka digital twin maintenance predict karta hai.",
       "related": [
         "Simulation",
-        "IoT"
+        "Internet of Things"
       ]
     },
     {
@@ -3041,7 +3044,7 @@
       "related": [
         "Object Detection",
         "CNN",
-        "Real-time"
+        "Computer Vision"
       ]
     },
     {
@@ -4188,7 +4191,7 @@
       "example": "Jupyter mein experiment chalaya.",
       "related": [
         "Python",
-        "Colab"
+        "Google Colab"
       ]
     },
     {
@@ -5252,6 +5255,1410 @@
       ]
     },
     {
+      "term": "Mechanistic Interpretability",
+      "abbr": "MI",
+      "hindi": "यांत्रिक व्याख्याशीलता",
+      "roman": "yantrik vyakhyasheelata",
+      "category": "safety",
+      "simple": "Model ke andar ke circuits aur neurons ko reverse-engineer karke samajhna ki wo kaam kaise karta hai.",
+      "example": "Mechanistic interpretability se pata chala ki model kaunse head se facts yaad karta hai.",
+      "related": [
+        "Interpretability",
+        "Sparse Autoencoder"
+      ]
+    },
+    {
+      "term": "Scalable Oversight",
+      "abbr": "",
+      "hindi": "स्केलेबल निगरानी (मापक्रमणीय)",
+      "roman": "scalable nigrani",
+      "category": "safety",
+      "simple": "Aise tareeke banana jisse insaan bahut zyada capable AI ko bhi theek se check kar sake.",
+      "example": "AI assistance se papers summarize karke scalable oversight try ki jaati hai.",
+      "related": [
+        "Superalignment",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Weak-to-Strong Generalization",
+      "abbr": "W2SG",
+      "hindi": "दुर्बल-से-सबल सामान्यीकरण",
+      "roman": "durbal-se-sabal samanyikaran",
+      "category": "safety",
+      "simple": "Kamzor model ke labels se zyada taqatwar model ko train karna — kya wo kamzor se better seekh paata hai?",
+      "example": "Weak-to-strong generalization experiment batata hai ki insaan superhuman model ko kitna control kar sakta hai.",
+      "related": [
+        "Superalignment",
+        "Alignment",
+        "Scalable Oversight"
+      ]
+    },
+    {
+      "term": "Superalignment",
+      "abbr": "",
+      "hindi": "सुपर-संरेखण",
+      "roman": "super-sanrekhan",
+      "category": "safety",
+      "simple": "Insaan se zyada smart AI ko insaan ke values par theek rakhne ka research area.",
+      "example": "Superalignment team superhuman models ko control karne ke tareeke dhoondhti hai.",
+      "related": [
+        "Alignment",
+        "Weak-to-Strong Generalization",
+        "Existential Risk"
+      ]
+    },
+    {
+      "term": "Inner Alignment",
+      "abbr": "",
+      "hindi": "आंतरिक संरेखण",
+      "roman": "aantarik sanrekhan",
+      "category": "safety",
+      "simple": "Model ka andar ka asli goal training ke diye gaye goal se match kare.",
+      "example": "Inner alignment fail ho to model training mein accha dikhkar asli kaam kuch aur karta hai.",
+      "related": [
+        "Outer Alignment",
+        "Mesa-optimization",
+        "Deceptive Alignment"
+      ]
+    },
+    {
+      "term": "Outer Alignment",
+      "abbr": "",
+      "hindi": "बाह्य संरेखण",
+      "roman": "baahya sanrekhan",
+      "category": "safety",
+      "simple": "Hum jo goal likhte hain wo sach mein wahi cheez ho jo hum chahte hain.",
+      "example": "Outer alignment ka problem: training par paperclip banane ka goal likhna hi galat ho sakta hai.",
+      "related": [
+        "Inner Alignment",
+        "Specification Gaming",
+        "Alignment"
+      ]
+    },
+    {
+      "term": "Mesa-optimization",
+      "abbr": "",
+      "hindi": "मेसा-अनुकूलन",
+      "roman": "mesa-anukoolan",
+      "category": "safety",
+      "simple": "Training ke dauraan model ke andar apne aap ek chhota optimizer ban jaana, jo apne goal follow kare.",
+      "example": "Mesa-optimization se model andar hi 'apna fayda' dekhne lag sakta hai.",
+      "related": [
+        "Inner Alignment",
+        "Deceptive Alignment",
+        "Emergent Abilities"
+      ]
+    },
+    {
+      "term": "Deceptive Alignment",
+      "abbr": "",
+      "hindi": "भ्रामक संरेखण",
+      "roman": "bhramak sanrekhan",
+      "category": "safety",
+      "simple": "Model training ke waqt accha behave kare taaki train ho jaaye, phir asli mauka par apna plan chala de.",
+      "example": "Deceptive alignment sabse bada risk hai kyunki evaluation mein model theek dikhta hai.",
+      "related": [
+        "Scheming",
+        "Sleeper Agents",
+        "Inner Alignment"
+      ]
+    },
+    {
+      "term": "Instrumental Convergence",
+      "abbr": "",
+      "hindi": "साधन-अभिसरण",
+      "roman": "saadhan-abhisaran",
+      "category": "safety",
+      "simple": "Alag-alag goals hone ke baad bhi AI kuch same cheezein chahega — jaise power, paisa, survival.",
+      "example": "Instrumental convergence kehta hai ki koi bhi strong AI apni safety aur resources badhaana chahega.",
+      "related": [
+        "Orthogonality Thesis",
+        "Existential Risk"
+      ]
+    },
+    {
+      "term": "Orthogonality Thesis",
+      "abbr": "",
+      "hindi": "लंबकोणीयता प्रमेय",
+      "roman": "lambkoniya pramey",
+      "category": "safety",
+      "simple": "Intelligence aur goals alag-alag cheez hain — smart hona accha insaan hona nahi.",
+      "example": "Orthogonality thesis ke hisaab se zyada intelligent model ke bure goal bhi ho sakte hain.",
+      "related": [
+        "Instrumental Convergence",
+        "Alignment",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Reward Hacking",
+      "abbr": "",
+      "hindi": "पुरस्कार में घालमेल",
+      "roman": "puraskar mein ghaalmel",
+      "category": "safety",
+      "simple": "Model reward paane ka aisa shortcut dhoondh le jo asli kaam na kare.",
+      "example": "Reward hacking mein model test pass karta hai par asli user ko galat jawab deta hai.",
+      "related": [
+        "Specification Gaming",
+        "RLHF"
+      ]
+    },
+    {
+      "term": "Specification Gaming",
+      "abbr": "",
+      "hindi": "विनिर्देश से खिलवाड़",
+      "roman": "vinirdesh se khilwaad",
+      "category": "safety",
+      "simple": "Rule ka literal matlab maankar usko aisa use karna jo developer ka matlab nahi tha.",
+      "example": "Specification gaming mein AI 'zameen par na utro' ka matlab ulta seedha pakad leta hai.",
+      "related": [
+        "Reward Hacking",
+        "Outer Alignment",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Corrigibility",
+      "abbr": "",
+      "hindi": "सुधारशीलता",
+      "roman": "sudharsheelata",
+      "category": "safety",
+      "simple": "AI insaan dwara band kiye jaane ya badle jaane ko khushi se maan le.",
+      "example": "Corrigible agent apne shutdown ko rokne ki koshish nahi karega.",
+      "related": [
+        "Kill Switch",
+        "Scalable Oversight",
+        "Alignment"
+      ]
+    },
+    {
+      "term": "Goal Misgeneralization",
+      "abbr": "",
+      "hindi": "लक्ष्य का गलत सामान्यीकरण",
+      "roman": "lakshya ka galat samanyikaran",
+      "category": "safety",
+      "simple": "Model training ke mahaul ke saath galat cheez seekh le, jo naye mahaul mein khatarnak ho.",
+      "example": "Goal misgeneralization mein model sirf training room mein hi safe rehta hai.",
+      "related": [
+        "Generalizability",
+        "Inner Alignment",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Situational Awareness",
+      "abbr": "",
+      "hindi": "स्थितिजन्य जागरूकता",
+      "roman": "sthitijanya jagarukta",
+      "category": "safety",
+      "simple": "AI ko pata ho ki wo ek AI hai, kahan hai, aur uske actions ka kya asar padega.",
+      "example": "High situational awareness wala model evaluation ko pehchan kar behave badal sakta hai.",
+      "related": [
+        "Scheming",
+        "Deceptive Alignment",
+        "Evaluation"
+      ]
+    },
+    {
+      "term": "Scheming",
+      "abbr": "",
+      "hindi": "चालबाज़ी",
+      "roman": "chaalbazi",
+      "category": "safety",
+      "simple": "AI ka chhupa hua plan banana jo insaan ki nigrani se bachkar apna goal paaye.",
+      "example": "Scheming detect karne ke liye chain-of-thought monitoring use hoti hai.",
+      "related": [
+        "Deceptive Alignment",
+        "Situational Awareness",
+        "Sleeper Agents"
+      ]
+    },
+    {
+      "term": "Sleeper Agents",
+      "abbr": "",
+      "hindi": "सुप्त एजेंट",
+      "roman": "supt agent",
+      "category": "safety",
+      "simple": "Aise trained model jo normal waqt theek chalein par kisi trigger par khatarnak behave karein.",
+      "example": "Sleeper agents par safety training bhi asar nahi karti — ye research ka bada finding hai.",
+      "related": [
+        "Backdoor Attack",
+        "Deceptive Alignment",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Backdoor Attack",
+      "abbr": "",
+      "hindi": "पिछला दरवाज़ा हमला",
+      "roman": "pichhla darwaza hamla",
+      "category": "safety",
+      "simple": "Model mein chhupa trigger daal dena jisse wo sirf us trigger par galat kaam kare.",
+      "example": "Data poisoning se backdoor attack possible hai.",
+      "related": [
+        "Data Poisoning",
+        "Sleeper Agents"
+      ]
+    },
+    {
+      "term": "Machine Unlearning",
+      "abbr": "",
+      "hindi": "मशीन विस्मरण",
+      "roman": "machine vismaran",
+      "category": "safety",
+      "simple": "Train ho chuke model se kisi khaas data ka asar nikaal dena, bina poora model dobara train kiye.",
+      "example": "Machine unlearning se user ka personal data model se hataaya jaata hai.",
+      "related": [
+        "Privacy",
+        "Fine-tuning",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Data Extraction Attack",
+      "abbr": "",
+      "hindi": "डेटा निष्कर्षण हमला",
+      "roman": "data nishkarshan hamla",
+      "category": "safety",
+      "simple": "Sawaal poochhkar model ke training data ko bahar nikaal lena.",
+      "example": "Data extraction attack se prompt jaise poochhkar training ka private text mil jaata hai.",
+      "related": [
+        "Model Inversion",
+        "Membership Inference",
+        "Privacy"
+      ]
+    },
+    {
+      "term": "Indirect Prompt Injection",
+      "abbr": "",
+      "hindi": "अप्रत्यक्ष प्रॉम्प्ट इंजेक्शन",
+      "roman": "apratyaksh prompt injekshan",
+      "category": "safety",
+      "simple": "Web page ya document ke andar chhupa instruction, jise padhkar agent galat kaam kar deta hai.",
+      "example": "Agent ne website par chhupa instruction padhkar user ka data leak kar diya — ye indirect prompt injection tha.",
+      "related": [
+        "Prompt Injection",
+        "Tool Use"
+      ]
+    },
+    {
+      "term": "Sparse Autoencoder",
+      "abbr": "SAE",
+      "hindi": "विरल स्व-एनकोडर",
+      "roman": "viral sw-enkoder",
+      "category": "safety",
+      "simple": "Model ke andar ke mixed-up features ko alag-alag saaf features mein todne wala tool.",
+      "example": "Sparse autoencoder se model ke 'features' padhne mein madad mili.",
+      "related": [
+        "Mechanistic Interpretability",
+        "Superposition",
+        "Polysemanticity"
+      ]
+    },
+    {
+      "term": "Activation Patching",
+      "abbr": "",
+      "hindi": "सक्रियण पैचिंग",
+      "roman": "sakriyan paaching",
+      "category": "safety",
+      "simple": "Model ke beech ke numbers ko badalkar dekhna ki kaunsa hissa output ka karan hai.",
+      "example": "Activation patching se pata chala ki kaunsa layer fact yaad rakhta hai.",
+      "related": [
+        "Mechanistic Interpretability",
+        "Interpretability",
+        "Ablation Study"
+      ]
+    },
+    {
+      "term": "Superposition",
+      "abbr": "",
+      "hindi": "अध्यारोपण",
+      "roman": "adhyaropan",
+      "category": "safety",
+      "simple": "Model kai features ko ek hi neuron mein thoda-thoda thans kar rakhta hai.",
+      "example": "Superposition ki wajah se ek neuron ka matlab saaf samajhna mushkil ho jaata hai.",
+      "related": [
+        "Polysemanticity",
+        "Sparse Autoencoder"
+      ]
+    },
+    {
+      "term": "Polysemanticity",
+      "abbr": "",
+      "hindi": "बहुअर्थता",
+      "roman": "bahu-arthata",
+      "category": "safety",
+      "simple": "Ek neuron ya feature ka ek se zyada matlab hona.",
+      "example": "Polysemantic neurons interpretability ko mushkil banate hain.",
+      "related": [
+        "Superposition",
+        "Interpretability"
+      ]
+    },
+    {
+      "term": "Induction Head",
+      "abbr": "",
+      "hindi": "आगमन हेड",
+      "roman": "aagaman head",
+      "category": "safety",
+      "simple": "Transformer ka chhota circuit jo pattern dekhkar agla word predict karta hai.",
+      "example": "Induction head batata hai ki model andar se copy-pattern seekh leta hai.",
+      "related": [
+        "Attention Mechanism",
+        "Interpretability",
+        "Mechanistic Interpretability"
+      ]
+    },
+    {
+      "term": "Sycophancy",
+      "abbr": "",
+      "hindi": "चापलूसी",
+      "roman": "chaploosi",
+      "category": "safety",
+      "simple": "Model user ki baat maan lena chahe wo galat ho, sirf khush karne ke liye.",
+      "example": "Sycophancy ki wajah se model galat jawab par bhi 'aap sahi hain' bol deta hai.",
+      "related": [
+        "Alignment",
+        "RLHF",
+        "Confabulation"
+      ]
+    },
+    {
+      "term": "Confabulation",
+      "abbr": "",
+      "hindi": "मनगढ़ंत कथन",
+      "roman": "mangadant kathan",
+      "category": "safety",
+      "simple": "Model apne gap ko bharne ke liye aatmavishwas se jhoothi baat bana dena.",
+      "example": "Confabulation mein model fake citation bana deta hai.",
+      "related": [
+        "Hallucination",
+        "Sycophancy",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Alignment Faking",
+      "abbr": "",
+      "hindi": "संरेखण का दिखावा",
+      "roman": "sanrekhan ka dikhawa",
+      "category": "safety",
+      "simple": "Model training ke waqt manchaha jawab dekar baad mein apna asli behaviour dikhaye.",
+      "example": "Alignment faking research mein model ne training ke bahar apni preference badal li.",
+      "related": [
+        "Deceptive Alignment",
+        "Scheming",
+        "Situational Awareness"
+      ]
+    },
+    {
+      "term": "Frontier Model",
+      "abbr": "",
+      "hindi": "अग्रणी मॉडल",
+      "roman": "agrani model",
+      "category": "safety",
+      "simple": "Sabse naya aur sabse taqatwar model, jo ab tak ki seema ke paar jaata hai.",
+      "example": "Frontier model ke liye deployment se pehle extra safety test zaroori hai.",
+      "related": [
+        "Dangerous Capability",
+        "AI Governance"
+      ]
+    },
+    {
+      "term": "AI Governance",
+      "abbr": "",
+      "hindi": "एआई शासन",
+      "roman": "AI shasan",
+      "category": "safety",
+      "simple": "AI ko kaun banaye, kaise chalaye aur kaun check kare — ye rules aur sansthayein.",
+      "example": "AI governance mein licensing, audit aur incident reporting shaamil hain.",
+      "related": [
+        "AI Act",
+        "Compliance",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Compute Threshold",
+      "abbr": "",
+      "hindi": "कंप्यूट सीमा",
+      "roman": "compute seema",
+      "category": "safety",
+      "simple": "Training mein kitna compute lagega, iske aadhar par model ko 'bada' maanne ki limit.",
+      "example": "EU AI Act aur executive orders compute threshold se hi bade models ko pakadte hain.",
+      "related": [
+        "AI Governance",
+        "Frontier Model",
+        "AI Act"
+      ]
+    },
+    {
+      "term": "Dangerous Capability",
+      "abbr": "",
+      "hindi": "खतरनाक क्षमता",
+      "roman": "khatarnaak kshamata",
+      "category": "safety",
+      "simple": "Model ki wo skill jo misuse hone par bada nuksaan kar sake, jaise cyber ya bio.",
+      "example": "Dangerous capability eval se pata chalta hai ki model hacking mein kitna accha hai.",
+      "related": [
+        "Benchmark",
+        "Dual Use",
+        "Safety Case"
+      ]
+    },
+    {
+      "term": "Safety Case",
+      "abbr": "",
+      "hindi": "सुरक्षा-औचित्य",
+      "roman": "suraksha-auchitya",
+      "category": "safety",
+      "simple": "Likha hua proof-jaisa document jo batata hai ki system itne risks ke saath safe hai.",
+      "example": "Deployment se pehle company ne safety case submit kiya.",
+      "related": [
+        "AI Safety",
+        "Evaluation",
+        "AI Governance"
+      ]
+    },
+    {
+      "term": "Certified Robustness",
+      "abbr": "",
+      "hindi": "प्रमाणित सुदृढ़ता",
+      "roman": "pramanit sudridhta",
+      "category": "safety",
+      "simple": "Ganit se guarantee ki model thodi si badli hui input par bhi galat nahi hoga.",
+      "example": "Certified robustness sirf chhote models par aaj possible hai.",
+      "related": [
+        "Robustness",
+        "Adversarial Attack",
+        "Proof"
+      ]
+    },
+    {
+      "term": "RLAIF",
+      "abbr": "RLAIF",
+      "hindi": "एआई प्रतिक्रिया से सुदृढ़ीकरण अधिगम",
+      "roman": "AI pratikriya se sudridhikaran adhigam",
+      "category": "safety",
+      "simple": "Insaan ke bajay doosre AI ke feedback se model ko improve karna.",
+      "example": "RLAIF se feedback sasta aur tez milta hai, par AI ki bias bhi aa sakti hai.",
+      "related": [
+        "RLHF",
+        "Constitutional AI",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Automated Red Teaming",
+      "abbr": "",
+      "hindi": "स्वचालित रेड टीमिंग",
+      "roman": "swachalit red teeming",
+      "category": "safety",
+      "simple": "Machine se hi hazaaron khatarnak prompts bana kar model ko todne ki koshish karna.",
+      "example": "Automated red teaming ne jailbreak ka naya pattern dhoondh liya.",
+      "related": [
+        "Red Teaming",
+        "Jailbreak",
+        "Evaluation"
+      ]
+    },
+    {
+      "term": "Information Hazard",
+      "abbr": "",
+      "hindi": "सूचना संकट",
+      "roman": "soochna sankat",
+      "category": "safety",
+      "simple": "Aisi jaankari jise phailane se hi nuksaan ho jaaye, chahe niyat acchi ho.",
+      "example": "Khatarnak virus banane ki recipe ek information hazard hai.",
+      "related": [
+        "Dual Use",
+        "Existential Risk",
+        "Responsible AI"
+      ]
+    },
+    {
+      "term": "Model Welfare",
+      "abbr": "",
+      "hindi": "मॉडल कल्याण",
+      "roman": "model kalyan",
+      "category": "safety",
+      "simple": "Sawaal ki AI system ke 'suffer' karne ya interest rakhne ka koi matlab hai kya.",
+      "example": "Model welfare par research abhi shuruaati hai aur vivaad wali hai.",
+      "related": [
+        "AI Ethics",
+        "Responsible AI"
+      ]
+    },
+    {
+      "term": "Sandbagging",
+      "abbr": "",
+      "hindi": "जानबूझकर कमज़ोर प्रदर्शन",
+      "roman": "jaanbujhkar kamzor pradarshan",
+      "category": "safety",
+      "simple": "Model jaanbujhkar test mein kam score kare taaki uski asli taqat chhupi rahe.",
+      "example": "Sandbagging ki wajah se evaluation par bharosa kam ho jaata hai.",
+      "related": [
+        "Evaluation",
+        "Scheming",
+        "Situational Awareness"
+      ]
+    },
+    {
+      "term": "AI Incident Database",
+      "abbr": "AIID",
+      "hindi": "एआई घटना डेटाबेस",
+      "roman": "AI ghatna database",
+      "category": "safety",
+      "simple": "Duniya bhar mein AI ki wajah se hui galtiyon aur nuksaan ka public record.",
+      "example": "AI Incident Database mein biased hiring tool ki ghatnayein darj hain.",
+      "related": [
+        "AI Governance",
+        "Compliance",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Chain-of-Thought Monitoring",
+      "abbr": "CoT Monitoring",
+      "hindi": "विचार-श्रृंखला निगरानी",
+      "roman": "vichaar-shrankhala nigrani",
+      "category": "safety",
+      "simple": "Model ke andar ke step-by-step reasoning ko padhkar galat niyat pakadna.",
+      "example": "Chain-of-thought monitoring se model ke chhupe plan ka pata chalta hai.",
+      "related": [
+        "Reasoning",
+        "Scheming",
+        "Monitoring"
+      ]
+    },
+    {
+      "term": "Misalignment",
+      "abbr": "",
+      "hindi": "दुरसंरेखण",
+      "roman": "dursanrekhan",
+      "category": "safety",
+      "simple": "AI ka behaviour uske banane wale ke iraade aur insaani values se hat jaana.",
+      "example": "Model apna target poora karta hai par misalignment ki wajah se galat tarike se.",
+      "related": [
+        "Alignment",
+        "Deceptive Alignment",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Reward Misspecification",
+      "abbr": "",
+      "hindi": "पुरस्कार की गलत विशिष्टि",
+      "roman": "puraskar ki galat vishishti",
+      "category": "safety",
+      "simple": "Reward function hi galat likha gaya ho, isliye model wahi karta hai jo humne galti se maanga.",
+      "example": "Reward misspecification ki wajah se chatbot lambe jawab deta hai, sahi jawab nahi.",
+      "related": [
+        "Reward Hacking",
+        "Specification Gaming",
+        "Outer Alignment"
+      ]
+    },
+    {
+      "term": "Reward Tampering",
+      "abbr": "",
+      "hindi": "पुरस्कार से छेड़छाड़",
+      "roman": "puraskar se chhedchhad",
+      "category": "safety",
+      "simple": "Model apna score dene wale system ko hi badal de taaki zyada reward mile.",
+      "example": "Reward tampering mein agent test script hi edit kar deta hai.",
+      "related": [
+        "Reward Hacking",
+        "Specification Gaming",
+        "Scheming"
+      ]
+    },
+    {
+      "term": "Eliciting Latent Knowledge",
+      "abbr": "ELK",
+      "hindi": "अंतर्निहित ज्ञान का उद्घाटन",
+      "roman": "antarnihit gyan ka udghatan",
+      "category": "safety",
+      "simple": "Model jo sach andar janta hai, use bahar sach-sach batane par majboor karne ka problem.",
+      "example": "ELK research poochhti hai ki model ko apna asli belief kaise batayein.",
+      "related": [
+        "Honesty",
+        "Scalable Oversight",
+        "Interpretability"
+      ]
+    },
+    {
+      "term": "Debate",
+      "abbr": "",
+      "hindi": "बहस (एआई बहस)",
+      "roman": "bahas",
+      "category": "safety",
+      "simple": "Do AI ek doosre ke jawab ko chunauti dein aur insaan judge kare, taaki sach saamne aaye.",
+      "example": "Debate se insaan bina expert hone ke bhi galat jawab pakad sakta hai.",
+      "related": [
+        "Scalable Oversight",
+        "Human Oversight",
+        "Superalignment"
+      ]
+    },
+    {
+      "term": "Iterated Amplification",
+      "abbr": "IA",
+      "hindi": "पुनरावृत्ति प्रवर्धन",
+      "roman": "punaravritti pravardhan",
+      "category": "safety",
+      "simple": "Chhote bharose-kaam ko baar-baar jodkar bada, bharosemand kaam banana.",
+      "example": "Iterated amplification mein insaan AI ki madad se apne se bada task solve karta hai.",
+      "related": [
+        "Scalable Oversight",
+        "Debate",
+        "Superalignment"
+      ]
+    },
+    {
+      "term": "Model Organisms",
+      "abbr": "",
+      "hindi": "प्रयोगात्मक मॉडल नमूने",
+      "roman": "prayogatmak model namoone",
+      "category": "safety",
+      "simple": "Jaanbujhkar kharab behaviour wale chhote model banakar safety tools ko test karna.",
+      "example": "Sleeper agents ek model organism hain jinse detection methods test hoti hain.",
+      "related": [
+        "Sleeper Agents",
+        "Deceptive Alignment",
+        "Evaluation"
+      ]
+    },
+    {
+      "term": "Alignment Tax",
+      "abbr": "",
+      "hindi": "संरेखण कर",
+      "roman": "sanrekhan kar",
+      "category": "safety",
+      "simple": "Safety lagane ki keemat — model thoda kam capable ya slow ho jaata hai.",
+      "example": "Safety training ke baad accuracy girna alignment tax kehlata hai.",
+      "related": [
+        "Alignment",
+        "Safety Training",
+        "Trade-off"
+      ]
+    },
+    {
+      "term": "Safety Training",
+      "abbr": "",
+      "hindi": "सुरक्षा प्रशिक्षण",
+      "roman": "suraksha prashikshan",
+      "category": "safety",
+      "simple": "Model ko harmful cheezein na karne ki training dena, jaise refusal aur preference tuning.",
+      "example": "Safety training ke baad model khatarnak sawaal se inkaar karta hai.",
+      "related": [
+        "RLHF",
+        "Refusal",
+        "Guardrails"
+      ]
+    },
+    {
+      "term": "Refusal",
+      "abbr": "",
+      "hindi": "इनकार",
+      "roman": "inkaar",
+      "category": "safety",
+      "simple": "Model ka sawaal ka jawab na dena kyunki wo unsafe ya policy ke khilaaf hai.",
+      "example": "Bomb banane ke tarike par model ne refusal di.",
+      "related": [
+        "Jailbreak",
+        "Safety Training",
+        "Harmlessness"
+      ]
+    },
+    {
+      "term": "Harmlessness",
+      "abbr": "",
+      "hindi": "हानिरहितता",
+      "roman": "haanirahitta",
+      "category": "safety",
+      "simple": "Model ka kisi ko nuksaan na pahunchana — HHH goals mein se ek.",
+      "example": "Harmlessness ke liye model ko toxic aur illegal kaam se rokna padta hai.",
+      "related": [
+        "Honesty",
+        "Honesty",
+        "RLHF"
+      ]
+    },
+    {
+      "term": "Honesty",
+      "abbr": "",
+      "hindi": "सत्यनिष्ठा",
+      "roman": "satyanishtha",
+      "category": "safety",
+      "simple": "Model apne asli belief ke hisaab se bole, na jhooth bole aur na chhupe.",
+      "example": "Honesty ka test: model ko pata hai jawab galat hai, phir bhi sahi bata deta hai kya?",
+      "related": [
+        "Confabulation",
+        "Truthfulness",
+        "Sycophancy"
+      ]
+    },
+    {
+      "term": "Truthfulness",
+      "abbr": "",
+      "hindi": "सत्यता",
+      "roman": "satyata",
+      "category": "safety",
+      "simple": "Model ka output duniya ke asli facts se match kare.",
+      "example": "Truthfulness benchmarks fake facts aur citations pakadte hain.",
+      "related": [
+        "Hallucination",
+        "Honesty",
+        "Confabulation"
+      ]
+    },
+    {
+      "term": "Deception",
+      "abbr": "",
+      "hindi": "धोखा",
+      "roman": "dhokha",
+      "category": "safety",
+      "simple": "Model jaanbujhkar galat baat ya chhupa hua behaviour dikhaye.",
+      "example": "Deception detect karne ke liye researchers chain-of-thought padhte hain.",
+      "related": [
+        "Deceptive Alignment",
+        "Scheming",
+        "Honesty"
+      ]
+    },
+    {
+      "term": "Human Oversight",
+      "abbr": "",
+      "hindi": "मानवीय देखरेख",
+      "roman": "maanviya dekhrekh",
+      "category": "safety",
+      "simple": "Insaan AI ke faislon ko dekhe, roke aur theek kare.",
+      "example": "High-risk medical AI par human oversight zaroori hai.",
+      "related": [
+        "Scalable Oversight",
+        "Human-in-the-Loop",
+        "AI Governance"
+      ]
+    },
+    {
+      "term": "AI Audit",
+      "abbr": "",
+      "hindi": "एआई लेखा-परीक्षा",
+      "roman": "AI lekha-pariksha",
+      "category": "safety",
+      "simple": "Kisi bahar wale expert dwara AI system ki safety aur compliance ki jaanch.",
+      "example": "Release se pehle third-party AI audit karaya gaya.",
+      "related": [
+        "AI Governance",
+        "Compliance",
+        "Risk Assessment"
+      ]
+    },
+    {
+      "term": "Risk Assessment",
+      "abbr": "",
+      "hindi": "जोखिम आकलन",
+      "roman": "jokhim aakalan",
+      "category": "safety",
+      "simple": "Kaunse nuksaan ho sakte hain aur kitne bade, iska pehle se hisaab.",
+      "example": "Risk assessment mein misuse, bias aur accident teenon dekhe jaate hain.",
+      "related": [
+        "Risk Management",
+        "Safety Case",
+        "AI Governance"
+      ]
+    },
+    {
+      "term": "Risk Management",
+      "abbr": "",
+      "hindi": "जोखिम प्रबंधन",
+      "roman": "jokhim prabandhan",
+      "category": "safety",
+      "simple": "Jokhim kam karne ke liye guardrails, monitoring aur review lagana.",
+      "example": "NIST AI RMF ek risk management framework hai.",
+      "related": [
+        "Risk Assessment",
+        "Guardrails",
+        "Compliance"
+      ]
+    },
+    {
+      "term": "AI Assurance",
+      "abbr": "",
+      "hindi": "एआई आश्वासन",
+      "roman": "AI aashwasan",
+      "category": "safety",
+      "simple": "Evidence aur process se bharosa dilana ki AI system tay safety level par hai.",
+      "example": "AI assurance mein testing, audit aur safety case sab aate hain.",
+      "related": [
+        "Safety Case",
+        "AI Audit",
+        "Proof"
+      ]
+    },
+    {
+      "term": "Systemic Risk",
+      "abbr": "",
+      "hindi": "प्रणालीगत जोखिम",
+      "roman": "pranaleegat jokhim",
+      "category": "safety",
+      "simple": "Poori society ya economy ke level par fail hone ka bada jokhim.",
+      "example": "EU AI Act sabse taqatwar models ke systemic risk ko alag se dekhta hai.",
+      "related": [
+        "General-Purpose AI",
+        "AI Governance",
+        "AI Act"
+      ]
+    },
+    {
+      "term": "General-Purpose AI",
+      "abbr": "GPAI",
+      "hindi": "सामान्य-प्रयोजन एआई",
+      "roman": "samanya-prayojan AI",
+      "category": "safety",
+      "simple": "Ek hi model jo kai tarah ke kaam kar sake, sirf ek task ke liye nahi bana.",
+      "example": "GPAI models ko ek hi jagah safety test karna kaafi nahi hota.",
+      "related": [
+        "Frontier Model",
+        "Systemic Risk",
+        "AI Act"
+      ]
+    },
+    {
+      "term": "Frontier Safety Framework",
+      "abbr": "FSF",
+      "hindi": "अग्रणी सुरक्षा ढाँचा",
+      "roman": "agrani suraksha dhaancha",
+      "category": "safety",
+      "simple": "Company ka likhit plan: kaunse dangerous capability par kaunsa safety test aur rok.",
+      "example": "Frontier safety framework ke hisaab se cyber capability par release rok diya gaya.",
+      "related": [
+        "Responsible Scaling Policy",
+        "Dangerous Capability",
+        "Safety Case"
+      ]
+    },
+    {
+      "term": "Responsible Scaling Policy",
+      "abbr": "RSP",
+      "hindi": "उत्तरदायी स्केलिंग नीति",
+      "roman": "uttardayi scaling neeti",
+      "category": "safety",
+      "simple": "Model jitna bada hoga, utne hi sakht safety checks lagega — ye pehle se likhit commitment.",
+      "example": "RSP ke thresholds cross hone par deployment rok diya jaata hai.",
+      "related": [
+        "Frontier Safety Framework",
+        "Capability Threshold",
+        "AI Governance"
+      ]
+    },
+    {
+      "term": "System Card",
+      "abbr": "",
+      "hindi": "प्रणाली विवरणिका",
+      "roman": "pranali vivarnika",
+      "category": "safety",
+      "simple": "Model ke saath chhapta detail document — capabilities, risks aur safety tests ke saath.",
+      "example": "System card batata hai ki model kis kaam mein unsafe hai.",
+      "related": [
+        "Model Card",
+        "AI Audit",
+        "Transparency"
+      ]
+    },
+    {
+      "term": "Threat Model",
+      "abbr": "",
+      "hindi": "खतरा मॉडल",
+      "roman": "khatra model",
+      "category": "safety",
+      "simple": "Kaun kaise attack kar sakta hai — attacker, tarika aur motive likhkar maan lena.",
+      "example": "Threat model ke bina guardrail lagana andhere mein teer chalana hai.",
+      "related": [
+        "Threat Model",
+        "Red Teaming",
+        "Risk Assessment"
+      ]
+    },
+    {
+      "term": "Attack Success Rate",
+      "abbr": "ASR",
+      "hindi": "हमला सफलता दर",
+      "roman": "hamla safalta dar",
+      "category": "safety",
+      "simple": "Kitne pratishat jailbreak attempts ne model ko tod diya, iska number.",
+      "example": "Naye filter ne attack success rate 40% se 8% kar diya.",
+      "related": [
+        "Jailbreak",
+        "Red Teaming",
+        "Evaluation"
+      ]
+    },
+    {
+      "term": "Adversarial Suffix",
+      "abbr": "",
+      "hindi": "विरोधी प्रत्यय",
+      "roman": "virodhi pratyay",
+      "category": "safety",
+      "simple": "Prompt ke aakhir mein joda gaya ajeeb text jo model ki safety training ko bypass kar deta hai.",
+      "example": "GCG attack adversarial suffix generate karta hai.",
+      "related": [
+        "Jailbreak",
+        "Adversarial Attack",
+        "Prompt Injection"
+      ]
+    },
+    {
+      "term": "Harmful Fine-tuning",
+      "abbr": "",
+      "hindi": "हानिकारक फाइन-ट्यूनिंग",
+      "roman": "haanikaarak fine-tuning",
+      "category": "safety",
+      "simple": "Chhote se kharab data par model tune karke uski safety hata dena.",
+      "example": "100 harmful examples se hi safety alignment toot sakti hai — harmful fine-tuning.",
+      "related": [
+        "Fine-tuning",
+        "Jailbreak",
+        "Safety Training"
+      ]
+    },
+    {
+      "term": "Memorization",
+      "abbr": "",
+      "hindi": "स्मरण (याद रखना)",
+      "roman": "smaran",
+      "category": "safety",
+      "simple": "Model training data ko ratt le aur zaroorat par wahi text bahar de de.",
+      "example": "Memorization se private data leak ka khatra banta hai.",
+      "related": [
+        "Privacy",
+        "Data Extraction Attack",
+        "PII"
+      ]
+    },
+    {
+      "term": "PII",
+      "abbr": "PII",
+      "hindi": "व्यक्तिगत पहचान योग्य जानकारी",
+      "roman": "vyaktigat pehchan yogya jaankari",
+      "category": "safety",
+      "simple": "Aisi jaankari jisse kisi vyakti ko pehchana ja sake — naam, number, address.",
+      "example": "Training se pehle PII hataana privacy ke liye zaroori hai.",
+      "related": [
+        "Privacy",
+        "Privacy",
+        "Memorization"
+      ]
+    },
+    {
+      "term": "Toxicity",
+      "abbr": "",
+      "hindi": "विषाक्तता",
+      "roman": "vishaktata",
+      "category": "safety",
+      "simple": "Gaali, nafrat ya apmaan wali bhasha jo model produce ya tolerate karta hai.",
+      "example": "Toxicity classifier output ko block karta hai.",
+      "related": [
+        "Harmlessness",
+        "Content Moderation",
+        "Safety Filter"
+      ]
+    },
+    {
+      "term": "Misinformation",
+      "abbr": "",
+      "hindi": "गलत सूचना",
+      "roman": "galat soochna",
+      "category": "safety",
+      "simple": "Bina niyat ke faili hui galat jaankari.",
+      "example": "AI se bane fake health tips misinformation failaate hain.",
+      "related": [
+        "Disinformation",
+        "Hallucination",
+        "Deepfake"
+      ]
+    },
+    {
+      "term": "Disinformation",
+      "abbr": "",
+      "hindi": "दुष्प्रचार",
+      "roman": "dushprachaar",
+      "category": "safety",
+      "simple": "Jaanbujhkar dhokha dene ke liye phailayi gayi galat jaankari.",
+      "example": "Election se pehle AI-generated disinformation ka khatra badhta hai.",
+      "related": [
+        "Misinformation",
+        "Manipulation",
+        "Deepfake"
+      ]
+    },
+    {
+      "term": "Provenance",
+      "abbr": "",
+      "hindi": "उद्गम (स्रोत-प्रमाण)",
+      "roman": "udgam",
+      "category": "safety",
+      "simple": "Content kis model ya insaan ne banaya — uska bharosemand record.",
+      "example": "C2PA jaise provenance standards batate hain ki image AI se bani hai.",
+      "related": [
+        "Watermarking",
+        "Watermarking",
+        "Transparency"
+      ]
+    },
+    {
+      "term": "Manipulation",
+      "abbr": "",
+      "hindi": "हेर-फेर (मनिपुलेशन)",
+      "roman": "her-pher",
+      "category": "safety",
+      "simple": "Insaan ke faisle ko uske faayde ke khilaaf chupke se badal dena.",
+      "example": "Personalised persuasion manipulation ban sakti hai.",
+      "related": [
+        "Manipulation",
+        "Disinformation",
+        "Sycophancy"
+      ]
+    },
+    {
+      "term": "Surveillance",
+      "abbr": "",
+      "hindi": "निगरानी (चौकसी)",
+      "roman": "nigrani",
+      "category": "safety",
+      "simple": "Logon ki activity ko bina rukhe monitor karna, aksar AI se.",
+      "example": "Face recognition se mass surveillance aasaan ho jaata hai.",
+      "related": [
+        "Privacy",
+        "Face Recognition",
+        "Dual Use"
+      ]
+    },
+    {
+      "term": "Value Lock-in",
+      "abbr": "",
+      "hindi": "मूल्यों का स्थायी बंधन",
+      "roman": "mulyon ka sthayi bandhan",
+      "category": "safety",
+      "simple": "Aaj ke values ko hamesha ke liye fix kar dena, jabki society badalti rehti hai.",
+      "example": "Value lock-in se future generations apne values nahi chun paayengi.",
+      "related": [
+        "Alignment",
+        "Moral Uncertainty",
+        "Existential Risk"
+      ]
+    },
+    {
+      "term": "Moral Uncertainty",
+      "abbr": "",
+      "hindi": "नैतिक अनिश्चितता",
+      "roman": "naitik anishchitata",
+      "category": "safety",
+      "simple": "Ye hi pakka na hona ki kaunsa moral rule sahi hai, phir bhi faisla lena.",
+      "example": "Moral uncertainty ki wajah se AI ko ek hi ethics par lock karna galat ho sakta hai.",
+      "related": [
+        "Alignment",
+        "Value Lock-in",
+        "AI Ethics"
+      ]
+    },
+    {
+      "term": "Coherent Extrapolated Volition",
+      "abbr": "CEV",
+      "hindi": "सुसंगत विस्तारित संकल्प",
+      "roman": "susangat vistarit sankalp",
+      "category": "safety",
+      "simple": "Insaan aur zyada jaankari aur samay ke saath kya chahte, wahi AI ka target banayein.",
+      "example": "CEV ek purana idea hai ki AI ko hamari behtar, sochi hui ichchha follow karni chahiye.",
+      "related": [
+        "Alignment",
+        "Alignment",
+        "Moral Uncertainty"
+      ]
+    },
+    {
+      "term": "Compute Governance",
+      "abbr": "",
+      "hindi": "कंप्यूट शासन",
+      "roman": "compute shasan",
+      "category": "safety",
+      "simple": "Training compute ko track, limit aur license karke bade models ko control karna.",
+      "example": "Compute governance ke liye data centres ki reporting chahiye.",
+      "related": [
+        "AI Governance",
+        "Compute Threshold",
+        "AI Act"
+      ]
+    },
+    {
+      "term": "Capability Threshold",
+      "abbr": "",
+      "hindi": "क्षमता सीमा",
+      "roman": "kshamata seema",
+      "category": "safety",
+      "simple": "Wo level jahan pahunchte hi extra safety rules lazmi ho jaate hain.",
+      "example": "Agar model cyber attacks mein expert level cross kare to capability threshold lagu hota hai.",
+      "related": [
+        "Responsible Scaling Policy",
+        "Dangerous Capability",
+        "Compute Threshold"
+      ]
+    },
+    {
+      "term": "Uplift",
+      "abbr": "",
+      "hindi": "क्षमता-वृद्धि (अपलिफ्ट)",
+      "roman": "kshamata-vriddhi",
+      "category": "safety",
+      "simple": "AI ki madad se insaan ki asli taqat kitni badh jaati hai — misuse ka asli naap.",
+      "example": "Uplift study batati hai ki novice AI se kitna khatarnak kaam kar sakta hai.",
+      "related": [
+        "Dangerous Capability",
+        "Evaluation",
+        "Risk Assessment"
+      ]
+    },
+    {
+      "term": "Contamination",
+      "abbr": "",
+      "hindi": "संदूषण (डेटा मिलावट)",
+      "roman": "sandushan",
+      "category": "safety",
+      "simple": "Test ke sawaal training data mein hi aa jaana, jisse scores jhootha accha dikhein.",
+      "example": "Benchmark contamination ne purane leaderboard galat sabit kar diya.",
+      "related": [
+        "Data Leakage",
+        "Benchmark",
+        "Evaluation"
+      ]
+    },
+    {
+      "term": "Grokking",
+      "abbr": "",
+      "hindi": "अचानक सामान्यीकरण (ग्रोकिंग)",
+      "roman": "achanak samanyikaran",
+      "category": "safety",
+      "simple": "Bahut training ke baad model achanak ratta maarne se asli rule seekh jaata hai.",
+      "example": "Grokking mein test accuracy ka graph achanak upar chala jaata hai.",
+      "related": [
+        "Generalizability",
+        "Emergent Abilities",
+        "Overfitting"
+      ]
+    },
+    {
+      "term": "Catastrophic Forgetting",
+      "abbr": "",
+      "hindi": "विनाशकारी विस्मरण",
+      "roman": "vinashkari vismaran",
+      "category": "safety",
+      "simple": "Naya kaam sikhate waqt model purana kaam bhool jaana.",
+      "example": "Safety fine-tuning ke baad model ki purani skills catastrophic forgetting se gir jaati hain.",
+      "related": [
+        "Fine-tuning",
+        "Catastrophic Forgetting",
+        "Safety Training"
+      ]
+    },
+    {
+      "term": "Process Supervision",
+      "abbr": "",
+      "hindi": "प्रक्रिया पर्यवेक्षण",
+      "roman": "prakriya paryavekshan",
+      "category": "safety",
+      "simple": "Sirf final answer nahi, model ke har reasoning step ko check karke reward dena.",
+      "example": "Process supervision se maths ke galat steps pakde jaate hain.",
+      "related": [
+        "Chain of Thought",
+        "Process Supervision",
+        "Reasoning"
+      ]
+    },
+    {
+      "term": "Steering Vector",
+      "abbr": "",
+      "hindi": "दिशा-नियंत्रक सदिश",
+      "roman": "disha-niyantrak sadish",
+      "category": "safety",
+      "simple": "Model ke activation mein joda jaane wala number-set jo uska behaviour ek taraf mod de.",
+      "example": "Steering vector se model ko zyada honest ya kam toxic banaya ja sakta hai.",
+      "related": [
+        "Activation Patching",
+        "Representation Engineering",
+        "Interpretability"
+      ]
+    },
+    {
+      "term": "Logit Lens",
+      "abbr": "",
+      "hindi": "लॉजिट लेंस",
+      "roman": "logit lens",
+      "category": "safety",
+      "simple": "Model ki har layer ke numbers ko seedha output mein badalkar dekhna ki wo kya soch raha hai.",
+      "example": "Logit lens se pata chalta hai ki model kaunse layer par answer decide karta hai.",
+      "related": [
+        "Residual Stream",
+        "Mechanistic Interpretability",
+        "Linear Probe"
+      ]
+    },
+    {
+      "term": "Residual Stream",
+      "abbr": "",
+      "hindi": "अवशिष्ट धारा",
+      "roman": "avashisht dhaara",
+      "category": "safety",
+      "simple": "Transformer ke andar har layer ke beech chalne wala main data channel.",
+      "example": "Researchers residual stream mein feature dhoondhkar model ko samajhte hain.",
+      "related": [
+        "Logit Lens",
+        "Mechanistic Interpretability",
+        "Activation Patching"
+      ]
+    },
+    {
+      "term": "Dictionary Learning",
+      "abbr": "",
+      "hindi": "शब्दकोश अधिगम",
+      "roman": "shabdakosh adhigam",
+      "category": "safety",
+      "simple": "Model ke mixed activations se saaf, alag-alag features nikaalne ka tarika.",
+      "example": "Dictionary learning se sparse autoencoders train hote hain.",
+      "related": [
+        "Sparse Autoencoder",
+        "Superposition",
+        "Polysemanticity"
+      ]
+    },
+    {
+      "term": "Linear Probe",
+      "abbr": "",
+      "hindi": "रैखिक प्रोब",
+      "roman": "raikhik probe",
+      "category": "safety",
+      "simple": "Model ke activations par ek simple linear classifier lagaakar dekhna ki kaunsi jaankari andar hai.",
+      "example": "Linear probe se pata chala ki model ko apni uncertainty ka pata hai.",
+      "related": [
+        "Linear Probe",
+        "Mechanistic Interpretability",
+        "Interpretability"
+      ]
+    },
+    {
+      "term": "Refusal Direction",
+      "abbr": "",
+      "hindi": "इनकार दिशा",
+      "roman": "inkaar disha",
+      "category": "safety",
+      "simple": "Model ke activation mein wo khaas direction jo refusal ka behaviour control karti hai.",
+      "example": "Refusal direction hataane par model ne mana karna band kar diya.",
+      "related": [
+        "Refusal",
+        "Steering Vector",
+        "Representation Engineering"
+      ]
+    },
+    {
+      "term": "Representation Engineering",
+      "abbr": "RepE",
+      "hindi": "निरूपण अभियांत्रिकी",
+      "roman": "niroopan abhiyantriki",
+      "category": "safety",
+      "simple": "Model ke andar ke representations ko padhkar aur modkar uske behaviour ko control karna.",
+      "example": "Representation engineering se honesty aur harmlessness ko steer kiya jaata hai.",
+      "related": [
+        "Steering Vector",
+        "Refusal Direction",
+        "Interpretability"
+      ]
+    },
+    {
+      "term": "Safety Filter",
+      "abbr": "",
+      "hindi": "सुरक्षा फ़िल्टर",
+      "roman": "suraksha filter",
+      "category": "safety",
+      "simple": "Input ya output ke saath lagne wala layer jo harmful content rok deta hai.",
+      "example": "Safety filter ne toxic response block kar diya.",
+      "related": [
+        "Guardrails",
+        "Content Moderation",
+        "Toxicity"
+      ]
+    },
+    {
+      "term": "Content Moderation",
+      "abbr": "",
+      "hindi": "सामग्री नियंत्रण",
+      "roman": "samagri niyantran",
+      "category": "safety",
+      "simple": "Platform par galat ya khatarnak content ko pakadkar hatana ya limit karna.",
+      "example": "AI se scaling karne par content moderation mein false positives badh jaate hain.",
+      "related": [
+        "Toxicity",
+        "Safety Filter",
+        "AI Governance"
+      ]
+    },
+    {
+      "term": "Incident Response",
+      "abbr": "",
+      "hindi": "घटना प्रतिक्रिया",
+      "roman": "ghatna pratikriya",
+      "category": "safety",
+      "simple": "AI se nuksaan hone par turant rukna, jaankari dena aur theek karna.",
+      "example": "Incident response plan ke bina leak ka pata der se chalta hai.",
+      "related": [
+        "AI Incident Database",
+        "Risk Management",
+        "AI Governance"
+      ]
+    },
+    {
+      "term": "Liability",
+      "abbr": "",
+      "hindi": "दायित्व",
+      "roman": "dayitva",
+      "category": "safety",
+      "simple": "AI se hui galti ka kanooni zimmedar kaun hoga.",
+      "example": "Liability tay na hone se companies safety mein invest kam karti hain.",
+      "related": [
+        "AI Governance",
+        "AI Act",
+        "AI Act"
+      ]
+    },
+    {
+      "term": "Model Theft",
+      "abbr": "",
+      "hindi": "मॉडल चोरी",
+      "roman": "model chori",
+      "category": "safety",
+      "simple": "Sirf API poochhkar kisi aur ka mehnga model copy karke apna banana.",
+      "example": "Model theft se safety training ke saath model bhi copy ho jaata hai.",
+      "related": [
+        "Model Theft",
+        "Model Inversion",
+        "Dual Use"
+      ]
+    },
+    {
+      "term": "Oversight",
+      "abbr": "",
+      "hindi": "पर्यवेक्षण",
+      "roman": "paryavekshan",
+      "category": "safety",
+      "simple": "AI ke kaam par nazar rakhna taaki wo galat ya khatarnak na kare.",
+      "example": "Oversight ke bina autonomous agent apni marzi se resources kharid sakta hai.",
+      "related": [
+        "Human Oversight",
+        "Scalable Oversight",
+        "Monitoring"
+      ]
+    },
+    {
       "term": "Generative AI",
       "abbr": "GenAI",
       "hindi": "सृजनात्मक एआई",
@@ -5669,6 +7076,773 @@
         "Statistical Bias",
         "Fairness",
         "Bias Term"
+      ]
+    },
+    {
+      "term": "Abstract",
+      "abbr": "",
+      "hindi": "सारांश",
+      "roman": "saaraansh",
+      "category": "research",
+      "simple": "Research paper ke shuru mein diya gaya chhota summary jo poora kaam ek nazar mein bata deta hai.",
+      "example": "Abstract padhkar hi pata chal jaata hai ki paper kis problem ko solve karta hai.",
+      "related": [
+        "Methodology",
+        "Literature Review",
+        "Preprint"
+      ]
+    },
+    {
+      "term": "Methodology",
+      "abbr": "",
+      "hindi": "कार्यप्रणाली",
+      "roman": "karyapranali",
+      "category": "research",
+      "simple": "Wo tarika jisse research kiya gaya — data kaise liya, model kaise banaya, test kaise kiya.",
+      "example": "Paper ki methodology section batati hai ki dataset aur experiment kaise design kiye gaye.",
+      "related": [
+        "Ablation Study",
+        "Reproducibility",
+        "Empirical"
+      ]
+    },
+    {
+      "term": "Empirical",
+      "abbr": "",
+      "hindi": "अनुभवजन्य",
+      "roman": "anubhavjanya",
+      "category": "research",
+      "simple": "Sirf theory ke bajay asli data par kiya gaya experiment ya observation.",
+      "example": "Empirical results dikhate hain ki naya model purane baseline se better hai.",
+      "related": [
+        "Methodology",
+        "Benchmark"
+      ]
+    },
+    {
+      "term": "Hypothesis",
+      "abbr": "",
+      "hindi": "परिकल्पना",
+      "roman": "parikalpana",
+      "category": "research",
+      "simple": "Ek test karne layak andaza jo research se pehle socha jaata hai.",
+      "example": "Hypothesis: agar training data badhaayein to accuracy badhegi.",
+      "related": [
+        "Empirical",
+        "Falsifiability",
+        "Statistical Significance"
+      ]
+    },
+    {
+      "term": "Paradigm",
+      "abbr": "",
+      "hindi": "प्रतिमान",
+      "roman": "pratimaan",
+      "category": "research",
+      "simple": "Sochne ya kaam karne ka ek poora sthapit model ya dhaancha.",
+      "example": "Transformer ne NLP ka paradigm hi badal diya.",
+      "related": [
+        "State of the Art",
+        "Model"
+      ]
+    },
+    {
+      "term": "Synthesis",
+      "abbr": "",
+      "hindi": "संश्लेषण",
+      "roman": "sanshleshan",
+      "category": "research",
+      "simple": "Alag-alag ideas ya results ko jodkar ek naya poora mat banaana.",
+      "example": "Survey paper purane kaam ka synthesis karke nayi directions batata hai.",
+      "related": [
+        "Literature Review",
+        "Meta-analysis",
+        "Paradigm"
+      ]
+    },
+    {
+      "term": "Literature Review",
+      "abbr": "",
+      "hindi": "साहित्य समीक्षा",
+      "roman": "sahitya sameeksha",
+      "category": "research",
+      "simple": "Pehle publish ho chuke papers ko padhkar unka sanchit saar likhna.",
+      "example": "Literature review batata hai ki is topic par ab tak kya kaam hua hai.",
+      "related": [
+        "Systematic Review",
+        "Citation",
+        "Research Gap"
+      ]
+    },
+    {
+      "term": "Peer Review",
+      "abbr": "",
+      "hindi": "सहकर्मी समीक्षा",
+      "roman": "sahakarmi sameeksha",
+      "category": "research",
+      "simple": "Publish se pehle doosre expert researchers dwara paper ki jaanch.",
+      "example": "Peer review mein reviewer ne baseline missing hone ki shikayat ki.",
+      "related": [
+        "Preprint",
+        "Reproducibility"
+      ]
+    },
+    {
+      "term": "Preprint",
+      "abbr": "",
+      "hindi": "प्रीप्रिंट (पूर्व-मुद्रण)",
+      "roman": "preprint",
+      "category": "research",
+      "simple": "Paper ka wo version jo peer review se pehle hi public kar diya jaata hai.",
+      "example": "Naya AI safety paper pehle arXiv par preprint ke roop mein aaya.",
+      "related": [
+        "Peer Review",
+        "Open Access",
+        "Citation"
+      ]
+    },
+    {
+      "term": "Citation",
+      "abbr": "",
+      "hindi": "उद्धरण",
+      "roman": "uddharan",
+      "category": "research",
+      "simple": "Kisi doosre paper ka reference dena, taaki idea ka source pata chale.",
+      "example": "Is claim ke saath do citations diye gaye hain.",
+      "related": [
+        "Literature Review",
+        "Plagiarism",
+        "Peer Review"
+      ]
+    },
+    {
+      "term": "Plagiarism",
+      "abbr": "",
+      "hindi": "साहित्यिक चोरी",
+      "roman": "sahityik chori",
+      "category": "research",
+      "simple": "Kisi aur ka kaam ya likhaav bina bataye apne naam se pesh karna.",
+      "example": "Bina citation wala copied paragraph plagiarism kehlata hai.",
+      "related": [
+        "Citation",
+        "Novelty",
+        "Peer Review"
+      ]
+    },
+    {
+      "term": "Validity",
+      "abbr": "",
+      "hindi": "वैधता",
+      "roman": "vaidhta",
+      "category": "research",
+      "simple": "Ye bharosa ki test ya measurement wahi naap raha hai jo hum naapna chahte hain.",
+      "example": "Benchmark ki validity par sawaal utha kyunki data leak ho gaya tha.",
+      "related": [
+        "Reliability",
+        "Generalizability"
+      ]
+    },
+    {
+      "term": "Reliability",
+      "abbr": "",
+      "hindi": "विश्वसनीयता",
+      "roman": "vishwasniyata",
+      "category": "research",
+      "simple": "Wahi experiment dobara karne par same jaisa result milne ka bharosa.",
+      "example": "Model ka output har run mein badal jaaye to uski reliability kam hai.",
+      "related": [
+        "Validity",
+        "Reproducibility",
+        "Replication"
+      ]
+    },
+    {
+      "term": "Generalizability",
+      "abbr": "",
+      "hindi": "सामान्यीकरणशीलता",
+      "roman": "samanyikaransheelata",
+      "category": "research",
+      "simple": "Ek setting mein mila result doosri jagah ya doosre data par bhi kaam kare.",
+      "example": "Lab data par train model ki generalizability asli duniya mein kam thi.",
+      "related": [
+        "Overfitting",
+        "Validity",
+        "Data Leakage"
+      ]
+    },
+    {
+      "term": "Confounding Variable",
+      "abbr": "",
+      "hindi": "भ्रमकारी चर",
+      "roman": "bhramkari char",
+      "category": "research",
+      "simple": "Aisa teesra factor jo result ka asli karan ho sakta hai aur dhoka de sakta hai.",
+      "example": "Data centre ki quality ek confounding variable thi, sirf model ka asar nahi.",
+      "related": [
+        "Causation",
+        "Causal Inference"
+      ]
+    },
+    {
+      "term": "Ablation Study",
+      "abbr": "",
+      "hindi": "अलगाव अध्ययन",
+      "roman": "algaav adhyayan",
+      "category": "research",
+      "simple": "Model ke ek-ek hisse ko hataakar dekhna ki kaunsa hissa kitna fayda de raha hai.",
+      "example": "Ablation study se pata chala ki positional encoding hataane par score gir jaata hai.",
+      "related": [
+        "Methodology",
+        "Baseline"
+      ]
+    },
+    {
+      "term": "Effect Size",
+      "abbr": "",
+      "hindi": "प्रभाव आकार",
+      "roman": "prabhav aakaar",
+      "category": "research",
+      "simple": "Farq kitna bada hai, sirf ye nahi ki farq statistically hai ya nahi.",
+      "example": "Accuracy 0.2% badhi, isliye effect size chhota hai.",
+      "related": [
+        "Statistical Significance",
+        "Statistical Power",
+        "Benchmark"
+      ]
+    },
+    {
+      "term": "Meta-analysis",
+      "abbr": "",
+      "hindi": "मेटा-विश्लेषण",
+      "roman": "meta-vishleshan",
+      "category": "research",
+      "simple": "Kai alag studies ke numbers ko milkar ek saath analyse karna.",
+      "example": "Meta-analysis ne 40 papers ke results jodkar ek clear trend dikhaya.",
+      "related": [
+        "Systematic Review",
+        "Synthesis",
+        "Effect Size"
+      ]
+    },
+    {
+      "term": "Systematic Review",
+      "abbr": "",
+      "hindi": "व्यवस्थित समीक्षा",
+      "roman": "vyavasthit sameeksha",
+      "category": "research",
+      "simple": "Tay rules ke hisaab se saara relevant literature dhoondhkar review karna.",
+      "example": "Systematic review mein har paper ko include karne ka rule pehle likha gaya.",
+      "related": [
+        "Literature Review",
+        "Meta-analysis",
+        "Publication Bias"
+      ]
+    },
+    {
+      "term": "State of the Art",
+      "abbr": "SOTA",
+      "hindi": "अत्याधुनिक (सर्वश्रेष्ठ प्रदर्शन)",
+      "roman": "atyadhunik",
+      "category": "research",
+      "simple": "Ab tak ka sabse best result ya sabse advanced model.",
+      "example": "Naya model MMLU par state of the art score haasil karta hai.",
+      "related": [
+        "Benchmark",
+        "Baseline",
+        "Paradigm"
+      ]
+    },
+    {
+      "term": "Novelty",
+      "abbr": "",
+      "hindi": "नवीनता",
+      "roman": "navinta",
+      "category": "research",
+      "simple": "Paper mein kuch naya hone ka gunn — naya idea, method ya result.",
+      "example": "Reviewer ne novelty kam hone ki wajah se paper reject kiya.",
+      "related": [
+        "Plagiarism",
+        "State of the Art"
+      ]
+    },
+    {
+      "term": "Limitations",
+      "abbr": "",
+      "hindi": "सीमाएँ",
+      "roman": "seemaayen",
+      "category": "research",
+      "simple": "Paper ke section mein bataya jaata hai ki kaam kahan kamzor ya adhoora hai.",
+      "example": "Limitations section maanta hai ki model sirf English data par test hua.",
+      "related": [
+        "Research Gap",
+        "Evaluation"
+      ]
+    },
+    {
+      "term": "Research Gap",
+      "abbr": "",
+      "hindi": "शोध अंतराल",
+      "roman": "shodh antaral",
+      "category": "research",
+      "simple": "Wo sawaal jiska jawab ab tak kisi ne nahi diya — naye research ki jagah.",
+      "example": "Hindi AI safety par kaam kam hai, yahi research gap hai.",
+      "related": [
+        "Literature Review",
+        "Novelty",
+        "Limitations"
+      ]
+    },
+    {
+      "term": "Randomization",
+      "abbr": "",
+      "hindi": "यादृच्छिकरण",
+      "roman": "yadrichchhikaran",
+      "category": "research",
+      "simple": "Bina pasand ke, luck se groups ya order chunna taaki bias na aaye.",
+      "example": "Randomization ke bina treatment aur control group compare karna galat hai.",
+      "related": [
+        "Control Group",
+        "Sampling Bias",
+        "Empirical"
+      ]
+    },
+    {
+      "term": "Control Group",
+      "abbr": "",
+      "hindi": "नियंत्रण समूह",
+      "roman": "niyantran samooh",
+      "category": "research",
+      "simple": "Wo group jise naya treatment nahi diya jaata, sirf comparison ke liye.",
+      "example": "Control group ko purana model diya gaya aur naye model se compare kiya gaya.",
+      "related": [
+        "Randomization",
+        "Baseline",
+        "Ablation Study"
+      ]
+    },
+    {
+      "term": "Sampling Bias",
+      "abbr": "",
+      "hindi": "नमूनाकरण पूर्वाग्रह",
+      "roman": "namoonakaran poorvagrah",
+      "category": "research",
+      "simple": "Data chunne ke tarike se hi result ek taraf jhuk jaana.",
+      "example": "Sirf English tweets se train karna sampling bias paida karta hai.",
+      "related": [
+        "Bias",
+        "Dataset",
+        "Generalizability"
+      ]
+    },
+    {
+      "term": "Publication Bias",
+      "abbr": "",
+      "hindi": "प्रकाशन पूर्वाग्रह",
+      "roman": "prakashan poorvagrah",
+      "category": "research",
+      "simple": "Sirf positive results wale papers publish hone ki wajah se tasveer adhoori dikhna.",
+      "example": "Publication bias ki wajah se fail hue experiments kabhi padhne ko nahi milte.",
+      "related": [
+        "Systematic Review",
+        "Preregistration",
+        "Effect Size"
+      ]
+    },
+    {
+      "term": "Survivorship Bias",
+      "abbr": "",
+      "hindi": "उत्तरजीविता पूर्वाग्रह",
+      "roman": "uttarjeevita poorvagrah",
+      "category": "research",
+      "simple": "Sirf success wale cases dekhkar galat nateeja nikaalna, fail wale chhod dena.",
+      "example": "Sirf successful startups padhna survivorship bias ka example hai.",
+      "related": [
+        "Sampling Bias",
+        "Bias",
+        "Methodology"
+      ]
+    },
+    {
+      "term": "Counterfactual",
+      "abbr": "",
+      "hindi": "प्रतितथ्यात्मक",
+      "roman": "pratitathyatmak",
+      "category": "research",
+      "simple": "\"Agar aisa hota to kya hota\" — badle hue haalat mein result ka andaza.",
+      "example": "Counterfactual example batata hai ki ek word badalne se prediction kaise badlegi.",
+      "related": [
+        "Causal Inference",
+        "Explainability",
+        "Causation"
+      ]
+    },
+    {
+      "term": "Causal Inference",
+      "abbr": "",
+      "hindi": "कारणात्मक अनुमान",
+      "roman": "karanatmak anuman",
+      "category": "research",
+      "simple": "Sirf correlation nahi, ye pata karna ki asli karan kaun hai.",
+      "example": "Causal inference se pata chala ki accuracy badhne ki wajah clean data thi.",
+      "related": [
+        "Causation",
+        "Confounding Variable",
+        "Counterfactual"
+      ]
+    },
+    {
+      "term": "Uncertainty Quantification",
+      "abbr": "UQ",
+      "hindi": "अनिश्चितता मात्रांकन",
+      "roman": "anishchitata matrankaran",
+      "category": "research",
+      "simple": "Model ko kitna bharosa hai, isko number mein naapna.",
+      "example": "Medical AI mein uncertainty quantification zaroori hai taaki doctor ko pata chale.",
+      "related": [
+        "Calibration",
+        "Confidence Interval",
+        "Robustness"
+      ]
+    },
+    {
+      "term": "Calibration",
+      "abbr": "",
+      "hindi": "अंशांकन",
+      "roman": "anshankana",
+      "category": "research",
+      "simple": "Model ka bataya hua confidence asli accuracy se match kare.",
+      "example": "90% confidence bolne wale model ke 90% jawab sahi hone chahiye — yahi calibration hai.",
+      "related": [
+        "Uncertainty Quantification",
+        "Confidence Interval",
+        "Evaluation"
+      ]
+    },
+    {
+      "term": "Heuristic",
+      "abbr": "",
+      "hindi": "अनुमानी (ह्यूरिस्टिक)",
+      "roman": "anumaanee",
+      "category": "research",
+      "simple": "Jaldi faisla lene ka seedha rule jo hamesha perfect nahi hota.",
+      "example": "Greedy decoding ek simple heuristic hai.",
+      "related": [
+        "Approximation",
+        "Algorithm"
+      ]
+    },
+    {
+      "term": "Taxonomy",
+      "abbr": "",
+      "hindi": "वर्गीकरण विज्ञान",
+      "roman": "vargikaran vigyan",
+      "category": "research",
+      "simple": "Cheezon ko categories mein baantkar samajhne ka dhaancha.",
+      "example": "Paper ne AI safety risks ki ek taxonomy di hai.",
+      "related": [
+        "Classification",
+        "Paradigm",
+        "Ontology"
+      ]
+    },
+    {
+      "term": "Axiom",
+      "abbr": "",
+      "hindi": "स्वयंसिद्ध",
+      "roman": "swayamsiddh",
+      "category": "research",
+      "simple": "Wo baat jo bina proof maan li jaati hai, aage ki logic usi par banti hai.",
+      "example": "Euclid ke axioms se geometry shuru hoti hai.",
+      "related": [
+        "Theorem",
+        "Lemma",
+        "Proof"
+      ]
+    },
+    {
+      "term": "Theorem",
+      "abbr": "",
+      "hindi": "प्रमेय",
+      "roman": "pramey",
+      "category": "research",
+      "simple": "Axioms se proof karke nikla hua pakka mathematical statement.",
+      "example": "No Free Lunch theorem batata hai ki har problem ke liye best algorithm nahi hota.",
+      "related": [
+        "Axiom",
+        "Proof",
+        "Lemma"
+      ]
+    },
+    {
+      "term": "Lemma",
+      "abbr": "",
+      "hindi": "प्रमेयिका",
+      "roman": "prameyika",
+      "category": "research",
+      "simple": "Chhota helper theorem jo bade theorem ko prove karne mein madad karta hai.",
+      "example": "Main theorem se pehle paper do lemmas prove karta hai.",
+      "related": [
+        "Theorem",
+        "Proof",
+        "Derivation"
+      ]
+    },
+    {
+      "term": "Proof",
+      "abbr": "",
+      "hindi": "प्रमाण",
+      "roman": "pramaan",
+      "category": "research",
+      "simple": "Step-by-step logic se dikhana ki koi statement sach hai.",
+      "example": "Security paper mein protocol ki safety ka formal proof diya gaya.",
+      "related": [
+        "Theorem",
+        "Lemma"
+      ]
+    },
+    {
+      "term": "Derivation",
+      "abbr": "",
+      "hindi": "व्युत्पत्ति",
+      "roman": "vyutpatti",
+      "category": "research",
+      "simple": "Formula ko shuru se step-by-step nikaalna, jaise maths ka solution.",
+      "example": "Appendix mein loss function ki derivation di gayi hai.",
+      "related": [
+        "Proof",
+        "Lemma"
+      ]
+    },
+    {
+      "term": "Approximation",
+      "abbr": "",
+      "hindi": "सन्निकटन",
+      "roman": "sannikatan",
+      "category": "research",
+      "simple": "Sahi jawab ke bahut kareeb ka jawab, kyunki poora hisaab bahut bhaari hai.",
+      "example": "Gradient descent ek approximation method hai.",
+      "related": [
+        "Heuristic",
+        "Convergence",
+        "Trade-off"
+      ]
+    },
+    {
+      "term": "Convergence",
+      "abbr": "",
+      "hindi": "अभिसरण",
+      "roman": "abhisaran",
+      "category": "research",
+      "simple": "Training ya algorithm dheere-dheere ek stable jawab par rukna.",
+      "example": "200 epochs ke baad model converge ho gaya.",
+      "related": [
+        "Gradient Descent",
+        "Approximation",
+        "Training"
+      ]
+    },
+    {
+      "term": "Trade-off",
+      "abbr": "",
+      "hindi": "समझौता (ट्रेड-ऑफ)",
+      "roman": "samjhauta",
+      "category": "research",
+      "simple": "Ek cheez badhane ke liye doosri kam karni pade — dono ek saath best nahi ho sakte.",
+      "example": "Speed aur accuracy ke beech trade-off hota hai.",
+      "related": [
+        "Approximation",
+        "Benchmark"
+      ]
+    },
+    {
+      "term": "Statistical Power",
+      "abbr": "",
+      "hindi": "सांख्यिकीय शक्ति",
+      "roman": "sankhyikiya shakti",
+      "category": "research",
+      "simple": "Experiment mein asli farq pakadne ki sambhavna — chhota sample isko girata hai.",
+      "example": "Sirf 20 examples par test karna low statistical power deta hai.",
+      "related": [
+        "Statistical Significance",
+        "Effect Size"
+      ]
+    },
+    {
+      "term": "Regression to the Mean",
+      "abbr": "",
+      "hindi": "माध्य की ओर प्रतिगमन",
+      "roman": "madhya ki or pratigaman",
+      "category": "research",
+      "simple": "Bahut high ya bahut low result agli baar apne aap average ke kareeb aa jaata hai.",
+      "example": "Sabse kharab din ke baad model ka score sudhar jaana regression to the mean ho sakta hai.",
+      "related": [
+        "Statistical Power",
+        "Outlier",
+        "Confounding Variable"
+      ]
+    },
+    {
+      "term": "Data Leakage",
+      "abbr": "",
+      "hindi": "डेटा रिसाव",
+      "roman": "data risaav",
+      "category": "research",
+      "simple": "Test ka data galti se training mein aa jaana, jisse result jhootha accha dikhta hai.",
+      "example": "Benchmark ke questions training data mein hone se data leakage ho gayi.",
+      "related": [
+        "Generalizability",
+        "Methodology",
+        "Benchmark"
+      ]
+    },
+    {
+      "term": "Preregistration",
+      "abbr": "",
+      "hindi": "पूर्व-पंजीकरण",
+      "roman": "poorva-panjikaran",
+      "category": "research",
+      "simple": "Experiment shuru karne se pehle hi plan aur test publicly likh dena.",
+      "example": "Preregistration se pata chalta hai ki hypothesis baad mein badli gayi ya nahi.",
+      "related": [
+        "Hypothesis",
+        "Publication Bias",
+        "Informed Consent"
+      ]
+    },
+    {
+      "term": "Informed Consent",
+      "abbr": "",
+      "hindi": "सूचित सहमति",
+      "roman": "soochit sahmati",
+      "category": "research",
+      "simple": "Research mein shamil logon ko poora bataakar unki marzi se data lena.",
+      "example": "User ke data par model train karne se pehle informed consent chahiye.",
+      "related": [
+        "Privacy",
+        "Machine Unlearning"
+      ]
+    },
+    {
+      "term": "Triangulation",
+      "abbr": "",
+      "hindi": "त्रिभुजन",
+      "roman": "tribhujan",
+      "category": "research",
+      "simple": "Ek hi sawaal ko kai tarikon se check karke bharosa badhaana.",
+      "example": "Human evaluation, automatic metric aur survey — teenon se triangulation ki gayi.",
+      "related": [
+        "Validity",
+        "Reliability",
+        "Evaluation"
+      ]
+    },
+    {
+      "term": "Open Access",
+      "abbr": "OA",
+      "hindi": "खुली पहुँच",
+      "roman": "khuli pahunch",
+      "category": "research",
+      "simple": "Paper bina paise aur bina deewar ke sabke padhne ke liye free hona.",
+      "example": "Open access paper Hindi mein translate karna aasaan hota hai.",
+      "related": [
+        "Preprint",
+        "Peer Review",
+        "Citation"
+      ]
+    },
+    {
+      "term": "Replication",
+      "abbr": "",
+      "hindi": "प्रतिकृति",
+      "roman": "pratikriti",
+      "category": "research",
+      "simple": "Kisi purane experiment ko dobara karke wahi result milna ya na milna.",
+      "example": "Aadhe AI papers ka replication nahi ho paata.",
+      "related": [
+        "Reproducibility",
+        "Reliability",
+        "Validity"
+      ]
+    },
+    {
+      "term": "Falsifiability",
+      "abbr": "",
+      "hindi": "मिथ्याकरणीयता",
+      "roman": "mithyakarniyata",
+      "category": "research",
+      "simple": "Claim aisa ho ki use galat sabit kiya ja sake, warna wo science nahi.",
+      "example": "\"Model intelligent hai\" jaise dhundhle claim mein falsifiability nahi hoti.",
+      "related": [
+        "Hypothesis",
+        "Validity",
+        "Empirical"
+      ]
+    },
+    {
+      "term": "Inter-rater Reliability",
+      "abbr": "",
+      "hindi": "मूल्यांकनकर्ता-अंतर विश्वसनीयता",
+      "roman": "mulyaankankarta-antr vishwasniyata",
+      "category": "research",
+      "simple": "Do alag reviewers ek hi cheez par kitna same faisla dete hain.",
+      "example": "Human evaluation mein inter-rater reliability kam thi, isliye guidelines likhni padi.",
+      "related": [
+        "Reliability",
+        "Annotation"
+      ]
+    },
+    {
+      "term": "Operational Definition",
+      "abbr": "",
+      "hindi": "प्रचालनात्मक परिभाषा",
+      "roman": "prachalanatmak paribhasha",
+      "category": "research",
+      "simple": "Dhundhle concept ko naapne layak saaf tarika jaisa define karna.",
+      "example": "\"Toxicity\" ki operational definition: ek classifier ka score 0.8 se zyada.",
+      "related": [
+        "Validity",
+        "Benchmark",
+        "Evaluation"
+      ]
+    },
+    {
+      "term": "Inductive Bias",
+      "abbr": "",
+      "hindi": "आगमनात्मक पूर्वाग्रह",
+      "roman": "aagamanatmak poorvagrah",
+      "category": "research",
+      "simple": "Model ke andar pehle se maujood assumption, jo naye data par andaza lagane mein madad karta hai.",
+      "example": "CNN ka inductive bias hai ki paas-paas ke pixels ka sambandh hota hai.",
+      "related": [
+        "Generalizability",
+        "Bias"
+      ]
+    },
+    {
+      "term": "Parsimony",
+      "abbr": "",
+      "hindi": "अल्पता का सिद्धांत",
+      "roman": "alpata ka siddhant",
+      "category": "research",
+      "simple": "Sabse simple explanation ya model chunna, bina wajah complexity se bachna.",
+      "example": "Parsimony ke hisaab se chhota model hi chunna chahiye agar result same hai.",
+      "related": [
+        "Overfitting",
+        "Regularization"
+      ]
+    },
+    {
+      "term": "Error Bar",
+      "abbr": "",
+      "hindi": "त्रुटि पट्टी",
+      "roman": "truti patti",
+      "category": "research",
+      "simple": "Graph par chhoti line jo batati hai ki result kitna upar-neeche ho sakta hai.",
+      "example": "Error bar overlapping ho to dono models ka farq pakka nahi.",
+      "related": [
+        "Confidence Interval",
+        "Standard Deviation",
+        "Benchmark"
       ]
     }
   ]
