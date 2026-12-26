@@ -1,0 +1,5675 @@
+{
+  "meta": {
+    "title": "AI ShabdKosh",
+    "title_hindi": "एआई शब्दकोश",
+    "subtitle": "English to Hindi AI & Machine Learning Technical Dictionary",
+    "version": "1.0.0",
+    "updated": "2026-12-26",
+    "language": "en-hi",
+    "sources": [
+      "Stanford HAI AI Definitions",
+      "MIT Media Lab AI Glossary",
+      "Aalto Dictionary of Machine Learning (ADictML)",
+      "openl-translate/ai-dictionary (GitHub)",
+      "BuildFastWithAI Hindi AI glossary",
+      "NIST AI RMF, ISO/IEC 22989, EU AI Act terminology",
+      "CNET / UNT AI glossaries"
+    ]
+  },
+  "categories": {
+    "foundational": "Foundational AI (बुनियादी एआई)",
+    "ml": "Machine Learning (मशीन लर्निंग)",
+    "dl": "Deep Learning & Neural Networks (गहन अधिगम)",
+    "nlp": "NLP & Language Models (भाषा और मॉडल)",
+    "cv": "Computer Vision (कंप्यूटर दृष्टि)",
+    "data": "Data Science (डेटा विज्ञान)",
+    "math": "Math & Statistics (गणित और सांख्यिकी)",
+    "mlops": "MLOps & Engineering (इंजीनियरिंग)",
+    "agents": "AI Agents & Automation (एजेंट और स्वचालन)",
+    "prompt": "Prompt Engineering (प्रॉम्प्ट निर्माण)",
+    "safety": "AI Safety & Ethics (सुरक्षा और नैतिकता)",
+    "emerging": "Emerging AI (आधुनिक एआई)"
+  },
+  "terms": [
+    {
+      "term": "Artificial Intelligence",
+      "abbr": "AI",
+      "hindi": "कृत्रिम बुद्धिमत्ता",
+      "roman": "kritrim buddhimatta",
+      "category": "foundational",
+      "simple": "Computer ka insaan ki tarah sochkar kaam karna.",
+      "example": "ChatGPT ek AI application hai jo sawaalon ke jawab likhta hai.",
+      "related": [
+        "Machine Learning",
+        "Generative AI",
+        "Narrow AI"
+      ]
+    },
+    {
+      "term": "Narrow AI",
+      "abbr": "",
+      "hindi": "संकीर्ण एआई (दुर्बल एआई)",
+      "roman": "sankirn AI",
+      "category": "foundational",
+      "simple": "Sirf ek hi tarah ke kaam mein mahir AI; har kaam nahi kar sakta.",
+      "example": "Spam filter sirf emails ko spam/ham mein alag karta hai.",
+      "related": [
+        "Artificial General Intelligence",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "term": "Weak AI",
+      "abbr": "",
+      "hindi": "दुर्बल एआई",
+      "roman": "durbal AI",
+      "category": "foundational",
+      "simple": "Narrow AI ka doosra naam.",
+      "example": "Aaj kal jo bhi AI mila hai, woh weak AI hai.",
+      "related": [
+        "Narrow AI",
+        "Artificial General Intelligence"
+      ]
+    },
+    {
+      "term": "Artificial General Intelligence",
+      "abbr": "AGI",
+      "hindi": "सामान्य कृत्रिम बुद्धिमत्ता",
+      "roman": "samanya kritrim buddhimatta",
+      "category": "foundational",
+      "simple": "Insaan jaisi har tarah ki samajh aur seekhne wala AI.",
+      "example": "Sci-fi movies ke robots AGI hote hain; abhi tak asli AGI nahi bana.",
+      "related": [
+        "Narrow AI",
+        "Superintelligence",
+        "Singularity"
+      ]
+    },
+    {
+      "term": "Superintelligence",
+      "abbr": "ASI",
+      "hindi": "अतिकृत्रिम बुद्धिमत्ता",
+      "roman": "atikritrim buddhimatta",
+      "category": "foundational",
+      "simple": "Insaan se har maayne mein behtar AI.",
+      "example": "ASI par scientists debate karte hain ki yeh zaroori hai ya khatarnak.",
+      "related": [
+        "Artificial General Intelligence",
+        "Existential Risk"
+      ]
+    },
+    {
+      "term": "Singularity",
+      "abbr": "",
+      "hindi": "विलक्षणता (एकलता)",
+      "roman": "vilakshantaa",
+      "category": "foundational",
+      "simple": "Woh point jahan AI khud behtar hota rehkar insaan se aage nikal jaaye.",
+      "example": "Singularity ke baare mein bahut si films aur books likhi gayi hain.",
+      "related": [
+        "Superintelligence",
+        "Artificial General Intelligence"
+      ]
+    },
+    {
+      "term": "Symbolic AI",
+      "abbr": "",
+      "hindi": "प्रतीकात्मक एआई",
+      "roman": "prateekatmak AI",
+      "category": "foundational",
+      "simple": "Explicit rules aur logic par chalne wala purana AI tareeka.",
+      "example": "Chess ke purane computer programs symbolic AI par based the.",
+      "related": [
+        "Rule-based System",
+        "Knowledge Engineering"
+      ]
+    },
+    {
+      "term": "Rule-based System",
+      "abbr": "",
+      "hindi": "नियम-आधारित प्रणाली",
+      "roman": "niyam-aadhaarit pranali",
+      "category": "foundational",
+      "simple": "Insaan ke likhe hue niyam (if-else) par chalne wala system.",
+      "example": "Agar score 90 se upar ho to A grade do, warna B.",
+      "related": [
+        "Symbolic AI",
+        "Expert System"
+      ]
+    },
+    {
+      "term": "Expert System",
+      "abbr": "",
+      "hindi": "विशेषज्ञ प्रणाली",
+      "roman": "visheshajna pranali",
+      "category": "foundational",
+      "simple": "Kisi field ke expert ke rules ko computer mein daalna.",
+      "example": "Purane medical expert systems bimari ke lakshan dekhkar salah dete the.",
+      "related": [
+        "Rule-based System",
+        "Knowledge Base"
+      ]
+    },
+    {
+      "term": "Knowledge Engineering",
+      "abbr": "",
+      "hindi": "ज्ञान अभियांत्रिकी",
+      "roman": "gyaan abhiyaantrikee",
+      "category": "foundational",
+      "simple": "AI ko domain knowledge dene ki process.",
+      "example": "Doctor ke ilaaj ke niyam ko code likhna knowledge engineering hai.",
+      "related": [
+        "Expert System",
+        "Knowledge Base",
+        "Ontology"
+      ]
+    },
+    {
+      "term": "Knowledge Base",
+      "abbr": "",
+      "hindi": "ज्ञान आधार",
+      "roman": "gyaan aadhaar",
+      "category": "foundational",
+      "simple": "AI ke paas maujood information ka sangrah.",
+      "example": "Company ki saari policy ek knowledge base mein rakhi jati hai.",
+      "related": [
+        "Knowledge Graph",
+        "RAG"
+      ]
+    },
+    {
+      "term": "Inference Engine",
+      "abbr": "",
+      "hindi": "अनुमान इंजन",
+      "roman": "anumaan injan",
+      "category": "foundational",
+      "simple": "Rules chala kar naya conclusion nikalne wala hissa.",
+      "example": "Inference engine niyam dekhkar patient ka ilaaj suggest karta hai.",
+      "related": [
+        "Rule-based System",
+        "Expert System"
+      ]
+    },
+    {
+      "term": "Automation",
+      "abbr": "",
+      "hindi": "स्वचालन",
+      "roman": "svachaalan",
+      "category": "foundational",
+      "simple": "Bina insaan ke kaam ko machine karne dena.",
+      "example": "Invoice banana ab automation se ho jaata hai.",
+      "related": [
+        "Workflow",
+        "RPA",
+        "AI Agent"
+      ]
+    },
+    {
+      "term": "Chatbot",
+      "abbr": "",
+      "hindi": "चैटबॉट",
+      "roman": "chatbot",
+      "category": "foundational",
+      "simple": "Customer ke sawaal ka jawab dene wala program.",
+      "example": "Website ka chatbot order ka status bata deta hai.",
+      "related": [
+        "Voice Assistant",
+        "NLP"
+      ]
+    },
+    {
+      "term": "Voice Assistant",
+      "abbr": "",
+      "hindi": "ध्वनि सहायक",
+      "roman": "dhvani sahaayak",
+      "category": "foundational",
+      "simple": "Aawaaz se baat karke kaam karne wala AI.",
+      "example": "Alexa aur Google Assistant voice assistants hain.",
+      "related": [
+        "Speech Recognition",
+        "Text-to-Speech",
+        "Chatbot"
+      ]
+    },
+    {
+      "term": "Copilot",
+      "abbr": "",
+      "hindi": "सह-चालक",
+      "roman": "sah-chaalak",
+      "category": "foundational",
+      "simple": "Aapke saath milkar kaam karta hua AI sahayak.",
+      "example": "GitHub Copilot code likhne mein madad karta hai.",
+      "related": [
+        "AI Agent",
+        "Generative AI"
+      ]
+    },
+    {
+      "term": "Digital Twin",
+      "abbr": "",
+      "hindi": "डिजिटल जुड़वा",
+      "roman": "digital judvaa",
+      "category": "foundational",
+      "simple": "Asli machine ya system ka virtual copy jo data se chalta hai.",
+      "example": "Factory ke machine ka digital twin maintenance predict karta hai.",
+      "related": [
+        "Simulation",
+        "IoT"
+      ]
+    },
+    {
+      "term": "Neuromorphic Computing",
+      "abbr": "",
+      "hindi": "तंत्रिका-अनुरूप संगणना",
+      "roman": "tantrika-anurup sangnana",
+      "category": "foundational",
+      "simple": "Dimag ke neurons jaisi hardware par chalne wali computing.",
+      "example": "Neuromorphic chips kam energy mein zyada kaam karti hain.",
+      "related": [
+        "Deep Learning",
+        "Edge AI"
+      ]
+    },
+    {
+      "term": "Quantum Machine Learning",
+      "abbr": "",
+      "hindi": "क्वांटम मशीन लर्निंग",
+      "roman": "quantum machine learning",
+      "category": "foundational",
+      "simple": "Quantum computers par chalne wali machine learning.",
+      "example": "Quantum ML mein qubits use hote hain normal bits ki jagah.",
+      "related": [
+        "Machine Learning",
+        "Compute"
+      ]
+    },
+    {
+      "term": "AI Winter",
+      "abbr": "",
+      "hindi": "एआई का शीतकाल",
+      "roman": "AI ka sheetakaal",
+      "category": "foundational",
+      "simple": "AI research mein rukawat aur funding kam hone ka daur.",
+      "example": "1970-80 ke dashak mein AI winter aaya tha.",
+      "related": [
+        "AI Ethics",
+        "Compute"
+      ]
+    },
+    {
+      "term": "Moore's Law",
+      "abbr": "",
+      "hindi": "मूर का नियम",
+      "roman": "Moore ka niyam",
+      "category": "foundational",
+      "simple": "Chip ki power lagbhag har do saal mein double hoti hai.",
+      "example": "Moore ke niyam ne GPU power ki growth batayi.",
+      "related": [
+        "Compute",
+        "GPU"
+      ]
+    },
+    {
+      "term": "Machine Learning",
+      "abbr": "ML",
+      "hindi": "मशीन लर्निंग (यांत्रिक अधिगम)",
+      "roman": "machine learning",
+      "category": "ml",
+      "simple": "Data se khud seekhkar prediction ya faisle karना, bina explicit rules ke.",
+      "example": "Netflix aapke dekhe shows se aapko agle shows suggest karta hai.",
+      "related": [
+        "Supervised Learning",
+        "Model",
+        "Deep Learning"
+      ]
+    },
+    {
+      "term": "Dataset",
+      "abbr": "",
+      "hindi": "डेटासेट (दत्तांश संग्रह)",
+      "roman": "dataset",
+      "category": "ml",
+      "simple": "Ek jagah rakha hua data ka collection.",
+      "example": "10,000 customer reviews ka dataset model train karne ke liye use hota hai.",
+      "related": [
+        "Training Data",
+        "Data Point"
+      ]
+    },
+    {
+      "term": "Data Point",
+      "abbr": "",
+      "hindi": "डेटा बिंदु",
+      "roman": "data bindu",
+      "category": "ml",
+      "simple": "Dataset ka ek record ya example.",
+      "example": "Ek customer ki umar aur kharid ek data point hai.",
+      "related": [
+        "Dataset",
+        "Feature"
+      ]
+    },
+    {
+      "term": "Training Data",
+      "abbr": "",
+      "hindi": "प्रशिक्षण डेटा",
+      "roman": "prashikshan data",
+      "category": "ml",
+      "simple": "Woh examples jinse model seekhta hai.",
+      "example": "Training data ke labels sahi hone chahiye.",
+      "related": [
+        "Dataset",
+        "Label",
+        "Model"
+      ]
+    },
+    {
+      "term": "Test Data",
+      "abbr": "",
+      "hindi": "परीक्षण डेटा",
+      "roman": "pareekshan data",
+      "category": "ml",
+      "simple": "Model ki quality measure karne ke liye alag rakha data.",
+      "example": "Test data par 95% accuracy aayi to model achha hai.",
+      "related": [
+        "Validation Data",
+        "Dataset",
+        "Baseline"
+      ]
+    },
+    {
+      "term": "Validation Data",
+      "abbr": "",
+      "hindi": "सत्यापन डेटा",
+      "roman": "satyapan data",
+      "category": "ml",
+      "simple": "Training ke dauran model tune karne ke liye data.",
+      "example": "Har epoch ke baad validation data par loss dekha jata hai.",
+      "related": [
+        "Test Data",
+        "Cross-validation"
+      ]
+    },
+    {
+      "term": "Supervised Learning",
+      "abbr": "",
+      "hindi": "पर्यवेक्षित अधिगम",
+      "roman": "paryaveshit adhigam",
+      "category": "ml",
+      "simple": "Sahi jawab (label) wale examples se seekhना.",
+      "example": "Spam email par spam label dekar model seekhता hai.",
+      "related": [
+        "Unsupervised Learning",
+        "Label",
+        "Classification"
+      ]
+    },
+    {
+      "term": "Unsupervised Learning",
+      "abbr": "",
+      "hindi": "अपर्यवेक्षित अधिगम",
+      "roman": "aparyaveshit adhigam",
+      "category": "ml",
+      "simple": "Bina label ke data mein khud pattern dhoondhना.",
+      "example": "Customers ko bina label ke unki kharid ke aadhar par groups mein baanta jata hai.",
+      "related": [
+        "Supervised Learning",
+        "Clustering"
+      ]
+    },
+    {
+      "term": "Semi-supervised Learning",
+      "abbr": "",
+      "hindi": "अर्ध-पर्यवेक्षित अधिगम",
+      "roman": "ardh-paryaveshit adhigam",
+      "category": "ml",
+      "simple": "Thoda label aur bahut saara data milkar seekhना.",
+      "example": "Sirf 100 images labelled hain, 10,000 bina label — semi-supervised kaam aata hai.",
+      "related": [
+        "Supervised Learning",
+        "Unsupervised Learning"
+      ]
+    },
+    {
+      "term": "Reinforcement Learning",
+      "abbr": "RL",
+      "hindi": "सुदृढ़ीकरण अधिगम",
+      "roman": "sudridhikaran adhigam",
+      "category": "ml",
+      "simple": "Reward aur penalty se trial-and-error karke seekhना.",
+      "example": "Game khelne wala AI har jeet par reward lekar behta hai.",
+      "related": [
+        "Reward Signal",
+        "Deep Learning"
+      ]
+    },
+    {
+      "term": "Reward Signal",
+      "abbr": "",
+      "hindi": "पुरस्कार संकेत",
+      "roman": "puraskaar sanket",
+      "category": "ml",
+      "simple": "RL mein agent ko mila positive ya negative feedback.",
+      "example": "Agent ko sahi move par +1 reward mila.",
+      "related": [
+        "Reinforcement Learning",
+        "RLHF"
+      ]
+    },
+    {
+      "term": "Self-supervised Learning",
+      "abbr": "",
+      "hindi": "स्व-पर्यवेक्षित अधिगम",
+      "roman": "sva-paryaveshit adhigam",
+      "category": "ml",
+      "simple": "Data khud hi apne labels banaata hai, jaise next word predict karna.",
+      "example": "LLM ka pre-training self-supervised learning hai.",
+      "related": [
+        "Masked Language Modeling",
+        "Next Token Prediction",
+        "Supervised Learning"
+      ]
+    },
+    {
+      "term": "Active Learning",
+      "abbr": "",
+      "hindi": "सक्रिय अधिगम",
+      "roman": "sakriya adhigam",
+      "category": "ml",
+      "simple": "Model khud poochता hai ki kaunse examples par label chahiye.",
+      "example": "Model uncertain samples ko label karne ke liye chunता hai.",
+      "related": [
+        "Annotation",
+        "Semi-supervised Learning"
+      ]
+    },
+    {
+      "term": "Online Learning",
+      "abbr": "",
+      "hindi": "ऑनलाइन अधिगम",
+      "roman": "online adhigam",
+      "category": "ml",
+      "simple": "Data aate hi model update hota rehta hai.",
+      "example": "Live cricket scores par model har ball ke baad update hota hai.",
+      "related": [
+        "Batch Learning",
+        "Drift"
+      ]
+    },
+    {
+      "term": "Batch Learning",
+      "abbr": "",
+      "hindi": "बैच अधिगम",
+      "roman": "batch adhigam",
+      "category": "ml",
+      "simple": "Saara data ek saath dekar model seekhना.",
+      "example": "Poore dataset ko GPU par train karna batch learning hai.",
+      "related": [
+        "Online Learning",
+        "Epoch"
+      ]
+    },
+    {
+      "term": "Model",
+      "abbr": "",
+      "hindi": "मॉडल",
+      "roman": "model",
+      "category": "ml",
+      "simple": "Training ke baad bana file jo input lekar output deta hai.",
+      "example": "Trained model photo dekhkar cat/dog batata hai.",
+      "related": [
+        "Training",
+        "Inference",
+        "Parameters"
+      ]
+    },
+    {
+      "term": "Algorithm",
+      "abbr": "",
+      "hindi": "एल्गोरिदम (कलन विधि)",
+      "roman": "algorithm",
+      "category": "ml",
+      "simple": "Problem solve karne ke steps ki list.",
+      "example": "Sorting ke liye bubble sort ek algorithm hai.",
+      "related": [
+        "Model",
+        "Optimization"
+      ]
+    },
+    {
+      "term": "Training",
+      "abbr": "",
+      "hindi": "प्रशिक्षण",
+      "roman": "prashikshan",
+      "category": "ml",
+      "simple": "Data dekar model ko seekhना.",
+      "example": "Model train karte 3 ghante lag gaye.",
+      "related": [
+        "Epoch",
+        "Loss Function",
+        "Fine-tuning"
+      ]
+    },
+    {
+      "term": "Inference",
+      "abbr": "",
+      "hindi": "अनुमान (इनफ़ेरेंस)",
+      "roman": "anumaan",
+      "category": "ml",
+      "simple": "Seekhe hue model se output nikalना.",
+      "example": "Model se prediction lene ko inference kehte hain.",
+      "related": [
+        "Model",
+        "Latency"
+      ]
+    },
+    {
+      "term": "Epoch",
+      "abbr": "",
+      "hindi": "एपॉक (प्रशिक्षण चक्र)",
+      "roman": "epoch",
+      "category": "ml",
+      "simple": "Poore training data par model ka ek complete round.",
+      "example": "10 epochs tak train karne par accuracy improve hui.",
+      "related": [
+        "Batch",
+        "Iteration",
+        "Training"
+      ]
+    },
+    {
+      "term": "Batch",
+      "abbr": "",
+      "hindi": "बैच (खंड)",
+      "roman": "batch",
+      "category": "ml",
+      "simple": "Ek baar mein diya gaya chhota data ka hissa.",
+      "example": "Batch size 32 matlab ek baar 32 samples.",
+      "related": [
+        "Epoch",
+        "Iteration",
+        "Gradient Descent"
+      ]
+    },
+    {
+      "term": "Iteration",
+      "abbr": "",
+      "hindi": "पुनरावृत्ति (इटरेशन)",
+      "roman": "punaravrutti",
+      "category": "ml",
+      "simple": "Model ke weights ka ek chhota update.",
+      "example": "Ek iteration mein ek batch process hota hai.",
+      "related": [
+        "Batch",
+        "Epoch"
+      ]
+    },
+    {
+      "term": "Learning Rate",
+      "abbr": "",
+      "hindi": "सीखने की दर",
+      "roman": "seekhne ki dar",
+      "category": "ml",
+      "simple": "Har step par model kitna badlega, yeh control karta hai.",
+      "example": "Learning rate bahut zyada ho to model stable nahi hota.",
+      "related": [
+        "Gradient Descent",
+        "Hyperparameter"
+      ]
+    },
+    {
+      "term": "Gradient Descent",
+      "abbr": "",
+      "hindi": "ढलान अवरोह (ग्रेडिएंट डिसेंट)",
+      "roman": "dhalan avaroh",
+      "category": "ml",
+      "simple": "Loss ko ghataane ke liye step-by-step dabav lagana.",
+      "example": "Gradient descent se model weights ko best value tak le jate hain.",
+      "related": [
+        "Loss Function",
+        "Learning Rate",
+        "Backpropagation"
+      ]
+    },
+    {
+      "term": "Stochastic Gradient Descent",
+      "abbr": "SGD",
+      "hindi": "स्टोकेस्टिक ढलान अवरोह",
+      "roman": "stochastic dhalan avaroh",
+      "category": "ml",
+      "simple": "Har step par ek random sample se update karna.",
+      "example": "SGD training ko faster aur noisy banata hai.",
+      "related": [
+        "Gradient Descent",
+        "Batch"
+      ]
+    },
+    {
+      "term": "Backpropagation",
+      "abbr": "",
+      "hindi": "पश्च प्रसारण",
+      "roman": "pashch prasaaran",
+      "category": "ml",
+      "simple": "Galti ko peeche bhejkar weights ko sudharना.",
+      "example": "Backpropagation se har layer ke weights update hote hain.",
+      "related": [
+        "Gradient Descent",
+        "Loss Function",
+        "Neural Network"
+      ]
+    },
+    {
+      "term": "Loss Function",
+      "abbr": "",
+      "hindi": "हानि फलन (लॉस फ़ंक्शन)",
+      "roman": "haani faln",
+      "category": "ml",
+      "simple": "Model ki galti ko measure karne wala formula.",
+      "example": "Jitna loss kam, utna model better.",
+      "related": [
+        "Gradient Descent",
+        "Objective Function",
+        "Cross-Entropy"
+      ]
+    },
+    {
+      "term": "Objective Function",
+      "abbr": "",
+      "hindi": "उद्देश्य फलन",
+      "roman": "uddeshya faln",
+      "category": "ml",
+      "simple": "Maximize ya minimize karne wali value.",
+      "example": "Model ka objective loss ko minimize karna hota hai.",
+      "related": [
+        "Loss Function",
+        "Optimization"
+      ]
+    },
+    {
+      "term": "Optimization",
+      "abbr": "",
+      "hindi": "अनुकूलन (ऑप्टिमाइज़ेशन)",
+      "roman": "anukoolan",
+      "category": "ml",
+      "simple": "Best possible weights dhoondhना.",
+      "example": "Optimizer Adam use karke optimization ki gayi.",
+      "related": [
+        "Gradient Descent",
+        "Learning Rate"
+      ]
+    },
+    {
+      "term": "Regularization",
+      "abbr": "",
+      "hindi": "नियमितीकरण",
+      "roman": "niyamitikaran",
+      "category": "ml",
+      "simple": "Model ko simple rakhne ka tareeka, taaki overfitting na ho.",
+      "example": "L2 regularization weights ko chhota rakhta hai.",
+      "related": [
+        "Overfitting",
+        "Dropout"
+      ]
+    },
+    {
+      "term": "Overfitting",
+      "abbr": "",
+      "hindi": "अति-अनुकूलन (ओवरफ़िटिंग)",
+      "roman": "ati-anukoolan",
+      "category": "ml",
+      "simple": "Training data ratt lena, naye data par fail hona.",
+      "example": "Model ne training data yaad kar liya, test par galat jawab diya.",
+      "related": [
+        "Underfitting",
+        "Regularization",
+        "Generalization"
+      ]
+    },
+    {
+      "term": "Underfitting",
+      "abbr": "",
+      "hindi": "अंडरफ़िटिंग (अपर्याप्त अनुकूलन)",
+      "roman": "underfitting",
+      "category": "ml",
+      "simple": "Model itna simple hai ki pattern tak nahi seekh paaya.",
+      "example": "Line use karke complex data fit karne par underfitting hui.",
+      "related": [
+        "Overfitting",
+        "Baseline"
+      ]
+    },
+    {
+      "term": "Generalization",
+      "abbr": "",
+      "hindi": "सामान्यीकरण",
+      "roman": "saamanyikaran",
+      "category": "ml",
+      "simple": "Naye, dekhe nahi data par sahi result dena.",
+      "example": "Generalization ke bina model sirf exam mein yaad se likhta hai.",
+      "related": [
+        "Overfitting",
+        "Test Data"
+      ]
+    },
+    {
+      "term": "Statistical Bias",
+      "abbr": "",
+      "hindi": "सांख्यिकीय पूर्वाग्रह",
+      "roman": "sankhyikiya poorvaagrah",
+      "category": "ml",
+      "simple": "Model ka niyamit taur par ek taraf jhukना.",
+      "example": "Har image mein dog hi dhoondhna bias hai.",
+      "related": [
+        "Bias-Variance Tradeoff",
+        "Fairness"
+      ]
+    },
+    {
+      "term": "Variance",
+      "abbr": "",
+      "hindi": "प्रसरण (वेरियंस)",
+      "roman": "prasaran",
+      "category": "ml",
+      "simple": "Model ka training data ke hisaab se badalता rehना.",
+      "example": "High variance ka matlab model data ke noise ko bhi seekh gaya.",
+      "related": [
+        "Bias-Variance Tradeoff",
+        "Overfitting"
+      ]
+    },
+    {
+      "term": "Bias-Variance Tradeoff",
+      "abbr": "",
+      "hindi": "पूर्वाग्रह-प्रसरण समतुलन",
+      "roman": "poorvaagrah-prasaran samtulan",
+      "category": "ml",
+      "simple": "Simple aur complex model ke beech sahi balance.",
+      "example": "Bahut simple model underfit, bahut complex overfit karta hai.",
+      "related": [
+        "Statistical Bias",
+        "Variance",
+        "Regularization"
+      ]
+    },
+    {
+      "term": "Cross-validation",
+      "abbr": "",
+      "hindi": "अनुप्रस्थ-सत्यापन",
+      "roman": "anuprasth-satyapan",
+      "category": "ml",
+      "simple": "Data ko baar-baar taqkar model test karna.",
+      "example": "5-fold cross-validation results ko zyada bharosemand banata hai.",
+      "related": [
+        "Validation Data",
+        "Test Data"
+      ]
+    },
+    {
+      "term": "Feature",
+      "abbr": "",
+      "hindi": "विशेषता (फ़ीचर)",
+      "roman": "visheshta",
+      "category": "ml",
+      "simple": "Input ka woh hissa jo prediction mein madad karta hai.",
+      "example": "Ghar ka size aur location price predict karne ke features hain.",
+      "related": [
+        "Feature Engineering",
+        "Data Point",
+        "Feature Selection"
+      ]
+    },
+    {
+      "term": "Feature Engineering",
+      "abbr": "",
+      "hindi": "विशेषता निर्माण",
+      "roman": "visheshta nirmaan",
+      "category": "ml",
+      "simple": "Sahi features banane ka kaam.",
+      "example": "Date se din aur mahina nikalna feature engineering hai.",
+      "related": [
+        "Feature",
+        "Feature Selection"
+      ]
+    },
+    {
+      "term": "Feature Selection",
+      "abbr": "",
+      "hindi": "विशेषता चयन",
+      "roman": "visheshta chayan",
+      "category": "ml",
+      "simple": "Sirf zaroori features ka chunaav.",
+      "example": "Bekar features hatane se model better banta hai.",
+      "related": [
+        "Feature Engineering",
+        "Feature"
+      ]
+    },
+    {
+      "term": "Label",
+      "abbr": "",
+      "hindi": "लेबल (चिह्नांक)",
+      "roman": "label",
+      "category": "ml",
+      "simple": "Training example ka sahi jawab.",
+      "example": "Photo par cat label lagana zaroori hai.",
+      "related": [
+        "Supervised Learning",
+        "Ground Truth",
+        "Annotation"
+      ]
+    },
+    {
+      "term": "Ground Truth",
+      "abbr": "",
+      "hindi": "मूल सत्य",
+      "roman": "mool satya",
+      "category": "ml",
+      "simple": "Duniya ka asli sahi jawab jisse model seekhta hai.",
+      "example": "Doctor ka final diagnosis ground truth maana jata hai.",
+      "related": [
+        "Label",
+        "Annotation"
+      ]
+    },
+    {
+      "term": "Annotation",
+      "abbr": "",
+      "hindi": "टिप्पणीकरण (एनोटेशन)",
+      "roman": "tippanikaran",
+      "category": "ml",
+      "simple": "Data par labels aur tags lagane ka kaam.",
+      "example": "Images par boxes draw karna annotation hai.",
+      "related": [
+        "Label",
+        "Ground Truth",
+        "Data Cleaning"
+      ]
+    },
+    {
+      "term": "Data Cleaning",
+      "abbr": "",
+      "hindi": "डेटा सफ़ाई",
+      "roman": "data safai",
+      "category": "ml",
+      "simple": "Galtiyaan aur duplicates hatana.",
+      "example": "Duplicate rows hatane se data clean ho gaya.",
+      "related": [
+        "Data Quality",
+        "Missing Values"
+      ]
+    },
+    {
+      "term": "Data Augmentation",
+      "abbr": "",
+      "hindi": "डेटा वृद्धि",
+      "roman": "data vriddhi",
+      "category": "ml",
+      "simple": "Data ko palatkar aur banaakar training data badhana.",
+      "example": "Image ko ghumakar aur crop karke dataset badhaya.",
+      "related": [
+        "Synthetic Data",
+        "Overfitting",
+        "Training Data"
+      ]
+    },
+    {
+      "term": "Synthetic Data",
+      "abbr": "",
+      "hindi": "संश्लेषित डेटा",
+      "roman": "sansleshit data",
+      "category": "ml",
+      "simple": "Computer se banaaya gaya nakli data.",
+      "example": "Fake faces generate karke face recognition model train kiya gaya.",
+      "related": [
+        "Data Augmentation",
+        "Deepfake"
+      ]
+    },
+    {
+      "term": "Imbalanced Data",
+      "abbr": "",
+      "hindi": "असंतुलित डेटा",
+      "roman": "asantulit data",
+      "category": "ml",
+      "simple": "Ek category ka data bahut zyada, doosri kam.",
+      "example": "Fraud cases 1% hain, baaki 99% normal — imbalanced data.",
+      "related": [
+        "Class Imbalance",
+        "Resampling"
+      ]
+    },
+    {
+      "term": "Outlier",
+      "abbr": "",
+      "hindi": "बाह्यमान (आउटलायर)",
+      "roman": "baahyamaan",
+      "category": "ml",
+      "simple": "Baaki data se bilkul alag value.",
+      "example": "50 saal ki umar wala customer ek outlier hai.",
+      "related": [
+        "Anomaly Detection",
+        "Data Cleaning"
+      ]
+    },
+    {
+      "term": "Missing Values",
+      "abbr": "",
+      "hindi": "लुप्त मान",
+      "roman": "lupt maan",
+      "category": "ml",
+      "simple": "Data mein khaali jagah (NaN).",
+      "example": "Kuch customers ne umar nahi bhari, missing values hain.",
+      "related": [
+        "Data Cleaning",
+        "Data Quality"
+      ]
+    },
+    {
+      "term": "Normalization",
+      "abbr": "",
+      "hindi": "सामान्यीकरण (नॉर्मलाइज़ेशन)",
+      "roman": "saamanyikaran",
+      "category": "ml",
+      "simple": "Numbers ko ek hi scale mein laana, jaise 0 se 1.",
+      "example": "Features ko 0-1 scale par laane se training better hui.",
+      "related": [
+        "Standardization",
+        "Feature Engineering"
+      ]
+    },
+    {
+      "term": "Standardization",
+      "abbr": "",
+      "hindi": "मानकीकरण",
+      "roman": "maanakikaran",
+      "category": "ml",
+      "simple": "Mean 0 aur standard deviation 1 karna.",
+      "example": "Z-score standardization model ko help karta hai.",
+      "related": [
+        "Normalization",
+        "Standard Deviation"
+      ]
+    },
+    {
+      "term": "Encoding",
+      "abbr": "",
+      "hindi": "सांकेतीकरण (एनकोडिंग)",
+      "roman": "sanketikaran",
+      "category": "ml",
+      "simple": "Text ya categories ko numbers mein badalना.",
+      "example": "City names ko numbers mein badalna encoding hai.",
+      "related": [
+        "One-hot Encoding",
+        "Embedding"
+      ]
+    },
+    {
+      "term": "One-hot Encoding",
+      "abbr": "",
+      "hindi": "वन-हॉट एनकोडिंग",
+      "roman": "one-hot encoding",
+      "category": "ml",
+      "simple": "Har category ke liye ek alag 0/1 column.",
+      "example": "3 categories ke liye 3 columns ban gaye.",
+      "related": [
+        "Encoding",
+        "Feature Engineering"
+      ]
+    },
+    {
+      "term": "Pipeline",
+      "abbr": "",
+      "hindi": "पाइपलाइन",
+      "roman": "pipeline",
+      "category": "ml",
+      "simple": "Data ke saare steps ka chain.",
+      "example": "Data clean, transform, train — sab ek pipeline mein.",
+      "related": [
+        "ETL",
+        "MLOps"
+      ]
+    },
+    {
+      "term": "Baseline",
+      "abbr": "",
+      "hindi": "आधार रेखा",
+      "roman": "aadhaar rekhaa",
+      "category": "ml",
+      "simple": "Sabse simple model jo minimum performance deta hai.",
+      "example": "Sabse pehle baseline banaya, phir usse better model banaya.",
+      "related": [
+        "Model",
+        "Benchmark"
+      ]
+    },
+    {
+      "term": "Ensemble",
+      "abbr": "",
+      "hindi": "समूह विधि (एनसेम्बल)",
+      "roman": "samuh vidhi",
+      "category": "ml",
+      "simple": "Kai models ka group milkar better result dena.",
+      "example": "Kai models ki voting se final answer nikala.",
+      "related": [
+        "Bagging",
+        "Boosting",
+        "Random Forest"
+      ]
+    },
+    {
+      "term": "Bagging",
+      "abbr": "",
+      "hindi": "बैगिंग",
+      "roman": "bagging",
+      "category": "ml",
+      "simple": "Models ko alag data par train karke average lena.",
+      "example": "Bagging se variance kam hota hai.",
+      "related": [
+        "Ensemble",
+        "Random Forest"
+      ]
+    },
+    {
+      "term": "Boosting",
+      "abbr": "",
+      "hindi": "बूस्टिंग",
+      "roman": "boosting",
+      "category": "ml",
+      "simple": "Models ko sequence mein rakhkar galtiyan dur karna.",
+      "example": "Boosting har model ko pichhli galti par focus karaati hai.",
+      "related": [
+        "Ensemble",
+        "Gradient Boosting"
+      ]
+    },
+    {
+      "term": "Random Forest",
+      "abbr": "",
+      "hindi": "यादृच्छिक वन",
+      "roman": "yaadrachchhik van",
+      "category": "ml",
+      "simple": "Bahut saare decision trees ka ensemble.",
+      "example": "Random forest se accurate predictions aati hain.",
+      "related": [
+        "Decision Tree",
+        "Bagging",
+        "Ensemble"
+      ]
+    },
+    {
+      "term": "Decision Tree",
+      "abbr": "",
+      "hindi": "निर्णय वृक्ष",
+      "roman": "nirnay vriksha",
+      "category": "ml",
+      "simple": "Haan/na questions poochkar faisle letा hai.",
+      "example": "Paisa udhaar dena hai ya nahi — decision tree se tay kiya.",
+      "related": [
+        "Random Forest",
+        "Classification"
+      ]
+    },
+    {
+      "term": "Gradient Boosting",
+      "abbr": "",
+      "hindi": "ढलान प्रबलन",
+      "roman": "dhalan prabalan",
+      "category": "ml",
+      "simple": "Galti par focus karke models ko strong karna.",
+      "example": "Gradient boosting competitions mein jeetती hai.",
+      "related": [
+        "Boosting",
+        "XGBoost",
+        "Loss Function"
+      ]
+    },
+    {
+      "term": "XGBoost",
+      "abbr": "",
+      "hindi": "एक्सजीबूस्ट",
+      "roman": "xgboost",
+      "category": "ml",
+      "simple": "Popular gradient boosting library.",
+      "example": "XGBoost tabular data ke competitions mein best rahta hai.",
+      "related": [
+        "Gradient Boosting",
+        "Boosting"
+      ]
+    },
+    {
+      "term": "Support Vector Machine",
+      "abbr": "SVM",
+      "hindi": "समर्थन सदिश यंत्र",
+      "roman": "samarthan sadish yantra",
+      "category": "ml",
+      "simple": "Data ke groups ke beech sabse bada margin khinchता hai.",
+      "example": "SVM text classification mein achha kaam karta hai.",
+      "related": [
+        "Classification",
+        "Kernel Trick"
+      ]
+    },
+    {
+      "term": "K-Nearest Neighbors",
+      "abbr": "KNN",
+      "hindi": "के-निकटतम पड़ोसी",
+      "roman": "k-nikatatam padosi",
+      "category": "ml",
+      "simple": "Nearby points dekhar class tay karta hai.",
+      "example": "Padosi makaan ke daam se is ghar ka daam andaza lagaya.",
+      "related": [
+        "Classification",
+        "Regression"
+      ]
+    },
+    {
+      "term": "K-Means Clustering",
+      "abbr": "",
+      "hindi": "के-माध्य समूहीकरण",
+      "roman": "k-maadhya samoohikaran",
+      "category": "ml",
+      "simple": "Data ko k centers ke around groups mein baantना.",
+      "example": "Customers ko 3 clusters mein baanta.",
+      "related": [
+        "Clustering",
+        "Unsupervised Learning"
+      ]
+    },
+    {
+      "term": "DBSCAN",
+      "abbr": "",
+      "hindi": "डीबीस्कैन",
+      "roman": "dbscan",
+      "category": "ml",
+      "simple": "Density ke hisaab se clusters banata hai.",
+      "example": "DBSCAN ajeeb shapes ke clusters pakad leta hai.",
+      "related": [
+        "Clustering",
+        "Anomaly Detection"
+      ]
+    },
+    {
+      "term": "Hierarchical Clustering",
+      "abbr": "",
+      "hindi": "स्तरीय समूहीकरण",
+      "roman": "stariya samoohikaran",
+      "category": "ml",
+      "simple": "Clusters ka darakht (tree) banta hai.",
+      "example": "Hierarchical clustering se groups ka naksha milta hai.",
+      "related": [
+        "Clustering",
+        "Dendrogram"
+      ]
+    },
+    {
+      "term": "Principal Component Analysis",
+      "abbr": "PCA",
+      "hindi": "प्रमुख घटक विश्लेषण",
+      "roman": "pramukh ghatak vishleshan",
+      "category": "ml",
+      "simple": "Data ke dimensions kam karke asli baat rakhना.",
+      "example": "PCA se 100 features ko 10 components mein kam kiya.",
+      "related": [
+        "Dimensionality Reduction",
+        "Eigenvector"
+      ]
+    },
+    {
+      "term": "Dimensionality Reduction",
+      "abbr": "",
+      "hindi": "विमीयता घटाना",
+      "roman": "vimiyata ghatana",
+      "category": "ml",
+      "simple": "Features ki sankhya kam karna.",
+      "example": "Bahut saare features se dimensionality reduction zaroori hai.",
+      "related": [
+        "Principal Component Analysis",
+        "t-SNE",
+        "Feature Selection"
+      ]
+    },
+    {
+      "term": "t-SNE",
+      "abbr": "",
+      "hindi": "टी-एसएनई",
+      "roman": "t-sne",
+      "category": "ml",
+      "simple": "High-dimensional data ko 2D mein dikhar samjhाना.",
+      "example": "t-SNE plot se clusters saaf dikhte hain.",
+      "related": [
+        "Dimensionality Reduction",
+        "UMAP"
+      ]
+    },
+    {
+      "term": "UMAP",
+      "abbr": "",
+      "hindi": "यूमैप",
+      "roman": "umap",
+      "category": "ml",
+      "simple": "t-SNE jaisa visualization aur dimension reduction tool.",
+      "example": "UMAP tez bhi hai aur structure bhi rakhta hai.",
+      "related": [
+        "t-SNE",
+        "Dimensionality Reduction"
+      ]
+    },
+    {
+      "term": "Anomaly Detection",
+      "abbr": "",
+      "hindi": "विसंगति पहचान",
+      "roman": "visangati pahchan",
+      "category": "ml",
+      "simple": "Ajeeb (abnormal) cheezon ko pakadना.",
+      "example": "Credit card par achanak bada kharch — anomaly detection ne flag kiya.",
+      "related": [
+        "Outlier",
+        "Fraud Detection"
+      ]
+    },
+    {
+      "term": "Recommendation System",
+      "abbr": "",
+      "hindi": "अनुशंसा प्रणाली",
+      "roman": "anushansaa pranali",
+      "category": "ml",
+      "simple": "User ko pasand ke hisaab se cheezein suggest karna.",
+      "example": "Amazon har user ko alag products dikhata hai.",
+      "related": [
+        "Collaborative Filtering",
+        "Content-based Filtering"
+      ]
+    },
+    {
+      "term": "Collaborative Filtering",
+      "abbr": "",
+      "hindi": "सहयोगी छाँट",
+      "roman": "sahyogi chhaant",
+      "category": "ml",
+      "simple": "Logon ke common pasand se prediction karna.",
+      "example": "Aapke jaisे logon ko yeh film pasand aayi, to aapko bhi suggest kiya.",
+      "related": [
+        "Recommendation System",
+        "Content-based Filtering"
+      ]
+    },
+    {
+      "term": "Content-based Filtering",
+      "abbr": "",
+      "hindi": "सामग्री-आधारित छाँट",
+      "roman": "saamagri-aadhaarit chhaant",
+      "category": "ml",
+      "simple": "Cheez ki features dekhar similar items dhoondhना.",
+      "example": "Action movies dekhne wale ko action movies suggest hoti hain.",
+      "related": [
+        "Recommendation System",
+        "Collaborative Filtering"
+      ]
+    },
+    {
+      "term": "Time Series",
+      "abbr": "",
+      "hindi": "समय श्रृंखला",
+      "roman": "samay shrinkhalaa",
+      "category": "ml",
+      "simple": "Samay ke saath badalta data, jaise stock price.",
+      "example": "Aaj ke bazaar ki price kal ki price se compare hoti hai.",
+      "related": [
+        "Forecasting",
+        "Time Series Analysis"
+      ]
+    },
+    {
+      "term": "Forecasting",
+      "abbr": "",
+      "hindi": "पूर्वानुमान",
+      "roman": "poorvaanumaan",
+      "category": "ml",
+      "simple": "Data dekhar future ki bhavishyavani karna.",
+      "example": "Agle mahine ki bikri ka forecast lagaya.",
+      "related": [
+        "Time Series",
+        "Regression"
+      ]
+    },
+    {
+      "term": "Classification",
+      "abbr": "",
+      "hindi": "वर्गीकरण",
+      "roman": "vargikaran",
+      "category": "ml",
+      "simple": "Cheez ko category mein rakhना.",
+      "example": "Email spam ya ham — classification.",
+      "related": [
+        "Regression",
+        "Supervised Learning"
+      ]
+    },
+    {
+      "term": "Regression",
+      "abbr": "",
+      "hindi": "प्रतिगमन",
+      "roman": "pratigaman",
+      "category": "ml",
+      "simple": "Number predict karna, jaise price ya temperature.",
+      "example": "Ghar ki price ka andaza regression se lagaya.",
+      "related": [
+        "Classification",
+        "Linear Regression"
+      ]
+    },
+    {
+      "term": "Clustering",
+      "abbr": "",
+      "hindi": "समूहीकरण",
+      "roman": "samoohikaran",
+      "category": "ml",
+      "simple": "Bina labels ke data ko groups mein baantना.",
+      "example": "Customers ko unke kharid ke aadhar par groups mein baanta.",
+      "related": [
+        "K-Means Clustering",
+        "Unsupervised Learning"
+      ]
+    },
+    {
+      "term": "Confusion Matrix",
+      "abbr": "",
+      "hindi": "भ्रम मैट्रिक्स",
+      "roman": "bhram matrix",
+      "category": "ml",
+      "simple": "Model ke sahi-galat answers ka table.",
+      "example": "Confusion matrix se pata chala ki model dog ko cat bhi keh raha tha.",
+      "related": [
+        "Precision",
+        "Recall",
+        "F1 Score"
+      ]
+    },
+    {
+      "term": "Precision",
+      "abbr": "",
+      "hindi": "परिशुद्धता",
+      "roman": "parishuddhataa",
+      "category": "ml",
+      "simple": "Model ne jo positive kaha, usme se kitne sahi the.",
+      "example": "Spam bola gaya 100 mein se 90 sach mein spam the — precision 90%.",
+      "related": [
+        "Recall",
+        "F1 Score",
+        "Confusion Matrix"
+      ]
+    },
+    {
+      "term": "Recall",
+      "abbr": "",
+      "hindi": "स्मरण (रिकॉल)",
+      "roman": "smaran",
+      "category": "ml",
+      "simple": "Saare asli positives mein se kitne model ko pakde.",
+      "example": "100 spam mein se 80 pakde — recall 80%.",
+      "related": [
+        "Precision",
+        "F1 Score",
+        "Confusion Matrix"
+      ]
+    },
+    {
+      "term": "F1 Score",
+      "abbr": "",
+      "hindi": "एफ1 स्कोर",
+      "roman": "f1 score",
+      "category": "ml",
+      "simple": "Precision aur recall ka balanced measure.",
+      "example": "F1 score 0.85 matlab model balanced hai.",
+      "related": [
+        "Precision",
+        "Recall"
+      ]
+    },
+    {
+      "term": "ROC-AUC",
+      "abbr": "",
+      "hindi": "आरओसी-एयूसी",
+      "roman": "roc-auc",
+      "category": "ml",
+      "simple": "Model kitna achha classes alag kar रहा hai.",
+      "example": "AUC 0.9 matlab bahut achha classifier.",
+      "related": [
+        "Classification",
+        "Precision"
+      ]
+    },
+    {
+      "term": "Mean Absolute Error",
+      "abbr": "MAE",
+      "hindi": "मध्य निरपेक्ष त्रुटि",
+      "roman": "madhya nirapeksh truti",
+      "category": "ml",
+      "simple": "Prediction aur asli value ke farak ka average.",
+      "example": "MAE 2 matlab predictions average 2 unit door hain.",
+      "related": [
+        "RMSE",
+        "Regression"
+      ]
+    },
+    {
+      "term": "Root Mean Squared Error",
+      "abbr": "RMSE",
+      "hindi": "मूल मध्य वर्ग त्रुटि",
+      "roman": "mool madhya varg truti",
+      "category": "ml",
+      "simple": "Bade errors ko zyada weight detा average.",
+      "example": "RMSE bada ho to koi ek badi galti hai.",
+      "related": [
+        "Mean Absolute Error",
+        "Regression"
+      ]
+    },
+    {
+      "term": "R-squared",
+      "abbr": "R²",
+      "hindi": "आर-वर्ग",
+      "roman": "ar-varg",
+      "category": "ml",
+      "simple": "Model data kitna achha explain karta hai (0 se 1).",
+      "example": "R² = 0.9 matlab model 90% variation samjha raha hai.",
+      "related": [
+        "Regression",
+        "Correlation"
+      ]
+    },
+    {
+      "term": "Logistic Regression",
+      "abbr": "",
+      "hindi": "लॉजिस्टिक प्रतिगमन",
+      "roman": "logistic pratigaman",
+      "category": "ml",
+      "simple": "0 se 1 ke beech probability predict karta hai.",
+      "example": "Logistic regression se customer churn ki possibility nikali.",
+      "related": [
+        "Regression",
+        "Classification"
+      ]
+    },
+    {
+      "term": "Linear Regression",
+      "abbr": "",
+      "hindi": "रैखिक प्रतिगमन",
+      "roman": "raikhik pratigaman",
+      "category": "ml",
+      "simple": "Data par ek seedhi line fit karta hai.",
+      "example": "Linear regression se ghar ke size aur price ke beech relation nikala.",
+      "related": [
+        "Regression",
+        "Logistic Regression"
+      ]
+    },
+    {
+      "term": "Naive Bayes",
+      "abbr": "",
+      "hindi": "भोला बेय्स",
+      "roman": "bhola bayes",
+      "category": "ml",
+      "simple": "Probability par based simple classifier.",
+      "example": "Naive Bayes spam filter ke liye use hotा hai.",
+      "related": [
+        "Bayesian Inference",
+        "Classification"
+      ]
+    },
+    {
+      "term": "Markov Chain",
+      "abbr": "",
+      "hindi": "मार्कोव श्रृंखला",
+      "roman": "markov shrinkhalaa",
+      "category": "ml",
+      "simple": "Agli state sirf pichhli state par depend karti hai.",
+      "example": "Weather prediction mein aaj ka mausam kal par depend karta hai.",
+      "related": [
+        "Bayesian Inference",
+        "Time Series"
+      ]
+    },
+    {
+      "term": "Monte Carlo Method",
+      "abbr": "",
+      "hindi": "मोंटे कार्लो विधि",
+      "roman": "monte carlo vidhi",
+      "category": "ml",
+      "simple": "Random sampling se approximate answer nikalना.",
+      "example": "Monte Carlo se project ke kharchे ka andaza lagaya.",
+      "related": [
+        "Bayesian Inference",
+        "Simulation"
+      ]
+    },
+    {
+      "term": "Deep Learning",
+      "abbr": "DL",
+      "hindi": "गहन अधिगम (डीप लर्निंग)",
+      "roman": "gahan adhigam",
+      "category": "dl",
+      "simple": "Kai layers wale neural networks se seekhना.",
+      "example": "Deep learning se photo se chehre pehchane jaate hain.",
+      "related": [
+        "Neural Network",
+        "Machine Learning",
+        "CNN"
+      ]
+    },
+    {
+      "term": "Neural Network",
+      "abbr": "",
+      "hindi": "तंत्रिका नेटवर्क",
+      "roman": "tantrika network",
+      "category": "dl",
+      "simple": "Dimag ke neurons se inspired, numbers ki layers.",
+      "example": "Neural network text aur images dono seekh सकता है.",
+      "related": [
+        "Deep Learning",
+        "Neuron",
+        "Backpropagation"
+      ]
+    },
+    {
+      "term": "Neuron",
+      "abbr": "",
+      "hindi": "तंत्रिका-कोशिका (न्यूरॉन)",
+      "roman": "tantrika-koshika",
+      "category": "dl",
+      "simple": "Neural network ka basic unit jo input ko weight se multiply karta hai.",
+      "example": "Ek neuron input lekar ek number deta hai.",
+      "related": [
+        "Neural Network",
+        "Weight",
+        "Activation Function"
+      ]
+    },
+    {
+      "term": "Layer",
+      "abbr": "",
+      "hindi": "परत",
+      "roman": "parat",
+      "category": "dl",
+      "simple": "Neural network ki ek row of neurons.",
+      "example": "Model mein 5 layers hain.",
+      "related": [
+        "Neuron",
+        "Hidden Layer",
+        "Deep Learning"
+      ]
+    },
+    {
+      "term": "Input Layer",
+      "abbr": "",
+      "hindi": "इनपुट परत",
+      "roman": "input parat",
+      "category": "dl",
+      "simple": "Jahan raw data aata hai.",
+      "example": "Image ke pixels input layer mein jate hain.",
+      "related": [
+        "Layer",
+        "Output Layer"
+      ]
+    },
+    {
+      "term": "Hidden Layer",
+      "abbr": "",
+      "hindi": "गुप्त परत",
+      "roman": "gupt parat",
+      "category": "dl",
+      "simple": "Beech ki layers jo features seekhti hain.",
+      "example": "Hidden layers hi asli kaam karti hain.",
+      "related": [
+        "Layer",
+        "Deep Learning"
+      ]
+    },
+    {
+      "term": "Output Layer",
+      "abbr": "",
+      "hindi": "आउटपुट परत",
+      "roman": "output parat",
+      "category": "dl",
+      "simple": "Final answer wali layer.",
+      "example": "Output layer se cat/dog ka faisla aata hai.",
+      "related": [
+        "Layer",
+        "Softmax"
+      ]
+    },
+    {
+      "term": "Weight",
+      "abbr": "",
+      "hindi": "वज़न (वेट)",
+      "roman": "vazan",
+      "category": "dl",
+      "simple": "Model ke andar ki numbers jo training mein set hotी hain.",
+      "example": "Weights train hote hain, inputs nahi.",
+      "related": [
+        "Neuron",
+        "Bias Term",
+        "Parameters"
+      ]
+    },
+    {
+      "term": "Bias Term",
+      "abbr": "",
+      "hindi": "विस्थापनांक (बायस)",
+      "roman": "visthaapanaank",
+      "category": "dl",
+      "simple": "Layer ke result mein jodne wala constant.",
+      "example": "Bias term se line ko upar-neeche kiya ja sakta hai.",
+      "related": [
+        "Weight",
+        "Neuron"
+      ]
+    },
+    {
+      "term": "Parameters",
+      "abbr": "",
+      "hindi": "मापदंड (पैरामीटर)",
+      "roman": "maapadand",
+      "category": "dl",
+      "simple": "Model ke seekhe hue numbers (weights + biases).",
+      "example": "Is model ke 7 billion parameters hain.",
+      "related": [
+        "Weight",
+        "Bias Term",
+        "Model"
+      ]
+    },
+    {
+      "term": "Activation Function",
+      "abbr": "",
+      "hindi": "सक्रियता फलन",
+      "roman": "sakriyataa faln",
+      "category": "dl",
+      "simple": "Tay karta hai ki neuron fire kare ya nahi.",
+      "example": "Activation function bina model sirf linear reh jaata hai.",
+      "related": [
+        "Neuron",
+        "ReLU",
+        "Sigmoid"
+      ]
+    },
+    {
+      "term": "ReLU",
+      "abbr": "",
+      "hindi": "रेलू (ऋणात्मक शून्यक)",
+      "roman": "relu",
+      "category": "dl",
+      "simple": "Positive values rakhta hai, negative ko 0 kar detा hai.",
+      "example": "ReLU sabse zyada use hone wala activation hai.",
+      "related": [
+        "Activation Function",
+        "Sigmoid"
+      ]
+    },
+    {
+      "term": "Sigmoid",
+      "abbr": "",
+      "hindi": "सिग्मॉइड",
+      "roman": "sigmoid",
+      "category": "dl",
+      "simple": "Output ko 0 se 1 ke beech squeeze karta hai.",
+      "example": "Sigmoid probability nikalne ke liye use hota hai.",
+      "related": [
+        "Activation Function",
+        "Softmax",
+        "Logistic Regression"
+      ]
+    },
+    {
+      "term": "Tanh",
+      "abbr": "",
+      "hindi": "टैन्ह",
+      "roman": "tanh",
+      "category": "dl",
+      "simple": "Output ko -1 se 1 ke beech laata hai.",
+      "example": "Tanh hidden layers mein use hota hai.",
+      "related": [
+        "Activation Function",
+        "Sigmoid"
+      ]
+    },
+    {
+      "term": "Softmax",
+      "abbr": "",
+      "hindi": "सॉफ़्टमैक्स",
+      "roman": "softmax",
+      "category": "dl",
+      "simple": "Probabilities mein badalta hai, sab ka total 1.",
+      "example": "Softmax se 3 classes ki probabilities mili.",
+      "related": [
+        "Activation Function",
+        "Classification",
+        "Output Layer"
+      ]
+    },
+    {
+      "term": "Gradient",
+      "abbr": "",
+      "hindi": "ढलान (ग्रेडिएंट)",
+      "roman": "dhalan",
+      "category": "dl",
+      "simple": "Loss kitni tezi se badal रहा है, yeh bataता है.",
+      "example": "Gradient zero ho to model aur improve nahi kar raha.",
+      "related": [
+        "Gradient Descent",
+        "Loss Function"
+      ]
+    },
+    {
+      "term": "Vanishing Gradient",
+      "abbr": "",
+      "hindi": "लुप्त होता ढलान",
+      "roman": "lupta hota dhalan",
+      "category": "dl",
+      "simple": "Gehri networks mein gradients bahut chhoti ho jaati hain.",
+      "example": "Bahut gehre network train nahi ho rahe the — vanishing gradient problem.",
+      "related": [
+        "Gradient",
+        "LSTM",
+        "ReLU"
+      ]
+    },
+    {
+      "term": "Exploding Gradient",
+      "abbr": "",
+      "hindi": "विस्फोटी ढलान",
+      "roman": "visphoti dhalan",
+      "category": "dl",
+      "simple": "Gradients bahut badi ho jaati hain, model bigad jaata hai.",
+      "example": "Exploding gradient se model ki values NaN ho gayi.",
+      "related": [
+        "Gradient",
+        "Gradient Descent"
+      ]
+    },
+    {
+      "term": "Dropout",
+      "abbr": "",
+      "hindi": "ड्रॉपआउट",
+      "roman": "dropout",
+      "category": "dl",
+      "simple": "Training ke dauran kuch neurons ko band kar dena taaki overfitting na ho.",
+      "example": "Dropout 0.5 rakhne par aadhe neurons randomly band hote hain.",
+      "related": [
+        "Regularization",
+        "Overfitting",
+        "Neural Network"
+      ]
+    },
+    {
+      "term": "Batch Normalization",
+      "abbr": "",
+      "hindi": "बैच सामान्यीकरण",
+      "roman": "batch saamanyikaran",
+      "category": "dl",
+      "simple": "Har layer ke output ko scale karna, training tez hoti hai.",
+      "example": "Batch normalization se training stable hui.",
+      "related": [
+        "Normalization",
+        "Layer"
+      ]
+    },
+    {
+      "term": "Convolutional Neural Network",
+      "abbr": "CNN",
+      "hindi": "संवृत्त तंत्रिका नेटवर्क",
+      "roman": "samvrutta tantrika network",
+      "category": "dl",
+      "simple": "Images ke liye best; filters se features nikalta hai.",
+      "example": "CNN se tumor ki image detect ki gayi.",
+      "related": [
+        "Deep Learning",
+        "Kernel",
+        "Image Classification"
+      ]
+    },
+    {
+      "term": "Kernel",
+      "abbr": "",
+      "hindi": "कर्नेल (फ़िल्टर)",
+      "roman": "kernel",
+      "category": "dl",
+      "simple": "Chhota window jo image par chalta hai aur features dhoondhta hai.",
+      "example": "3x3 kernel se edges pakdi gayi.",
+      "related": [
+        "Convolutional Neural Network",
+        "Pooling",
+        "Stride"
+      ]
+    },
+    {
+      "term": "Pooling",
+      "abbr": "",
+      "hindi": "पूलिंग",
+      "roman": "pooling",
+      "category": "dl",
+      "simple": "Image ko chhota karke sirf important features rakhना.",
+      "example": "Max pooling se size aadhi kar di.",
+      "related": [
+        "Kernel",
+        "Convolutional Neural Network"
+      ]
+    },
+    {
+      "term": "Stride",
+      "abbr": "",
+      "hindi": "स्ट्राइड (पादचिह्न)",
+      "roman": "stride",
+      "category": "dl",
+      "simple": "Filter kitni jagah shift hoga, yeh tay karta hai.",
+      "example": "Stride 2 rakhne par output aadha hua.",
+      "related": [
+        "Kernel",
+        "Padding"
+      ]
+    },
+    {
+      "term": "Padding",
+      "abbr": "",
+      "hindi": "पैडिंग",
+      "roman": "padding",
+      "category": "dl",
+      "simple": "Image ke edge mein zero jodna taaki size bani rahe.",
+      "example": "Padding ke bina image har layer mein chhoti hoti.",
+      "related": [
+        "Kernel",
+        "Stride"
+      ]
+    },
+    {
+      "term": "Recurrent Neural Network",
+      "abbr": "RNN",
+      "hindi": "आवर्ती तंत्रिका नेटवर्क",
+      "roman": "avartii tantrika network",
+      "category": "dl",
+      "simple": "Sequence (text/speech) ke liye, yaad rakhne wali network.",
+      "example": "RNN word-by-word text padhta hai.",
+      "related": [
+        "LSTM",
+        "Deep Learning",
+        "Sequence"
+      ]
+    },
+    {
+      "term": "Long Short-Term Memory",
+      "abbr": "LSTM",
+      "hindi": "दीर्घ अल्प-स्मृति",
+      "roman": "deergh alpa-smriti",
+      "category": "dl",
+      "simple": "RNN ka better version jo lamba sequence yaad rakhta hai.",
+      "example": "LSTM lambe text ko samajhne mein better hai.",
+      "related": [
+        "Recurrent Neural Network",
+        "GRU",
+        "Vanishing Gradient"
+      ]
+    },
+    {
+      "term": "Gated Recurrent Unit",
+      "abbr": "GRU",
+      "hindi": "गेटेड रिकरेंट यूनिट",
+      "roman": "gated recurrent unit",
+      "category": "dl",
+      "simple": "LSTM ka simpler version, kam gates ke saath.",
+      "example": "GRU training tez karta hai.",
+      "related": [
+        "Long Short-Term Memory",
+        "Recurrent Neural Network"
+      ]
+    },
+    {
+      "term": "Transformer",
+      "abbr": "",
+      "hindi": "ट्रांसफ़ॉर्मर (रूपांतरक)",
+      "roman": "transformer",
+      "category": "dl",
+      "simple": "Attention par based architecture, aaj ke LLMs ki backbone.",
+      "example": "GPT aur BERT dono Transformer par bane hain.",
+      "related": [
+        "Attention Mechanism",
+        "Self-Attention",
+        "LLM"
+      ]
+    },
+    {
+      "term": "Attention Mechanism",
+      "abbr": "",
+      "hindi": "ध्यान तंत्र",
+      "roman": "dhyan tantra",
+      "category": "dl",
+      "simple": "Sentence ke important words par zyada focus karna.",
+      "example": "Attention se model ne important word ko zyada weight diya.",
+      "related": [
+        "Self-Attention",
+        "Transformer"
+      ]
+    },
+    {
+      "term": "Self-Attention",
+      "abbr": "",
+      "hindi": "स्व-ध्यान",
+      "roman": "sva-dhyan",
+      "category": "dl",
+      "simple": "Sequence ke andar words ek doosre se kaise jude hain.",
+      "example": "Self-attention se model ne pronoun ka reference samjha.",
+      "related": [
+        "Attention Mechanism",
+        "Transformer"
+      ]
+    },
+    {
+      "term": "Multi-Head Attention",
+      "abbr": "",
+      "hindi": "बहु-शीर्ष ध्यान",
+      "roman": "bahu-shirsh dhyan",
+      "category": "dl",
+      "simple": "Ek saath kai tarah ke attention.",
+      "example": "Multi-head attention se model alag angles se sochता hai.",
+      "related": [
+        "Self-Attention",
+        "Attention Mechanism"
+      ]
+    },
+    {
+      "term": "Positional Encoding",
+      "abbr": "",
+      "hindi": "स्थिति सांकेतीकरण",
+      "roman": "sthiti sanketikaran",
+      "category": "dl",
+      "simple": "Model ko words ki order batana.",
+      "example": "Positional encoding bina model sequence nahi samajhता.",
+      "related": [
+        "Transformer",
+        "Self-Attention"
+      ]
+    },
+    {
+      "term": "Encoder",
+      "abbr": "",
+      "hindi": "संकेतक (एनकोडर)",
+      "roman": "sanketak",
+      "category": "dl",
+      "simple": "Text ko samajhkar numbers mein badalta hai.",
+      "example": "Encoder ne sentence ko vector banaya.",
+      "related": [
+        "Decoder",
+        "Transformer"
+      ]
+    },
+    {
+      "term": "Decoder",
+      "abbr": "",
+      "hindi": "विसंकेतक (डिकोडर)",
+      "roman": "visanketak",
+      "category": "dl",
+      "simple": "Numbers se wapas text banata hai.",
+      "example": "Decoder ne answer word-by-word likha.",
+      "related": [
+        "Encoder",
+        "Transformer",
+        "Autoregressive"
+      ]
+    },
+    {
+      "term": "BERT",
+      "abbr": "",
+      "hindi": "बर्ट",
+      "roman": "bert",
+      "category": "dl",
+      "simple": "Google ka bidirectional language model.",
+      "example": "BERT search ke queries samajhne mein use hota hai.",
+      "related": [
+        "Transformer",
+        "Masked Language Modeling"
+      ]
+    },
+    {
+      "term": "Generative Adversarial Network",
+      "abbr": "GAN",
+      "hindi": "जनरेटिव विरोधी जाल",
+      "roman": "generative virodhi jaal",
+      "category": "dl",
+      "simple": "Generator aur discriminator ki competition se naya data banta hai.",
+      "example": "GAN se nakli logon ke chehre banaye gaye.",
+      "related": [
+        "Generator",
+        "Discriminator",
+        "Image Generation"
+      ]
+    },
+    {
+      "term": "Generator",
+      "abbr": "",
+      "hindi": "जनरेटर",
+      "roman": "generator",
+      "category": "dl",
+      "simple": "GAN mein naya data banata hai.",
+      "example": "Generator nakli image banata hai.",
+      "related": [
+        "Discriminator",
+        "Generative Adversarial Network"
+      ]
+    },
+    {
+      "term": "Discriminator",
+      "abbr": "",
+      "hindi": "विवेकक (डिस्क्रिमिनेटर)",
+      "roman": "vivekak",
+      "category": "dl",
+      "simple": "GAN mein asli/nakli pehchanta hai.",
+      "example": "Discriminator batata hai ki image asli hai ya nakli.",
+      "related": [
+        "Generator",
+        "Generative Adversarial Network"
+      ]
+    },
+    {
+      "term": "Autoencoder",
+      "abbr": "",
+      "hindi": "स्व-संकेतक (ऑटोएनकोडर)",
+      "roman": "sva-sanketak",
+      "category": "dl",
+      "simple": "Data ko compress karke phir wapas banana seekhta hai.",
+      "example": "Autoencoder image ko chhota karke phir banata hai.",
+      "related": [
+        "Encoder",
+        "Decoder",
+        "Variational Autoencoder"
+      ]
+    },
+    {
+      "term": "Variational Autoencoder",
+      "abbr": "VAE",
+      "hindi": "वैरिएशनल ऑटोएनकोडर",
+      "roman": "variational autoencoder",
+      "category": "dl",
+      "simple": "Autoencoder jo naya data bhi banata hai.",
+      "example": "VAE se naye faces generate kiye.",
+      "related": [
+        "Autoencoder",
+        "Diffusion Model",
+        "Image Generation"
+      ]
+    },
+    {
+      "term": "Diffusion Model",
+      "abbr": "",
+      "hindi": "विसरण मॉडल",
+      "roman": "visaran model",
+      "category": "dl",
+      "simple": "Noise ko hata-hata kar nayi image ya text banata hai.",
+      "example": "Diffusion models Midjourney jaisi images banati hain.",
+      "related": [
+        "Denoising",
+        "Image Generation",
+        "Generative AI"
+      ]
+    },
+    {
+      "term": "Denoising",
+      "abbr": "",
+      "hindi": "शोर-सफ़ाई (डीनॉइज़िंग)",
+      "roman": "shor-safai",
+      "category": "dl",
+      "simple": "Data se noise hatana.",
+      "example": "Denoising se photo saaf ho gayi.",
+      "related": [
+        "Diffusion Model",
+        "Image Segmentation"
+      ]
+    },
+    {
+      "term": "Style Transfer",
+      "abbr": "",
+      "hindi": "शैली अंतरण",
+      "roman": "shaili antaran",
+      "category": "dl",
+      "simple": "Ek image ki style doosri image par laga dena.",
+      "example": "Photo ko Van Gogh painting ki style mein badla.",
+      "related": [
+        "Image Generation",
+        "Convolutional Neural Network"
+      ]
+    },
+    {
+      "term": "Neural Architecture Search",
+      "abbr": "NAS",
+      "hindi": "तंत्रिका संरचना खोज",
+      "roman": "tantrika sanrachna khoj",
+      "category": "dl",
+      "simple": "AI khud best network design karta hai.",
+      "example": "NAS se model ka best structure khud mila.",
+      "related": [
+        "Deep Learning",
+        "Hyperparameter"
+      ]
+    },
+    {
+      "term": "Transfer Learning",
+      "abbr": "",
+      "hindi": "अधिगम हस्तांतरण",
+      "roman": "adhigam hastaantaran",
+      "category": "dl",
+      "simple": "Ek kaam ka seekha model doosre kaam mein use karna.",
+      "example": "Image model ko medical images par transfer kiya.",
+      "related": [
+        "Fine-tuning",
+        "Pre-training",
+        "Foundation Model"
+      ]
+    },
+    {
+      "term": "Fine-tuning",
+      "abbr": "",
+      "hindi": "विशेष प्रशिक्षण (फ़ाइन-ट्यूनिंग)",
+      "roman": "vishesh prashikshan",
+      "category": "dl",
+      "simple": "Ready model ko apne data par thoda aur sikhaana.",
+      "example": "GPT ko company ke emails par fine-tune kiya.",
+      "related": [
+        "Transfer Learning",
+        "Pre-training",
+        "LoRA"
+      ]
+    },
+    {
+      "term": "Pre-training",
+      "abbr": "",
+      "hindi": "पूर्व-प्रशिक्षण",
+      "roman": "poorv-prashikshan",
+      "category": "dl",
+      "simple": "Bade data par pehli baar model seekhna.",
+      "example": "Pre-training ke baad fine-tuning ki gayi.",
+      "related": [
+        "Fine-tuning",
+        "Self-supervised Learning",
+        "Foundation Model"
+      ]
+    },
+    {
+      "term": "Zero-shot Learning",
+      "abbr": "",
+      "hindi": "शून्य-उदाहरण अधिगम",
+      "roman": "shunya-udaaharan adhigam",
+      "category": "dl",
+      "simple": "Bina koi example diye naya kaam kar सकना.",
+      "example": "Model ne bina training ke naye task ko kiya.",
+      "related": [
+        "Few-shot Learning",
+        "Transfer Learning"
+      ]
+    },
+    {
+      "term": "Few-shot Learning",
+      "abbr": "",
+      "hindi": "अल्प-उदाहरण अधिगम",
+      "roman": "alpa-udaaharan adhigam",
+      "category": "dl",
+      "simple": "2-5 examples dekar naya kaam seekh लेना.",
+      "example": "Model ko 3 examples diye, phir woh naya format samajh gaya.",
+      "related": [
+        "Zero-shot Learning",
+        "Prompt"
+      ]
+    },
+    {
+      "term": "Multi-task Learning",
+      "abbr": "",
+      "hindi": "बहु-कार्य अधिगम",
+      "roman": "bahu-karya adhigam",
+      "category": "dl",
+      "simple": "Ek model kai kaam ek saath karta hai.",
+      "example": "Ek hi model translation aur summary dono karta hai.",
+      "related": [
+        "Transfer Learning",
+        "Foundation Model"
+      ]
+    },
+    {
+      "term": "Federated Learning",
+      "abbr": "",
+      "hindi": "संघीय अधिगम",
+      "roman": "sanghiya adhigam",
+      "category": "dl",
+      "simple": "Data bina share kiye alag devices par model seekhna.",
+      "example": "Mobile phones par federated learning se typing improve hoti hai.",
+      "related": [
+        "Privacy",
+        "Differential Privacy",
+        "Machine Learning"
+      ]
+    },
+    {
+      "term": "Knowledge Distillation",
+      "abbr": "",
+      "hindi": "ज्ञान आसवन",
+      "roman": "gyaan aasavan",
+      "category": "dl",
+      "simple": "Bade model ki knowledge chhote model mein daalना.",
+      "example": "Bade teacher model se chhota student model seekha gaya.",
+      "related": [
+        "Model Compression",
+        "Fine-tuning"
+      ]
+    },
+    {
+      "term": "Model Compression",
+      "abbr": "",
+      "hindi": "मॉडल संपीड़न",
+      "roman": "model sampiran",
+      "category": "dl",
+      "simple": "Bade model ko chhota aur tez banana.",
+      "example": "Model compression se phone par chalne layak model bana.",
+      "related": [
+        "Quantization",
+        "Pruning",
+        "Knowledge Distillation"
+      ]
+    },
+    {
+      "term": "Quantization",
+      "abbr": "",
+      "hindi": "मात्रीकरण (क्वांटिज़ेशन)",
+      "roman": "matrikaran",
+      "category": "dl",
+      "simple": "Numbers ko low precision mein rakhना, model chhota hotा hai.",
+      "example": "INT8 quantization se model aadha hua.",
+      "related": [
+        "Model Compression",
+        "Pruning"
+      ]
+    },
+    {
+      "term": "Pruning",
+      "abbr": "",
+      "hindi": "छंटाई (प्रूनिंग)",
+      "roman": "chhantaai",
+      "category": "dl",
+      "simple": "Model ke bekar connections kat देना.",
+      "example": "Pruning se model tez bhi hua aur chhota bhi.",
+      "related": [
+        "Model Compression",
+        "Quantization"
+      ]
+    },
+    {
+      "term": "Low-Rank Adaptation",
+      "abbr": "LoRA",
+      "hindi": "निम्न-कोटि अनुकूलन (लोरा)",
+      "roman": "nimna-koti anukoolan",
+      "category": "dl",
+      "simple": "Fine-tuning ka halka version, chhoti matrices use karta hai.",
+      "example": "LoRA se sirf 1% parameters train hue.",
+      "related": [
+        "QLoRA",
+        "Fine-tuning",
+        "Parameter-Efficient Fine-Tuning"
+      ]
+    },
+    {
+      "term": "QLoRA",
+      "abbr": "",
+      "hindi": "क्यूलोरा",
+      "roman": "qlora",
+      "category": "dl",
+      "simple": "Quantized LoRA, GPU memory bachat karta hai.",
+      "example": "QLoRA se chhote GPU par bhi bada model tune hua.",
+      "related": [
+        "Low-Rank Adaptation",
+        "Quantization"
+      ]
+    },
+    {
+      "term": "Parameter-Efficient Fine-Tuning",
+      "abbr": "PEFT",
+      "hindi": "मापदंड-कुशल विशेष प्रशिक्षण",
+      "roman": "maapadand-kushal vishesh prashikshan",
+      "category": "dl",
+      "simple": "Sirf thode parameters train karna, baaki freeze rakhना.",
+      "example": "PEFT se sasta aur fast fine-tuning ho gayi.",
+      "related": [
+        "Low-Rank Adaptation",
+        "Fine-tuning"
+      ]
+    },
+    {
+      "term": "Natural Language Processing",
+      "abbr": "NLP",
+      "hindi": "प्राकृतिक भाषा संसाधन",
+      "roman": "prakrutik bhaasha sansaadan",
+      "category": "nlp",
+      "simple": "Insaan ki bhasha ko computer samajhना aur likhना.",
+      "example": "Google Translate NLP use karta hai.",
+      "related": [
+        "Natural Language Understanding",
+        "Natural Language Generation",
+        "Tokenization"
+      ]
+    },
+    {
+      "term": "Natural Language Understanding",
+      "abbr": "NLU",
+      "hindi": "प्राकृतिक भाषा बोध",
+      "roman": "prakrutik bhaasha bodh",
+      "category": "nlp",
+      "simple": "Text ka matlab samajhना.",
+      "example": "NLU chatbot ko yeh samjhta hai ki user kya chahta hai.",
+      "related": [
+        "Natural Language Processing",
+        "Sentiment Analysis"
+      ]
+    },
+    {
+      "term": "Natural Language Generation",
+      "abbr": "NLG",
+      "hindi": "प्राकृतिक भाषा उत्पादन",
+      "roman": "prakrutik bhaasha utpaadan",
+      "category": "nlp",
+      "simple": "Computer se saaf text likhvana.",
+      "example": "NLG se report ka summary bana diya.",
+      "related": [
+        "Natural Language Processing",
+        "Text-to-Speech"
+      ]
+    },
+    {
+      "term": "Large Language Model",
+      "abbr": "LLM",
+      "hindi": "बृहद् भाषा मॉडल",
+      "roman": "brihat bhaasha model",
+      "category": "nlp",
+      "simple": "Bahut bade text par trained model jo agla shabd predict karta hai.",
+      "example": "GPT-4 ek large language model hai.",
+      "related": [
+        "Transformer",
+        "Prompt",
+        "Token"
+      ]
+    },
+    {
+      "term": "Foundation Model",
+      "abbr": "",
+      "hindi": "आधार मॉडल",
+      "roman": "aadhaar model",
+      "category": "nlp",
+      "simple": "Ek baar bada trained, phir kai kaamon mein use hone wala model.",
+      "example": "Foundation model ko alag alag kaamon ke liye adapt kiya jata hai.",
+      "related": [
+        "Large Language Model",
+        "Transfer Learning",
+        "Fine-tuning"
+      ]
+    },
+    {
+      "term": "Token",
+      "abbr": "",
+      "hindi": "टोकन (शब्दांश)",
+      "roman": "token",
+      "category": "nlp",
+      "simple": "Text ka chhota tukda jo model process karta hai.",
+      "example": "Ek Hindi shabd kai tokens mein tootta hai, isliye Hindi mehnga padta hai.",
+      "related": [
+        "Tokenization",
+        "Context Window",
+        "Vocabulary"
+      ]
+    },
+    {
+      "term": "Tokenization",
+      "abbr": "",
+      "hindi": "टोकनीकरण (शब्दांशीकरण)",
+      "roman": "tokenikaran",
+      "category": "nlp",
+      "simple": "Text ko chhote tokens mein todना.",
+      "example": "Tokenization ke baad hi model text samajh सकता है.",
+      "related": [
+        "Token",
+        "Vocabulary",
+        "Embedding"
+      ]
+    },
+    {
+      "term": "Vocabulary",
+      "abbr": "",
+      "hindi": "शब्दावली",
+      "roman": "shabdaavali",
+      "category": "nlp",
+      "simple": "Model ke paas maujood words ki list.",
+      "example": "Hinglish text ke liye bada vocabulary chahiye.",
+      "related": [
+        "Token",
+        "Tokenization"
+      ]
+    },
+    {
+      "term": "Context Window",
+      "abbr": "",
+      "hindi": "संदर्भ चौखट",
+      "roman": "sandarbh chaukhat",
+      "category": "nlp",
+      "simple": "Model ek baar mein kitna text yaad rakh सकता है.",
+      "example": "Lambe report ke liye bada context window chahiye.",
+      "related": [
+        "Token",
+        "LLM",
+        "Memory"
+      ]
+    },
+    {
+      "term": "Embedding",
+      "abbr": "",
+      "hindi": "एम्बेडिंग (अधिशयन)",
+      "roman": "embedding",
+      "category": "nlp",
+      "simple": "Words ka matlab numbers ki list mein badal देना.",
+      "example": "Embedding se similar words paas-paas milte hain.",
+      "related": [
+        "Vector",
+        "Semantic Search",
+        "Token"
+      ]
+    },
+    {
+      "term": "Vector",
+      "abbr": "",
+      "hindi": "सदिश (वेक्टर)",
+      "roman": "sadish",
+      "category": "nlp",
+      "simple": "Numbers ki list jisse similarity nikalti hai.",
+      "example": "Har word ka ek vector hotा hai.",
+      "related": [
+        "Embedding",
+        "Vector Database",
+        "Cosine Similarity"
+      ]
+    },
+    {
+      "term": "Semantic Search",
+      "abbr": "",
+      "hindi": "अर्थगत खोज",
+      "roman": "arthgat khoj",
+      "category": "nlp",
+      "simple": "Matlab dekhar relevant results dhoondhना.",
+      "example": "Semantic search ko spelling ka bhram nahi hota.",
+      "related": [
+        "Embedding",
+        "Vector Database",
+        "RAG"
+      ]
+    },
+    {
+      "term": "Semantic Similarity",
+      "abbr": "",
+      "hindi": "अर्थगत समानता",
+      "roman": "arthgat samaanta",
+      "category": "nlp",
+      "simple": "Do texts kitne matlab mein same hain.",
+      "example": "Semantic similarity se related articles milte hain.",
+      "related": [
+        "Embedding",
+        "Cosine Similarity"
+      ]
+    },
+    {
+      "term": "Named Entity Recognition",
+      "abbr": "NER",
+      "hindi": "नामित इकाई पहचान",
+      "roman": "naamit ikai pahchan",
+      "category": "nlp",
+      "simple": "Text se naam, jagah, date jaise entities alag karna.",
+      "example": "NER ne news se company ke naam nikale.",
+      "related": [
+        "NLP",
+        "Text Classification"
+      ]
+    },
+    {
+      "term": "Part-of-Speech Tagging",
+      "abbr": "POS",
+      "hindi": "शब्द-भेद चिह्नन",
+      "roman": "shabd-bhed chihnan",
+      "category": "nlp",
+      "simple": "Har shabd ka type (noun, verb) tay karna.",
+      "example": "POS tagging se pata chala ki run verb hai.",
+      "related": [
+        "NLP",
+        "Lemmatization"
+      ]
+    },
+    {
+      "term": "Lemmatization",
+      "abbr": "",
+      "hindi": "शब्दाधारीकरण",
+      "roman": "shabdaadhaarikaran",
+      "category": "nlp",
+      "simple": "Shabd ko uske base form mein la ना.",
+      "example": "running, runs, ran — teeno ka lemma run hai.",
+      "related": [
+        "Stemming",
+        "Part-of-Speech Tagging"
+      ]
+    },
+    {
+      "term": "Stemming",
+      "abbr": "",
+      "hindi": "मूलांकन (स्टेमिंग)",
+      "roman": "moolaankan",
+      "category": "nlp",
+      "simple": "Shabd ke suffix kaatkar root nikal लेना.",
+      "example": "Stemming se quickly root word mil जाता है.",
+      "related": [
+        "Lemmatization",
+        "Tokenization"
+      ]
+    },
+    {
+      "term": "Stop Words",
+      "abbr": "",
+      "hindi": "रुकावटी शब्द (स्टॉप वर्ड)",
+      "roman": "rukaavati shabd",
+      "category": "nlp",
+      "simple": "the, is jaise bekaar shabd jinhe ignore kiya jata hai.",
+      "example": "Stop words hataane se search better hota hai.",
+      "related": [
+        "Tokenization",
+        "Text Classification"
+      ]
+    },
+    {
+      "term": "Sentiment Analysis",
+      "abbr": "",
+      "hindi": "भावना विश्लेषण",
+      "roman": "bhaavnaa vishleshan",
+      "category": "nlp",
+      "simple": "Review mein positive ya negative feel nikalना.",
+      "example": "Sentiment analysis se pata chala ki customers khush hain.",
+      "related": [
+        "Text Classification",
+        "NLP"
+      ]
+    },
+    {
+      "term": "Text Classification",
+      "abbr": "",
+      "hindi": "पाठ वर्गीकरण",
+      "roman": "paath vargikaran",
+      "category": "nlp",
+      "simple": "Text ko category mein rakh ना.",
+      "example": "News ko sports, politics, tech mein baantna.",
+      "related": [
+        "Classification",
+        "Sentiment Analysis"
+      ]
+    },
+    {
+      "term": "Topic Modeling",
+      "abbr": "",
+      "hindi": "विषय मॉडलिंग",
+      "roman": "vishay modeling",
+      "category": "nlp",
+      "simple": "Documents mein chhipe topics nikal ना.",
+      "example": "Topic modeling se news ke hidden themes mile.",
+      "related": [
+        "Clustering",
+        "Text Classification"
+      ]
+    },
+    {
+      "term": "Word Sense Disambiguation",
+      "abbr": "WSD",
+      "hindi": "शब्दार्थ निर्णय",
+      "roman": "shabdaarth nirnay",
+      "category": "nlp",
+      "simple": "Saman shabd ka sahi matlab tay karna.",
+      "example": "Bank (nadi ka kinaara) aur bank (paisa) — WSD farak karta hai.",
+      "related": [
+        "NLP",
+        "Embedding"
+      ]
+    },
+    {
+      "term": "Machine Translation",
+      "abbr": "MT",
+      "hindi": "मशीन अनुवाद",
+      "roman": "machine anuvaad",
+      "category": "nlp",
+      "simple": "AI se ek bhasha se doosri bhasha mein translate karna.",
+      "example": "Google Translate English ko Hindi mein badalta hai.",
+      "related": [
+        "NLP",
+        "BLEU Score",
+        "Transformer"
+      ]
+    },
+    {
+      "term": "Automatic Speech Recognition",
+      "abbr": "ASR",
+      "hindi": "स्वचालित वाक् पहचान",
+      "roman": "svachaalit vaak pahchan",
+      "category": "nlp",
+      "simple": "Aawaaz ko text mein badal ना.",
+      "example": "YouTube ke auto captions ASR se bante hain.",
+      "related": [
+        "Speech Recognition",
+        "Text-to-Speech"
+      ]
+    },
+    {
+      "term": "Text-to-Speech",
+      "abbr": "TTS",
+      "hindi": "पाठ-से-वाक्",
+      "roman": "paath-se-vaak",
+      "category": "nlp",
+      "simple": "Text ko aawaaz mein badal ना.",
+      "example": "Google Maps ka voice TTS use karta hai.",
+      "related": [
+        "Speech Recognition",
+        "Voice Assistant"
+      ]
+    },
+    {
+      "term": "Optical Character Recognition",
+      "abbr": "OCR",
+      "hindi": "ऑप्टिकल अक्षर पहचान",
+      "roman": "optical akshar pahchan",
+      "category": "nlp",
+      "simple": "Image mein likhe text ko editable text banana.",
+      "example": "OCR se purani kitabon ko digital kiya jata hai.",
+      "related": [
+        "Computer Vision",
+        "Text Classification"
+      ]
+    },
+    {
+      "term": "BLEU Score",
+      "abbr": "",
+      "hindi": "ब्लू स्कोर",
+      "roman": "bleu score",
+      "category": "nlp",
+      "simple": "Machine translation ki quality measure karne ka score.",
+      "example": "BLEU score zyada matlab translation behtar.",
+      "related": [
+        "Machine Translation",
+        "ROUGE Score"
+      ]
+    },
+    {
+      "term": "ROUGE Score",
+      "abbr": "",
+      "hindi": "रौज स्कोर",
+      "roman": "rouge score",
+      "category": "nlp",
+      "simple": "Summary quality measure karne ka score.",
+      "example": "ROUGE se summary kitna relevant hai, yeh tay hota hai.",
+      "related": [
+        "BLEU Score",
+        "Natural Language Generation"
+      ]
+    },
+    {
+      "term": "Perplexity",
+      "abbr": "",
+      "hindi": "भ्रमिता माप (परप्लेक्सिटी)",
+      "roman": "bhramita maap",
+      "category": "nlp",
+      "simple": "Language model kitna confident hai; kam = better.",
+      "example": "Perplexity 20 matlab model kaafi achha hai.",
+      "related": [
+        "Language Model",
+        "Evaluation"
+      ]
+    },
+    {
+      "term": "Hallucination",
+      "abbr": "",
+      "hindi": "काल्पनिक भ्रम (हैलुसिनेशन)",
+      "roman": "kaalpanik bhram",
+      "category": "nlp",
+      "simple": "AI ka confidence se galat ya banawati baat bol ना.",
+      "example": "AI ne aisi book ka reference di jo exist nahi karti.",
+      "related": [
+        "Grounding",
+        "RAG",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Grounding",
+      "abbr": "",
+      "hindi": "आधारण (ग्राउंडिंग)",
+      "roman": "aadhaaran",
+      "category": "nlp",
+      "simple": "Jawab ko source se jod ना taaki galti na ho.",
+      "example": "Company ki policy PDF se hi jawab dena grounding hai.",
+      "related": [
+        "RAG",
+        "Hallucination",
+        "Knowledge Base"
+      ]
+    },
+    {
+      "term": "Retrieval-Augmented Generation",
+      "abbr": "RAG",
+      "hindi": "स्रोत-सहायित सृजन (रैग)",
+      "roman": "srot-sahayit srijan",
+      "category": "nlp",
+      "simple": "Pehle documents se info laana, phir jawab banana.",
+      "example": "HR bot company ki policy PDF dekhkar jawab deta hai.",
+      "related": [
+        "Retrieval",
+        "Grounding",
+        "Vector Database"
+      ]
+    },
+    {
+      "term": "Retrieval",
+      "abbr": "",
+      "hindi": "पुनर्प्राप्ति",
+      "roman": "punahprapti",
+      "category": "nlp",
+      "simple": "Relevant information dhoondhkar laana.",
+      "example": "Retrieval se sahi documents milte hain.",
+      "related": [
+        "RAG",
+        "Semantic Search",
+        "Chunking"
+      ]
+    },
+    {
+      "term": "Chunking",
+      "abbr": "",
+      "hindi": "खंडीकरण",
+      "roman": "khandikaran",
+      "category": "nlp",
+      "simple": "Bade documents ko chhote tukdon mein baant ना.",
+      "example": "200-page report ko 500-word chunks mein toda.",
+      "related": [
+        "Retrieval",
+        "Token",
+        "RAG"
+      ]
+    },
+    {
+      "term": "Vector Database",
+      "abbr": "",
+      "hindi": "सदिश डेटाबेस",
+      "roman": "sadish database",
+      "category": "nlp",
+      "simple": "Embeddings store karke similarity search karta hai.",
+      "example": "Pinecone ek vector database hai.",
+      "related": [
+        "Embedding",
+        "Semantic Search",
+        "RAG"
+      ]
+    },
+    {
+      "term": "Reranking",
+      "abbr": "",
+      "hindi": "पुनः क्रमण",
+      "roman": "punah kraman",
+      "category": "nlp",
+      "simple": "Dhoondhe hue results ko dobara best order mein lana.",
+      "example": "Reranking se sabse relevant answer upar aaya.",
+      "related": [
+        "Retrieval",
+        "RAG",
+        "Semantic Search"
+      ]
+    },
+    {
+      "term": "Hybrid Search",
+      "abbr": "",
+      "hindi": "संकर खोज",
+      "roman": "sankar khoj",
+      "category": "nlp",
+      "simple": "Keyword aur semantic search ka mix.",
+      "example": "Hybrid search exact aur meaning dono dekhta hai.",
+      "related": [
+        "Semantic Search",
+        "Retrieval"
+      ]
+    },
+    {
+      "term": "Knowledge Graph",
+      "abbr": "",
+      "hindi": "ज्ञान आरेख",
+      "roman": "gyaan aarekha",
+      "category": "nlp",
+      "simple": "Cheezon ke beech relations ka network.",
+      "example": "Google ka Knowledge Graph search ko behtar banata hai.",
+      "related": [
+        "Knowledge Base",
+        "Ontology",
+        "Graph"
+      ]
+    },
+    {
+      "term": "Ontology",
+      "abbr": "",
+      "hindi": "वस्तुविज्ञान (ऑन्टोलॉजी)",
+      "roman": "vastuvigyaan",
+      "category": "nlp",
+      "simple": "Kisi field ke concepts aur unke rules ka structure.",
+      "example": "Medical ontology diseases aur unke lakshan jodता है.",
+      "related": [
+        "Knowledge Graph",
+        "Knowledge Engineering"
+      ]
+    },
+    {
+      "term": "Autoregressive",
+      "abbr": "",
+      "hindi": "स्व-प्रतिगामी",
+      "roman": "sva-pratigaami",
+      "category": "nlp",
+      "simple": "Agला token pichhle tokens par based hotा hai.",
+      "example": "GPT autoregressive model hai.",
+      "related": [
+        "Next Token Prediction",
+        "Decoder",
+        "LLM"
+      ]
+    },
+    {
+      "term": "Masked Language Modeling",
+      "abbr": "MLM",
+      "hindi": "आवृत भाषा मॉडलिंग",
+      "roman": "aavrut bhaasha modeling",
+      "category": "nlp",
+      "simple": "Text mein chhipe words ko guess karna.",
+      "example": "BERT masked language modeling par train hota hai.",
+      "related": [
+        "BERT",
+        "Self-supervised Learning",
+        "Transformer"
+      ]
+    },
+    {
+      "term": "Next Token Prediction",
+      "abbr": "",
+      "hindi": "अगले टोकन की भविष्यवाणी",
+      "roman": "agle token ki bhavishyavaani",
+      "category": "nlp",
+      "simple": "LLM ka main kaam: agla shabd tay karna.",
+      "example": "Next token prediction hi LLM ko smart banata hai.",
+      "related": [
+        "Autoregressive",
+        "LLM",
+        "Token"
+      ]
+    },
+    {
+      "term": "Instruction Tuning",
+      "abbr": "",
+      "hindi": "अनुदेश स्वरूपण",
+      "roman": "anudesh svaroopan",
+      "category": "nlp",
+      "simple": "Model ko instructions par train karna.",
+      "example": "Instruction tuning se model aapki baat maanता hai.",
+      "related": [
+        "RLHF",
+        "Fine-tuning",
+        "Prompt"
+      ]
+    },
+    {
+      "term": "RLHF",
+      "abbr": "",
+      "hindi": "मानव प्रतिक्रिया द्वारा सुदृढ़ीकरण अधिगम",
+      "roman": "maanav pratikriya dwaara sudridhikaran adhigam",
+      "category": "nlp",
+      "simple": "Insaan ki ratings se model ke jawab behtar karna.",
+      "example": "ChatGPT ko RLHF se safe banaya gaya.",
+      "related": [
+        "Reward Signal",
+        "Instruction Tuning",
+        "Alignment"
+      ]
+    },
+    {
+      "term": "Constitutional AI",
+      "abbr": "",
+      "hindi": "संवैधानिक एआई",
+      "roman": "samvaidhaanik AI",
+      "category": "nlp",
+      "simple": "AI ko rules diye jate hain taaki woh surakshit rahe.",
+      "example": "Constitutional AI model ko harmful se bachati hai.",
+      "related": [
+        "AI Safety",
+        "Alignment",
+        "RLHF"
+      ]
+    },
+    {
+      "term": "GPT",
+      "abbr": "",
+      "hindi": "जीपीटी (सामान्य पूर्व-प्रशिक्षित रूपांतरक)",
+      "roman": "gpt",
+      "category": "nlp",
+      "simple": "OpenAI ka autoregressive language model series.",
+      "example": "ChatGPT GPT models par chalta hai.",
+      "related": [
+        "LLM",
+        "Transformer",
+        "Autoregressive"
+      ]
+    },
+    {
+      "term": "LLaMA",
+      "abbr": "",
+      "hindi": "लामा",
+      "roman": "llama",
+      "category": "nlp",
+      "simple": "Meta ka open-source LLM family.",
+      "example": "LLaMA models ko free use kar sakte hain.",
+      "related": [
+        "LLM",
+        "Open Source",
+        "Fine-tuning"
+      ]
+    },
+    {
+      "term": "Multimodal AI",
+      "abbr": "",
+      "hindi": "बहु-माध्यमिक एआई",
+      "roman": "bahu-maadhyamik AI",
+      "category": "nlp",
+      "simple": "Text, image, audio ek saath samajh ने wala AI.",
+      "example": "GPT-4V text aur image dono dekhta hai.",
+      "related": [
+        "Computer Vision",
+        "LLM",
+        "Generative AI"
+      ]
+    },
+    {
+      "term": "Computer Vision",
+      "abbr": "CV",
+      "hindi": "कंप्यूटर दृष्टि",
+      "roman": "computer drishti",
+      "category": "cv",
+      "simple": "Photos aur videos ko dekhkar samajh ना.",
+      "example": "Computer vision se gaadiyan number plate padhti hain.",
+      "related": [
+        "Image Classification",
+        "Object Detection",
+        "CNN"
+      ]
+    },
+    {
+      "term": "Image Classification",
+      "abbr": "",
+      "hindi": "छवि वर्गीकरण",
+      "roman": "chhavi vargikaran",
+      "category": "cv",
+      "simple": "Image ko category tag karna.",
+      "example": "Image classification se photo mein cat ya dog pata chalta hai.",
+      "related": [
+        "CNN",
+        "Computer Vision",
+        "Object Detection"
+      ]
+    },
+    {
+      "term": "Object Detection",
+      "abbr": "",
+      "hindi": "वस्तु पहचान",
+      "roman": "vastu pahchan",
+      "category": "cv",
+      "simple": "Image mein cheezon ko box se pakad ना.",
+      "example": "Object detection se road par pedestrians mile.",
+      "related": [
+        "YOLO",
+        "Image Classification",
+        "Computer Vision"
+      ]
+    },
+    {
+      "term": "YOLO",
+      "abbr": "",
+      "hindi": "योलो (एक बार ही देखो)",
+      "roman": "yolo",
+      "category": "cv",
+      "simple": "Real-time object detection ka fast model.",
+      "example": "YOLO se live camera mein cheezein pakdi jaati hain.",
+      "related": [
+        "Object Detection",
+        "CNN",
+        "Real-time"
+      ]
+    },
+    {
+      "term": "Image Segmentation",
+      "abbr": "",
+      "hindi": "छवि विभाजन",
+      "roman": "chhavi vibhajan",
+      "category": "cv",
+      "simple": "Image ko pixel level par parts mein baant ना.",
+      "example": "Image segmentation se tumor ka exact size milा.",
+      "related": [
+        "Semantic Segmentation",
+        "Instance Segmentation",
+        "CNN"
+      ]
+    },
+    {
+      "term": "Semantic Segmentation",
+      "abbr": "",
+      "hindi": "अर्थगत विभाजन",
+      "roman": "arthgat vibhajan",
+      "category": "cv",
+      "simple": "Har pixel ko category tag karna.",
+      "example": "Road, car, aadmi — har pixel ko alag color mila.",
+      "related": [
+        "Image Segmentation",
+        "Instance Segmentation"
+      ]
+    },
+    {
+      "term": "Instance Segmentation",
+      "abbr": "",
+      "hindi": "उदाहरण विभाजन",
+      "roman": "udaaharan vibhajan",
+      "category": "cv",
+      "simple": "Ek hi category ki alag objects ko alag pakad ना.",
+      "example": "5 alag log alag instances mein mile.",
+      "related": [
+        "Image Segmentation",
+        "Object Detection"
+      ]
+    },
+    {
+      "term": "Face Recognition",
+      "abbr": "",
+      "hindi": "चेहरा पहचान",
+      "roman": "chehra pahchan",
+      "category": "cv",
+      "simple": "Chehre se shakhs ki pehchan karna.",
+      "example": "Phone face recognition se unlock hota hai.",
+      "related": [
+        "Face Detection",
+        "Embedding"
+      ]
+    },
+    {
+      "term": "Face Detection",
+      "abbr": "",
+      "hindi": "चेहरा शोध",
+      "roman": "chehra shodh",
+      "category": "cv",
+      "simple": "Image mein chehre dhoondh ना.",
+      "example": "Camera pehle face detect karta hai, phir focus karta hai.",
+      "related": [
+        "Face Recognition",
+        "Object Detection"
+      ]
+    },
+    {
+      "term": "Pose Estimation",
+      "abbr": "",
+      "hindi": "मुद्रा आकलन",
+      "roman": "mudraa aakalan",
+      "category": "cv",
+      "simple": "Insaan ke shareer ki position track karna.",
+      "example": "Pose estimation se fitness app aapki posture check karti hai.",
+      "related": [
+        "Computer Vision",
+        "Object Detection"
+      ]
+    },
+    {
+      "term": "Optical Flow",
+      "abbr": "",
+      "hindi": "प्रकाशिक प्रवाह",
+      "roman": "prakaashik pravaah",
+      "category": "cv",
+      "simple": "Video mein motion ka direction samajh ना.",
+      "example": "Optical flow se gaadi ki speed nikali.",
+      "related": [
+        "Computer Vision",
+        "Video Analytics"
+      ]
+    },
+    {
+      "term": "Image Generation",
+      "abbr": "",
+      "hindi": "छवि निर्माण",
+      "roman": "chhavi nirmaan",
+      "category": "cv",
+      "simple": "AI se nayi image banana.",
+      "example": "Image generation se naya logo banaya.",
+      "related": [
+        "Diffusion Model",
+        "Text-to-Image",
+        "GAN"
+      ]
+    },
+    {
+      "term": "Text-to-Image",
+      "abbr": "",
+      "hindi": "पाठ-से-छवि",
+      "roman": "paath-se-chhavi",
+      "category": "cv",
+      "simple": "Text likhkar image banwana.",
+      "example": "Midjourney text-to-image model hai.",
+      "related": [
+        "Image Generation",
+        "Diffusion Model",
+        "Prompt"
+      ]
+    },
+    {
+      "term": "Image Captioning",
+      "abbr": "",
+      "hindi": "छवि-से-पाठ (कैप्शन)",
+      "roman": "chhavi-se-paath",
+      "category": "cv",
+      "simple": "Image dekhkar description likh ना.",
+      "example": "Image captioning se blind logon ke liye description mili.",
+      "related": [
+        "Multimodal AI",
+        "Natural Language Generation"
+      ]
+    },
+    {
+      "term": "Super Resolution",
+      "abbr": "",
+      "hindi": "अति-विभेदन",
+      "roman": "ati-vibhedan",
+      "category": "cv",
+      "simple": "Chhoti image ko bade aur saaf banana.",
+      "example": "Super resolution se purani photo saaf ho gayi.",
+      "related": [
+        "Image Generation",
+        "Denoising"
+      ]
+    },
+    {
+      "term": "Depth Estimation",
+      "abbr": "",
+      "hindi": "गहराई आकलन",
+      "roman": "gaharaai aakalan",
+      "category": "cv",
+      "simple": "Image se doori ka andaza lagana.",
+      "example": "Depth estimation se self-driving car doori samajhti hai.",
+      "related": [
+        "Computer Vision",
+        "3D Reconstruction"
+      ]
+    },
+    {
+      "term": "3D Reconstruction",
+      "abbr": "",
+      "hindi": "त्रि-विमीय पुनर्निर्माण",
+      "roman": "tri-vimiiya punarnirmaan",
+      "category": "cv",
+      "simple": "Images se 3D model banana.",
+      "example": "3D reconstruction se purane building ka model bana.",
+      "related": [
+        "Depth Estimation",
+        "Computer Vision"
+      ]
+    },
+    {
+      "term": "Video Analytics",
+      "abbr": "",
+      "hindi": "वीडियो विश्लेषण",
+      "roman": "video vishleshan",
+      "category": "cv",
+      "simple": "Video se insights nikal ना.",
+      "example": "Video analytics se bheed ka pattern samjha gaya.",
+      "related": [
+        "Optical Flow",
+        "Computer Vision"
+      ]
+    },
+    {
+      "term": "Edge Detection",
+      "abbr": "",
+      "hindi": "किनारा शोध",
+      "roman": "kinaaraa shodh",
+      "category": "cv",
+      "simple": "Image mein objects ke borders nikal ना.",
+      "example": "Edge detection se object ki shape saaf hui.",
+      "related": [
+        "Computer Vision",
+        "Kernel"
+      ]
+    },
+    {
+      "term": "Data Science",
+      "abbr": "",
+      "hindi": "डेटा विज्ञान",
+      "roman": "data vigyaan",
+      "category": "data",
+      "simple": "Data se insights nikalne ka combined field.",
+      "example": "Data science se sales ki pattern samajhi gayi.",
+      "related": [
+        "Data Analysis",
+        "Machine Learning",
+        "Statistics"
+      ]
+    },
+    {
+      "term": "Data Analyst",
+      "abbr": "",
+      "hindi": "डेटा विश्लेषक",
+      "roman": "data vishleshak",
+      "category": "data",
+      "simple": "Data par reports aur charts banane wala.",
+      "example": "Data analyst ne sales report banayi.",
+      "related": [
+        "Data Science",
+        "Data Visualization"
+      ]
+    },
+    {
+      "term": "Data Engineer",
+      "abbr": "",
+      "hindi": "डेटा अभियंता",
+      "roman": "data abhiyanta",
+      "category": "data",
+      "simple": "Data ke pipelines aur systems banata hai.",
+      "example": "Data engineer ne data pipeline banaya.",
+      "related": [
+        "MLOps",
+        "Data Pipeline",
+        "ETL"
+      ]
+    },
+    {
+      "term": "ML Engineer",
+      "abbr": "",
+      "hindi": "एमएल अभियंता",
+      "roman": "ml abhiyanta",
+      "category": "data",
+      "simple": "ML models ko production mein laata hai.",
+      "example": "ML engineer ne model deploy kiya.",
+      "related": [
+        "MLOps",
+        "Model Deployment",
+        "Data Engineer"
+      ]
+    },
+    {
+      "term": "Data Mining",
+      "abbr": "",
+      "hindi": "डेटा खनन",
+      "roman": "data khanan",
+      "category": "data",
+      "simple": "Bade data se patterns nikal ना.",
+      "example": "Data mining se shopping ke pattern mile.",
+      "related": [
+        "Data Science",
+        "Association Rule"
+      ]
+    },
+    {
+      "term": "Exploratory Data Analysis",
+      "abbr": "EDA",
+      "hindi": "खोजी डेटा विश्लेषण",
+      "roman": "khoji data vishleshan",
+      "category": "data",
+      "simple": "Data ko pehle charts aur statistics se explore karna.",
+      "example": "EDA se pata chala ki data mein gaps hain.",
+      "related": [
+        "Data Visualization",
+        "Statistics"
+      ]
+    },
+    {
+      "term": "Data Visualization",
+      "abbr": "",
+      "hindi": "डेटा दृश्यीकरण",
+      "roman": "data drishyi karan",
+      "category": "data",
+      "simple": "Data ko charts aur graphs mein dikhana.",
+      "example": "Data visualization se trend saaf dikha.",
+      "related": [
+        "Dashboard",
+        "Exploratory Data Analysis"
+      ]
+    },
+    {
+      "term": "Dashboard",
+      "abbr": "",
+      "hindi": "डैशबोर्ड",
+      "roman": "dashboard",
+      "category": "data",
+      "simple": "Ek jagah par saare important numbers.",
+      "example": "Sales dashboard ne aaj ki bikri dikhayi.",
+      "related": [
+        "Data Visualization",
+        "Monitoring"
+      ]
+    },
+    {
+      "term": "Big Data",
+      "abbr": "",
+      "hindi": "बिग डेटा",
+      "roman": "big data",
+      "category": "data",
+      "simple": "Bahut bada aur complex data.",
+      "example": "Big data ke liye special systems chahiye.",
+      "related": [
+        "Data Pipeline",
+        "Compute"
+      ]
+    },
+    {
+      "term": "Data Warehouse",
+      "abbr": "",
+      "hindi": "डेटा भंडार",
+      "roman": "data bhandar",
+      "category": "data",
+      "simple": "Reports ke liye structured data ka bada store.",
+      "example": "Company ka data warehouse reports deta hai.",
+      "related": [
+        "Data Lake",
+        "ETL"
+      ]
+    },
+    {
+      "term": "Data Lake",
+      "abbr": "",
+      "hindi": "डेटा झील",
+      "roman": "data jheel",
+      "category": "data",
+      "simple": "Raw data ka bada reservoir.",
+      "example": "Data lake mein saara raw data store hota hai.",
+      "related": [
+        "Data Warehouse",
+        "Big Data"
+      ]
+    },
+    {
+      "term": "ETL",
+      "abbr": "",
+      "hindi": "एटीईएल (निष्कासन-रूपांतरण-भार)",
+      "roman": "etl",
+      "category": "data",
+      "simple": "Data ko nikal, badal, load karna.",
+      "example": "ETL pipeline raat ko chalti hai.",
+      "related": [
+        "Data Pipeline",
+        "Data Warehouse"
+      ]
+    },
+    {
+      "term": "Data Pipeline",
+      "abbr": "",
+      "hindi": "डेटा पाइपलाइन",
+      "roman": "data pipeline",
+      "category": "data",
+      "simple": "Data ke flow ke automated steps.",
+      "example": "Data pipeline se raw data seedha model tak pahunchता है.",
+      "related": [
+        "ETL",
+        "MLOps",
+        "Pipeline"
+      ]
+    },
+    {
+      "term": "Data Governance",
+      "abbr": "",
+      "hindi": "डेटा शासन",
+      "roman": "data shaasan",
+      "category": "data",
+      "simple": "Data ke quality, security, rules ka management.",
+      "example": "Data governance se galt data nahi jaati.",
+      "related": [
+        "Data Quality",
+        "Compliance"
+      ]
+    },
+    {
+      "term": "Data Quality",
+      "abbr": "",
+      "hindi": "डेटा गुणवत्ता",
+      "roman": "data gunavattaa",
+      "category": "data",
+      "simple": "Data kitna sahi aur complete hai.",
+      "example": "Data quality check se errors mile.",
+      "related": [
+        "Data Cleaning",
+        "Data Governance"
+      ]
+    },
+    {
+      "term": "Data Drift",
+      "abbr": "",
+      "hindi": "डेटा विस्थापन",
+      "roman": "data visthaapan",
+      "category": "data",
+      "simple": "Production data training data se hat जाना.",
+      "example": "Data drift se model ki accuracy gir gayi.",
+      "related": [
+        "Concept Drift",
+        "Monitoring"
+      ]
+    },
+    {
+      "term": "Concept Drift",
+      "abbr": "",
+      "hindi": "संकल्पना विस्थापन",
+      "roman": "sankalpanaa visthaapan",
+      "category": "data",
+      "simple": "Input aur output ke beech relation badal जाना.",
+      "example": "Lockdown ke baad shopping pattern badला — concept drift.",
+      "related": [
+        "Data Drift",
+        "Monitoring"
+      ]
+    },
+    {
+      "term": "A/B Testing",
+      "abbr": "",
+      "hindi": "ए/बी परीक्षण",
+      "roman": "a/b pareekshan",
+      "category": "data",
+      "simple": "Do versions ko compare karke best tay karna.",
+      "example": "A/B testing se naya button zyada clicks de raha hai.",
+      "related": [
+        "Experiment Tracking",
+        "Statistical Significance"
+      ]
+    },
+    {
+      "term": "Statistical Significance",
+      "abbr": "",
+      "hindi": "सांख्यिकीय महत्व",
+      "roman": "sankhyikiya mahatva",
+      "category": "data",
+      "simple": "Result coincidence nahi, sach much mein hai.",
+      "example": "Result statistically significant nikla to launch kiya.",
+      "related": [
+        "A/B Testing",
+        "P-value"
+      ]
+    },
+    {
+      "term": "Correlation",
+      "abbr": "",
+      "hindi": "सहसंबंध",
+      "roman": "sahasambandh",
+      "category": "data",
+      "simple": "Do cheezein saath badalti hain (zaroori nahi ki ek doosri ka karan ho).",
+      "example": "Ice cream sales aur drowning dono garmi mein badhti hain — correlation hai.",
+      "related": [
+        "Causation",
+        "R-squared"
+      ]
+    },
+    {
+      "term": "Causation",
+      "abbr": "",
+      "hindi": "कारणत्व",
+      "roman": "kaaranatva",
+      "category": "data",
+      "simple": "Ek cheez sach much doosri ko badalti hai.",
+      "example": "Causation prove karne ke liye experiment chahiye.",
+      "related": [
+        "Correlation",
+        "A/B Testing"
+      ]
+    },
+    {
+      "term": "Sample",
+      "abbr": "",
+      "hindi": "नमूना",
+      "roman": "namuna",
+      "category": "data",
+      "simple": "Poore data ka chhota hissa.",
+      "example": "1000 logon ka sample liya survey ke liye.",
+      "related": [
+        "Population",
+        "Statistical Significance"
+      ]
+    },
+    {
+      "term": "Population",
+      "abbr": "",
+      "hindi": "समग्र (जनसंख्या)",
+      "roman": "samagra",
+      "category": "data",
+      "simple": "Poora data jisse hume inference chahiye.",
+      "example": "Poore desh ke log population hain.",
+      "related": [
+        "Sample",
+        "Statistical Significance"
+      ]
+    },
+    {
+      "term": "Confidence Interval",
+      "abbr": "",
+      "hindi": "विश्वास अंतराल",
+      "roman": "vishvaas antaraal",
+      "category": "data",
+      "simple": "Asli value aane ki possibility ka range.",
+      "example": "Confidence interval 95% matlab bharosa hai.",
+      "related": [
+        "Statistical Significance",
+        "P-value"
+      ]
+    },
+    {
+      "term": "P-value",
+      "abbr": "",
+      "hindi": "पी-मान",
+      "roman": "p-value",
+      "category": "data",
+      "simple": "Result coincidence hone ki possibility.",
+      "example": "P-value 0.01 se kam to result significant hai.",
+      "related": [
+        "Statistical Significance",
+        "Confidence Interval"
+      ]
+    },
+    {
+      "term": "Normal Distribution",
+      "abbr": "",
+      "hindi": "सामान्य वितरण (घंटी वक्र)",
+      "roman": "saamany vitran",
+      "category": "data",
+      "simple": "Mean ke around bell shape mein banta data.",
+      "example": "Logon ki height normal distribution follow karti hai.",
+      "related": [
+        "Standard Deviation",
+        "Statistics"
+      ]
+    },
+    {
+      "term": "Standard Deviation",
+      "abbr": "",
+      "hindi": "मानक विचलन",
+      "roman": "maanak vichalan",
+      "category": "data",
+      "simple": "Data kitna failा hua hai average के इर्द-गिर्द.",
+      "example": "Standard deviation kam matlab data paas-paas hai.",
+      "related": [
+        "Variance",
+        "Normal Distribution"
+      ]
+    },
+    {
+      "term": "Hypothesis Testing",
+      "abbr": "",
+      "hindi": "परिकल्पना परीक्षण",
+      "roman": "parikalpanaa pareekshan",
+      "category": "data",
+      "simple": "Data se kisi claim ko test karna.",
+      "example": "Hypothesis testing se pata chala ki naya dava asli kaam karti hai.",
+      "related": [
+        "P-value",
+        "Statistical Significance"
+      ]
+    },
+    {
+      "term": "Linear Algebra",
+      "abbr": "",
+      "hindi": "रैखिक बीजगणित",
+      "roman": "raikhik bijganit",
+      "category": "math",
+      "simple": "Matrices aur vectors ka math, ML ki backbone.",
+      "example": "Linear algebra ke bina neural network nahi samajh aata.",
+      "related": [
+        "Matrix",
+        "Vector",
+        "Eigenvector"
+      ]
+    },
+    {
+      "term": "Calculus",
+      "abbr": "",
+      "hindi": "कलन (गणित की शाखा)",
+      "roman": "kalan",
+      "category": "math",
+      "simple": "Badlav aur rates ka math.",
+      "example": "Calculus se gradients nikaltे hain.",
+      "related": [
+        "Gradient",
+        "Derivative"
+      ]
+    },
+    {
+      "term": "Probability",
+      "abbr": "",
+      "hindi": "प्रायिकता",
+      "roman": "prayikataa",
+      "category": "math",
+      "simple": "Kisi ghatna hone ki possibility.",
+      "example": "Barish hone ki probability 70% hai.",
+      "related": [
+        "Statistics",
+        "Bayesian Inference"
+      ]
+    },
+    {
+      "term": "Statistics",
+      "abbr": "",
+      "hindi": "सांख्यिकी",
+      "roman": "sankhyiki",
+      "category": "math",
+      "simple": "Data ko collect, analyze aur interpret karne ka math.",
+      "example": "Statistics se survey ke nateeje nikale.",
+      "related": [
+        "Probability",
+        "Data Science"
+      ]
+    },
+    {
+      "term": "Matrix",
+      "abbr": "",
+      "hindi": "आव्यूह",
+      "roman": "aavyooh",
+      "category": "math",
+      "simple": "Numbers ka rectangular table.",
+      "example": "Image ek matrix hai pixels ki.",
+      "related": [
+        "Linear Algebra",
+        "Vector",
+        "Eigenvector"
+      ]
+    },
+    {
+      "term": "Eigenvalue",
+      "abbr": "",
+      "hindi": "स्व-मान",
+      "roman": "sva-maan",
+      "category": "math",
+      "simple": "Matrix ke direction aur scale se judी value.",
+      "example": "PCA mein eigenvalues important hain.",
+      "related": [
+        "Eigenvector",
+        "Principal Component Analysis"
+      ]
+    },
+    {
+      "term": "Eigenvector",
+      "abbr": "",
+      "hindi": "स्व-सदिश",
+      "roman": "sva-sadish",
+      "category": "math",
+      "simple": "Matrix se judा direction vector.",
+      "example": "Eigenvector se data ka main direction milta hai.",
+      "related": [
+        "Eigenvalue",
+        "Principal Component Analysis"
+      ]
+    },
+    {
+      "term": "Dot Product",
+      "abbr": "",
+      "hindi": "बिंदु गुणन",
+      "roman": "bindu gunan",
+      "category": "math",
+      "simple": "Do vectors ka multiplication jo similarity batata hai.",
+      "example": "Dot product zyada matlab vectors ek hi direction mein.",
+      "related": [
+        "Vector",
+        "Cosine Similarity"
+      ]
+    },
+    {
+      "term": "Cosine Similarity",
+      "abbr": "",
+      "hindi": "कोसाइन समानता",
+      "roman": "cosine samaanta",
+      "category": "math",
+      "simple": "Do vectors ke beech angle se similarity.",
+      "example": "Cosine similarity se similar documents mile.",
+      "related": [
+        "Vector",
+        "Embedding",
+        "Dot Product"
+      ]
+    },
+    {
+      "term": "Euclidean Distance",
+      "abbr": "",
+      "hindi": "यूक्लिडीय दूरी",
+      "roman": "euclidean doorii",
+      "category": "math",
+      "simple": "Do points ke beech seedhi doori.",
+      "example": "Euclidean distance se nearest neighbor milा.",
+      "related": [
+        "K-Nearest Neighbors",
+        "Vector"
+      ]
+    },
+    {
+      "term": "Manhattan Distance",
+      "abbr": "",
+      "hindi": "मैनहट्टन दूरी",
+      "roman": "manhattan doorii",
+      "category": "math",
+      "simple": "Grid mein blocks ginakar nakा doori.",
+      "example": "Manhattan distance shehar ki streets jaisi hai.",
+      "related": [
+        "Euclidean Distance",
+        "Vector"
+      ]
+    },
+    {
+      "term": "Jaccard Index",
+      "abbr": "",
+      "hindi": "जैकार्ड सूचकांक",
+      "roman": "jaccard soochakaank",
+      "category": "math",
+      "simple": "Do sets ki overlap measure karta hai.",
+      "example": "Jaccard index se documents ki similarity nikli.",
+      "related": [
+        "Cosine Similarity",
+        "Similarity"
+      ]
+    },
+    {
+      "term": "Entropy",
+      "abbr": "",
+      "hindi": "एंट्रॉपी (अव्यवस्था माप)",
+      "roman": "entropy",
+      "category": "math",
+      "simple": "System mein disorder ya uncertainty ka measure.",
+      "example": "Entropy zyada matlab zyada uncertainty.",
+      "related": [
+        "Cross-Entropy",
+        "Information Gain"
+      ]
+    },
+    {
+      "term": "Cross-Entropy",
+      "abbr": "",
+      "hindi": "क्रॉस-एंट्रॉपी",
+      "roman": "cross-entropy",
+      "category": "math",
+      "simple": "Do probability distributions ke beech farak.",
+      "example": "Cross-entropy loss classification mein use hota hai.",
+      "related": [
+        "Entropy",
+        "Loss Function",
+        "Logistic Regression"
+      ]
+    },
+    {
+      "term": "Bayesian Inference",
+      "abbr": "",
+      "hindi": "बायेसीय अनुमान",
+      "roman": "bayesian anumaan",
+      "category": "math",
+      "simple": "Purani belief ko naye data se update karna.",
+      "example": "Bayesian inference se test ke baad probability update hui.",
+      "related": [
+        "Probability",
+        "Naive Bayes"
+      ]
+    },
+    {
+      "term": "Singular Value Decomposition",
+      "abbr": "SVD",
+      "hindi": "एकल मान अपघटन",
+      "roman": "ekal maan apghatan",
+      "category": "math",
+      "simple": "Matrix ko chhote hisson mein toda jata hai.",
+      "example": "SVD recommendation systems mein use hotा hai.",
+      "related": [
+        "Matrix",
+        "Principal Component Analysis"
+      ]
+    },
+    {
+      "term": "Derivative",
+      "abbr": "",
+      "hindi": "अवकलज",
+      "roman": "avakalaj",
+      "category": "math",
+      "simple": "Function ki rate of change.",
+      "example": "Derivative se gradient milta hai.",
+      "related": [
+        "Calculus",
+        "Gradient Descent"
+      ]
+    },
+    {
+      "term": "Hessian",
+      "abbr": "",
+      "hindi": "हेस्सियन",
+      "roman": "hessian",
+      "category": "math",
+      "simple": "Second derivatives ka matrix, curvature batata hai.",
+      "example": "Hessian se pata chalta hai ki minimum asli hai.",
+      "related": [
+        "Calculus",
+        "Optimization"
+      ]
+    },
+    {
+      "term": "Simulation",
+      "abbr": "",
+      "hindi": "अनुकरण",
+      "roman": "anukaran",
+      "category": "math",
+      "simple": "Asli system ka virtual model chalana.",
+      "example": "Flight simulator ek simulation hai.",
+      "related": [
+        "Digital Twin",
+        "Monte Carlo Method"
+      ]
+    },
+    {
+      "term": "MLOps",
+      "abbr": "",
+      "hindi": "मशीन लर्निंग प्रचालन",
+      "roman": "machine learning prachaalan",
+      "category": "mlops",
+      "simple": "ML models ko production mein lane aur chalane ka discipline.",
+      "example": "MLOps se model update aasaani se hotा hai.",
+      "related": [
+        "Model Deployment",
+        "CI/CD",
+        "Monitoring"
+      ]
+    },
+    {
+      "term": "Model Deployment",
+      "abbr": "",
+      "hindi": "मॉडल परिनियोजन",
+      "roman": "model pariniyojan",
+      "category": "mlops",
+      "simple": "Trained model ko real users ke liye live karna.",
+      "example": "Model deploy karne ke baad app use kar सकती है.",
+      "related": [
+        "MLOps",
+        "Model Serving",
+        "API"
+      ]
+    },
+    {
+      "term": "Model Serving",
+      "abbr": "",
+      "hindi": "मॉडल सेवा",
+      "roman": "model sevaa",
+      "category": "mlops",
+      "simple": "Model ko API ke through available karna.",
+      "example": "Model serving se millions of requests handle hoti hain.",
+      "related": [
+        "Model Deployment",
+        "Latency",
+        "Throughput"
+      ]
+    },
+    {
+      "term": "Model Registry",
+      "abbr": "",
+      "hindi": "मॉडल पंजीकरण",
+      "roman": "model panjikaran",
+      "category": "mlops",
+      "simple": "Models ke versions ko store aur track karna.",
+      "example": "Model registry se kaunsa version live hai, yeh pata chalta hai.",
+      "related": [
+        "MLOps",
+        "Version Control"
+      ]
+    },
+    {
+      "term": "Feature Store",
+      "abbr": "",
+      "hindi": "विशेषता भंडार",
+      "roman": "visheshta bhandar",
+      "category": "mlops",
+      "simple": "Features ko ek jagah store karke training aur serving mein use karna.",
+      "example": "Feature store se training-serving mismatch kam hotा hai.",
+      "related": [
+        "Feature Engineering",
+        "MLOps"
+      ]
+    },
+    {
+      "term": "Experiment Tracking",
+      "abbr": "",
+      "hindi": "प्रयोग अनुवीक्षण",
+      "roman": "prayog anuveekshan",
+      "category": "mlops",
+      "simple": "Har training run ke results record karna.",
+      "example": "Experiment tracking se best run pakड़ा.",
+      "related": [
+        "Model Registry",
+        "Hyperparameter"
+      ]
+    },
+    {
+      "term": "MLflow",
+      "abbr": "",
+      "hindi": "एमएलफ़्लो",
+      "roman": "mlflow",
+      "category": "mlops",
+      "simple": "ML experiments aur models track karne wala open tool.",
+      "example": "MLflow se experiments log hue.",
+      "related": [
+        "Experiment Tracking",
+        "Model Registry"
+      ]
+    },
+    {
+      "term": "Weights & Biases",
+      "abbr": "W&B",
+      "hindi": "वेट्स एंड बायेसेज",
+      "roman": "weights and biases",
+      "category": "mlops",
+      "simple": "ML experiments visualize karne wali popular platform.",
+      "example": "W&B dashboard par loss plot hua.",
+      "related": [
+        "Experiment Tracking",
+        "Dashboard"
+      ]
+    },
+    {
+      "term": "CI/CD",
+      "abbr": "",
+      "hindi": "निरंतर एकीकरण/वितरण",
+      "roman": "nirantar ekikaran/vitaran",
+      "category": "mlops",
+      "simple": "Code ko automatically test aur deploy karna.",
+      "example": "CI/CD se har commit par tests chalte hain.",
+      "related": [
+        "MLOps",
+        "Version Control"
+      ]
+    },
+    {
+      "term": "Containerization",
+      "abbr": "",
+      "hindi": "कंटेनरीकरण",
+      "roman": "containerikaran",
+      "category": "mlops",
+      "simple": "App ko uske saare dependencies ke saath ek box mein pack karna.",
+      "example": "Containerization se app kahin bhi chalti hai.",
+      "related": [
+        "Docker",
+        "Kubernetes"
+      ]
+    },
+    {
+      "term": "Docker",
+      "abbr": "",
+      "hindi": "डॉकर",
+      "roman": "docker",
+      "category": "mlops",
+      "simple": "Apps ko containers mein pack karne wali tool.",
+      "example": "Docker se model ko container banakar deploy kiya.",
+      "related": [
+        "Containerization",
+        "Kubernetes"
+      ]
+    },
+    {
+      "term": "Kubernetes",
+      "abbr": "K8s",
+      "hindi": "कुबेरनेट्स",
+      "roman": "kubernetes",
+      "category": "mlops",
+      "simple": "Bahut saare containers ko manage aur scale karta hai.",
+      "example": "Kubernetes se traffic ke hisaab se scale hua.",
+      "related": [
+        "Docker",
+        "Scalability"
+      ]
+    },
+    {
+      "term": "API",
+      "abbr": "",
+      "hindi": "एपीआई (अनुप्रयोग प्रोग्रामिंग इंटरफ़ेस)",
+      "roman": "api",
+      "category": "mlops",
+      "simple": "Do software ke beech baat-cheet ka tareeka.",
+      "example": "App API se model se jawab leti hai.",
+      "related": [
+        "REST API",
+        "Model Serving"
+      ]
+    },
+    {
+      "term": "REST API",
+      "abbr": "",
+      "hindi": "रेस्ट एपीआई",
+      "roman": "rest api",
+      "category": "mlops",
+      "simple": "HTTP requests se kaam karne wala API style.",
+      "example": "REST API se GET/POST requests bheji.",
+      "related": [
+        "API",
+        "Model Serving"
+      ]
+    },
+    {
+      "term": "GPU",
+      "abbr": "",
+      "hindi": "जीपीयू (चित्र प्रसंस्करण इकाई)",
+      "roman": "gpu",
+      "category": "mlops",
+      "simple": "Parallel math ke liye fast chip, AI training ki duniya.",
+      "example": "Training GPU par 10 guna tez hui.",
+      "related": [
+        "TPU",
+        "CUDA",
+        "Compute"
+      ]
+    },
+    {
+      "term": "TPU",
+      "abbr": "",
+      "hindi": "टीपीयू (टेंसर प्रसंस्करण इकाई)",
+      "roman": "tpu",
+      "category": "mlops",
+      "simple": "Google ka AI ke liye special chip.",
+      "example": "TPU se bade models train hue.",
+      "related": [
+        "GPU",
+        "Compute"
+      ]
+    },
+    {
+      "term": "CUDA",
+      "abbr": "",
+      "hindi": "कुडा",
+      "roman": "cuda",
+      "category": "mlops",
+      "simple": "NVIDIA GPUs par parallel computing ka platform.",
+      "example": "CUDA ke bina GPU slow rahti hai.",
+      "related": [
+        "GPU",
+        "PyTorch"
+      ]
+    },
+    {
+      "term": "Compute",
+      "abbr": "",
+      "hindi": "संगणना (कंप्यूट)",
+      "roman": "sangnan",
+      "category": "mlops",
+      "simple": "AI chalane ke liye chahiye processing power.",
+      "example": "Bade model ke liye zyada compute chahiye.",
+      "related": [
+        "GPU",
+        "Scaling Laws"
+      ]
+    },
+    {
+      "term": "PyTorch",
+      "abbr": "",
+      "hindi": "पाइटॉर्च",
+      "roman": "pytorch",
+      "category": "mlops",
+      "simple": "Facebook (Meta) ka popular deep learning framework.",
+      "example": "Research mein PyTorch sabse zyada use hota hai.",
+      "related": [
+        "TensorFlow",
+        "Python",
+        "Deep Learning"
+      ]
+    },
+    {
+      "term": "TensorFlow",
+      "abbr": "",
+      "hindi": "टेंसरफ़्लो",
+      "roman": "tensorflow",
+      "category": "mlops",
+      "simple": "Google ka deep learning framework.",
+      "example": "TensorFlow se production model banaya.",
+      "related": [
+        "PyTorch",
+        "Deep Learning"
+      ]
+    },
+    {
+      "term": "JAX",
+      "abbr": "",
+      "hindi": "जैक्स",
+      "roman": "jax",
+      "category": "mlops",
+      "simple": "Google ka fast numerical computing library.",
+      "example": "JAX se fast research experiments hue.",
+      "related": [
+        "NumPy",
+        "GPU"
+      ]
+    },
+    {
+      "term": "Scikit-learn",
+      "abbr": "sklearn",
+      "hindi": "साइकिट-लर्न",
+      "roman": "scikit-learn",
+      "category": "mlops",
+      "simple": "Traditional ML algorithms ki popular Python library.",
+      "example": "Scikit-learn se random forest banaya.",
+      "related": [
+        "Machine Learning",
+        "Python"
+      ]
+    },
+    {
+      "term": "Pandas",
+      "abbr": "",
+      "hindi": "पांडास",
+      "roman": "pandas",
+      "category": "mlops",
+      "simple": "Data tables ke saath kaam karne ki Python library.",
+      "example": "Pandas se CSV padhi aur clean ki.",
+      "related": [
+        "Python",
+        "Data Science"
+      ]
+    },
+    {
+      "term": "NumPy",
+      "abbr": "",
+      "hindi": "नम्पाय",
+      "roman": "numpy",
+      "category": "mlops",
+      "simple": "Arrays aur math ke liye Python library.",
+      "example": "NumPy se matrices ka kaam kiya.",
+      "related": [
+        "Python",
+        "Linear Algebra"
+      ]
+    },
+    {
+      "term": "Jupyter Notebook",
+      "abbr": "",
+      "hindi": "जुपिटर नोटबुक",
+      "roman": "jupyter notebook",
+      "category": "mlops",
+      "simple": "Code aur notes ko interactive page par likhne wala tool.",
+      "example": "Jupyter mein experiment chalaya.",
+      "related": [
+        "Python",
+        "Colab"
+      ]
+    },
+    {
+      "term": "Hugging Face",
+      "abbr": "",
+      "hindi": "हगिंग फ़ेस",
+      "roman": "hugging face",
+      "category": "mlops",
+      "simple": "Models aur datasets ka popular hub.",
+      "example": "Hugging Face se pretrained model liya.",
+      "related": [
+        "Open Source",
+        "LLM"
+      ]
+    },
+    {
+      "term": "LangChain",
+      "abbr": "",
+      "hindi": "लैंगचेन",
+      "roman": "langchain",
+      "category": "mlops",
+      "simple": "LLM apps banane ki popular library.",
+      "example": "LangChain se RAG app bana.",
+      "related": [
+        "LlamaIndex",
+        "RAG",
+        "AI Agent"
+      ]
+    },
+    {
+      "term": "LlamaIndex",
+      "abbr": "",
+      "hindi": "लामाइंडेक्स",
+      "roman": "llamaindex",
+      "category": "mlops",
+      "simple": "Data ko LLM se jodने की library.",
+      "example": "LlamaIndex se documents ko index kiya.",
+      "related": [
+        "LangChain",
+        "RAG"
+      ]
+    },
+    {
+      "term": "vLLM",
+      "abbr": "",
+      "hindi": "वीएलएलएम",
+      "roman": "vllm",
+      "category": "mlops",
+      "simple": "LLM ko tez serve karne wala engine.",
+      "example": "vLLM se inference bahut tez hua.",
+      "related": [
+        "LLM",
+        "Model Serving",
+        "Latency"
+      ]
+    },
+    {
+      "term": "ONNX",
+      "abbr": "",
+      "hindi": "ओएनएनएक्स",
+      "roman": "onnx",
+      "category": "mlops",
+      "simple": "Models ko framework ke bahar carry karne ka format.",
+      "example": "ONNX se model alag device par chala.",
+      "related": [
+        "Model Deployment",
+        "PyTorch"
+      ]
+    },
+    {
+      "term": "Model Card",
+      "abbr": "",
+      "hindi": "मॉडल कार्ड",
+      "roman": "model card",
+      "category": "mlops",
+      "simple": "Model ke baare mein details ka document.",
+      "example": "Model card mein limitations likhi hain.",
+      "related": [
+        "Transparency",
+        "Responsible AI"
+      ]
+    },
+    {
+      "term": "Monitoring",
+      "abbr": "",
+      "hindi": "निगरानी",
+      "roman": "nigrani",
+      "category": "mlops",
+      "simple": "Live model ki performance par nazar rakhना.",
+      "example": "Monitoring se pata chala ki accuracy gir rahi hai.",
+      "related": [
+        "Data Drift",
+        "MLOps"
+      ]
+    },
+    {
+      "term": "Latency",
+      "abbr": "",
+      "hindi": "विलंबता",
+      "roman": "vilambtaa",
+      "category": "mlops",
+      "simple": "Input se output tak laga time.",
+      "example": "Latency kam karne se app fast lagne lagi.",
+      "related": [
+        "Throughput",
+        "Inference"
+      ]
+    },
+    {
+      "term": "Throughput",
+      "abbr": "",
+      "hindi": "थ्रूपुट (प्रवाह क्षमता)",
+      "roman": "throughput",
+      "category": "mlops",
+      "simple": "Ek unit time mein kitne requests handle hue.",
+      "example": "Throughput badhane se zyada users handle hue.",
+      "related": [
+        "Latency",
+        "Scalability"
+      ]
+    },
+    {
+      "term": "Scalability",
+      "abbr": "",
+      "hindi": "विस्तारक्षमता",
+      "roman": "vistarakshamt",
+      "category": "mlops",
+      "simple": "Badhi hui demand ko handle karne ki capacity.",
+      "example": "Scalability ke liye cloud use kiya.",
+      "related": [
+        "Throughput",
+        "Kubernetes"
+      ]
+    },
+    {
+      "term": "Reproducibility",
+      "abbr": "",
+      "hindi": "पुनरुत्पादकता",
+      "roman": "punarpadan kshamtaa",
+      "category": "mlops",
+      "simple": "Wahi code dobara chalane par wahi result aana.",
+      "example": "Reproducibility ke liye seed fix kiya.",
+      "related": [
+        "Experiment Tracking",
+        "Version Control"
+      ]
+    },
+    {
+      "term": "Version Control",
+      "abbr": "",
+      "hindi": "संस्करण नियंत्रण",
+      "roman": "sanskarann niyantran",
+      "category": "mlops",
+      "simple": "Code ke purane versions ka record rakhना.",
+      "example": "Version control se galti wapas layi.",
+      "related": [
+        "Git",
+        "Reproducibility"
+      ]
+    },
+    {
+      "term": "Git",
+      "abbr": "",
+      "hindi": "गिट",
+      "roman": "git",
+      "category": "mlops",
+      "simple": "Code ke versions manage karne ki tool.",
+      "example": "Git se code share kiya.",
+      "related": [
+        "Version Control",
+        "CI/CD"
+      ]
+    },
+    {
+      "term": "AI Agent",
+      "abbr": "",
+      "hindi": "एआई एजेंट",
+      "roman": "AI agent",
+      "category": "agents",
+      "simple": "Khud sochkar, tools istemal karke kaam poora karne wala AI.",
+      "example": "AI agent ne CRM mein entry karke email draft kiya.",
+      "related": [
+        "Agentic AI",
+        "Tool Use",
+        "Workflow"
+      ]
+    },
+    {
+      "term": "Agentic AI",
+      "abbr": "",
+      "hindi": "एजेंटिक एआई",
+      "roman": "agentic AI",
+      "category": "agents",
+      "simple": "Lakshya ke liye khud plan banana aur karne wala AI.",
+      "example": "Agentic AI ne data nikala, report likhi, check bhi kiya.",
+      "related": [
+        "AI Agent",
+        "Multi-Agent System"
+      ]
+    },
+    {
+      "term": "Tool Use",
+      "abbr": "",
+      "hindi": "उपकरण उपयोग",
+      "roman": "tool use",
+      "category": "agents",
+      "simple": "AI ka bahar ki cheezein (search, calculator) istemal karna.",
+      "example": "Tool use se agent ne live weather nikali.",
+      "related": [
+        "Function Calling",
+        "AI Agent"
+      ]
+    },
+    {
+      "term": "Function Calling",
+      "abbr": "",
+      "hindi": "फ़लन आह्वान",
+      "roman": "function calling",
+      "category": "agents",
+      "simple": "LLM ka code ya API chalane ki ability.",
+      "example": "Function calling se AI ne booking ki.",
+      "related": [
+        "Tool Use",
+        "AI Agent"
+      ]
+    },
+    {
+      "term": "Multi-Agent System",
+      "abbr": "",
+      "hindi": "बहु-एजेंट प्रणाली",
+      "roman": "multi-agent pranali",
+      "category": "agents",
+      "simple": "Kai AI agents milkar kaam karte hain.",
+      "example": "Ek agent data nikalta hai, doosra report likhta hai.",
+      "related": [
+        "Agentic AI",
+        "AI Agent"
+      ]
+    },
+    {
+      "term": "Workflow",
+      "abbr": "",
+      "hindi": "कार्यप्रवाह",
+      "roman": "karyapravah",
+      "category": "agents",
+      "simple": "Kaam ke tay kiye hue steps.",
+      "example": "Request → approval → payment, yeh workflow hai.",
+      "related": [
+        "Automation",
+        "AI Agent"
+      ]
+    },
+    {
+      "term": "Robotic Process Automation",
+      "abbr": "RPA",
+      "hindi": "रोबोटिक प्रक्रिया स्वचालन",
+      "roman": "robotic prakriya swachalan",
+      "category": "agents",
+      "simple": "Software robots se repetitive kaam swachal karna.",
+      "example": "RPA se invoices automatically ban.",
+      "related": [
+        "Automation",
+        "Workflow"
+      ]
+    },
+    {
+      "term": "Human-in-the-Loop",
+      "abbr": "HITL",
+      "hindi": "मानव-सहभागिता",
+      "roman": "maanav-sahbhagita",
+      "category": "agents",
+      "simple": "Final faisle mein insaan ki manzoori lena.",
+      "example": "Manager ki haan ke baad hi email jati hai — HITL.",
+      "related": [
+        "AI Safety",
+        "Evals"
+      ]
+    },
+    {
+      "term": "Model Context Protocol",
+      "abbr": "MCP",
+      "hindi": "मॉडल संदर्भ प्रोटोकॉल",
+      "roman": "model sandarbh protocol",
+      "category": "agents",
+      "simple": "AI ko apps aur data se jodne ka standard tareeka.",
+      "example": "MCP se Claude Google Drive se juda.",
+      "related": [
+        "Tool Use",
+        "AI Agent",
+        "API"
+      ]
+    },
+    {
+      "term": "Planning",
+      "abbr": "",
+      "hindi": "योजना (प्लानिंग)",
+      "roman": "yojana",
+      "category": "agents",
+      "simple": "Lakshya pahunchne ke liye steps banana.",
+      "example": "AI ne kaam ko chhote steps mein todा.",
+      "related": [
+        "AI Agent",
+        "Reflection"
+      ]
+    },
+    {
+      "term": "Reflection",
+      "abbr": "",
+      "hindi": "प्रतिबिंब (रिफ्लेक्शन)",
+      "roman": "pratibimb",
+      "category": "agents",
+      "simple": "Apni galti dekhkar sudharna.",
+      "example": "Reflection se agent ne apni galti pehchanी.",
+      "related": [
+        "AI Agent",
+        "Planning"
+      ]
+    },
+    {
+      "term": "Memory",
+      "abbr": "",
+      "hindi": "स्मृति",
+      "roman": "smriti",
+      "category": "agents",
+      "simple": "AI ka purani baatcheet yaad rakhने ki capacity.",
+      "example": "Memory ke bina AI har baar shuru se baat karta hai.",
+      "related": [
+        "Context Window",
+        "Long-term Memory"
+      ]
+    },
+    {
+      "term": "Long-term Memory",
+      "abbr": "",
+      "hindi": "दीर्घकालिक स्मृति",
+      "roman": "deerghkaalik smriti",
+      "category": "agents",
+      "simple": "Lambe samay tak information yaad rakhना.",
+      "example": "Long-term memory se AI user ke pasand yaad rakhti hai.",
+      "related": [
+        "Memory",
+        "Context Window"
+      ]
+    },
+    {
+      "term": "Short-term Memory",
+      "abbr": "",
+      "hindi": "अल्पकालिक स्मृति",
+      "roman": "alpkaalik smriti",
+      "category": "agents",
+      "simple": "Abhi ki baatcheet yaad rakhना.",
+      "example": "Short-term memory chat ke liye kaam aati hai.",
+      "related": [
+        "Memory",
+        "Context Window"
+      ]
+    },
+    {
+      "term": "Prompt",
+      "abbr": "",
+      "hindi": "प्रॉम्प्ट (निर्देश)",
+      "roman": "prompt",
+      "category": "prompt",
+      "simple": "AI ko diya gaya sawaal ya instruction.",
+      "example": "Achha prompt likhne par achha jawab mila.",
+      "related": [
+        "Prompt Engineering",
+        "LLM",
+        "System Prompt"
+      ]
+    },
+    {
+      "term": "Prompt Engineering",
+      "abbr": "",
+      "hindi": "निर्देश निर्माण कला",
+      "roman": "nirdesh nirmaan kala",
+      "category": "prompt",
+      "simple": "Achhe jawab paane ke liye prompt sahi likhना.",
+      "example": "Prompt engineering se model ke jawab behtar hue.",
+      "related": [
+        "Prompt",
+        "Few-shot Learning",
+        "Chain of Thought"
+      ]
+    },
+    {
+      "term": "System Prompt",
+      "abbr": "",
+      "hindi": "प्रणाली निर्देश",
+      "roman": "pranali nirdesh",
+      "category": "prompt",
+      "simple": "Chatbot ko pehle se diya gaya role aur rules.",
+      "example": "System prompt mein likha ki AI sirf Hindi mein jawab de.",
+      "related": [
+        "Prompt",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "term": "Prompt Template",
+      "abbr": "",
+      "hindi": "प्रॉम्प्ट टेम्पलेट",
+      "roman": "prompt template",
+      "category": "prompt",
+      "simple": "Ready-made prompt ka frame jismein variables bharte hain.",
+      "example": "Prompt template se har customer ke liye email bana.",
+      "related": [
+        "Prompt",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "term": "Chain of Thought",
+      "abbr": "CoT",
+      "hindi": "विचार श्रृंखला",
+      "roman": "vichaar shrinkhala",
+      "category": "prompt",
+      "simple": "Jawab se pehle kadam-dar-kadam sochना.",
+      "example": "Chain of thought se math ka jawab sahi aaya.",
+      "related": [
+        "Prompt Engineering",
+        "Reasoning"
+      ]
+    },
+    {
+      "term": "ReAct",
+      "abbr": "",
+      "hindi": "रिऐक्ट (तर्क-क्रिया)",
+      "roman": "react",
+      "category": "prompt",
+      "simple": "Reason aur action ko sath chalane wali prompting technique.",
+      "example": "ReAct se agent pehle sochा, phir tool chalaya.",
+      "related": [
+        "Prompt Engineering",
+        "AI Agent"
+      ]
+    },
+    {
+      "term": "Tree of Thoughts",
+      "abbr": "ToT",
+      "hindi": "विचार वृक्ष",
+      "roman": "vichaar vriksha",
+      "category": "prompt",
+      "simple": "Kai paths explore karke behtar jawab dhoondhना.",
+      "example": "Tree of thoughts se complex puzzle solve hua.",
+      "related": [
+        "Chain of Thought",
+        "Reasoning"
+      ]
+    },
+    {
+      "term": "Self-Consistency",
+      "abbr": "",
+      "hindi": "स्व-संगति",
+      "roman": "sva-sangati",
+      "category": "prompt",
+      "simple": "Kai baar soch kar common jawab nikalना.",
+      "example": "Self-consistency se answer stable raha.",
+      "related": [
+        "Chain of Thought",
+        "Reasoning"
+      ]
+    },
+    {
+      "term": "Temperature",
+      "abbr": "",
+      "hindi": "तापमान (टेम्परेचर)",
+      "roman": "taapmaan",
+      "category": "prompt",
+      "simple": "AI ke jawab mein randomness kitni honi chahiye.",
+      "example": "Temperature 0 par jawab fixed, 1 par creative.",
+      "related": [
+        "Top-k Sampling",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "term": "Top-k Sampling",
+      "abbr": "",
+      "hindi": "शीर्ष-के नमूनाकरण",
+      "roman": "shirsh-k namunakaran",
+      "category": "prompt",
+      "simple": "Sirf top k tokens mein se jawab chunना.",
+      "example": "Top-k 50 rakhne par variety limit hui.",
+      "related": [
+        "Top-p Sampling",
+        "Temperature"
+      ]
+    },
+    {
+      "term": "Top-p Sampling",
+      "abbr": "",
+      "hindi": "शीर्ष-पी नमूनाकरण",
+      "roman": "shirsh-p namunakaran",
+      "category": "prompt",
+      "simple": "Cumulative probability ke top tokens mein se chunना.",
+      "example": "Top-p 0.9 rakhne par natural jawab aaya.",
+      "related": [
+        "Top-k Sampling",
+        "Temperature"
+      ]
+    },
+    {
+      "term": "Beam Search",
+      "abbr": "",
+      "hindi": "बीम खोज",
+      "roman": "beam khoj",
+      "category": "prompt",
+      "simple": "Kai possible answers ko sath rakhkar best chunना.",
+      "example": "Beam search se translation smooth hui.",
+      "related": [
+        "Autoregressive",
+        "Temperature"
+      ]
+    },
+    {
+      "term": "Max Tokens",
+      "abbr": "",
+      "hindi": "अधिकतम टोकन",
+      "roman": "adhikatam token",
+      "category": "prompt",
+      "simple": "Output ki length ki limit.",
+      "example": "Max tokens 200 rakhne par jawab chhota ho gaya.",
+      "related": [
+        "Token",
+        "Context Window"
+      ]
+    },
+    {
+      "term": "Stop Sequence",
+      "abbr": "",
+      "hindi": "विराम श्रृंखला",
+      "roman": "viram shrinkhala",
+      "category": "prompt",
+      "simple": "Jis par AI likhna band kar de.",
+      "example": "Stop sequence daalne par AI ruk gaya.",
+      "related": [
+        "Prompt",
+        "Max Tokens"
+      ]
+    },
+    {
+      "term": "Repetition Penalty",
+      "abbr": "",
+      "hindi": "पुनरावृत्ति दंड",
+      "roman": "punaravrutti dand",
+      "category": "prompt",
+      "simple": "Bar-bar same baat likhne par penalty.",
+      "example": "Repetition penalty se jawab diverse hua.",
+      "related": [
+        "Temperature",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "term": "Role Prompting",
+      "abbr": "",
+      "hindi": "भूमिका निर्देश",
+      "roman": "bhoomika nirdesh",
+      "category": "prompt",
+      "simple": "AI ko ek role diya jata hai jaise teacher ya doctor.",
+      "example": "Role prompting se AI ne simple bhasha mein samjhaya.",
+      "related": [
+        "System Prompt",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "term": "Structured Output",
+      "abbr": "",
+      "hindi": "संरचित आउटपुट",
+      "roman": "sanrachit output",
+      "category": "prompt",
+      "simple": "Jawab ko tay format mein dena, jaise JSON.",
+      "example": "Structured output se code ne seedha JSON mila.",
+      "related": [
+        "JSON Mode",
+        "Function Calling"
+      ]
+    },
+    {
+      "term": "JSON Mode",
+      "abbr": "",
+      "hindi": "जेसन मोड",
+      "roman": "json mode",
+      "category": "prompt",
+      "simple": "AI sirf valid JSON hi likhta hai.",
+      "example": "JSON mode se parsing aasaan ho gayi.",
+      "related": [
+        "Structured Output",
+        "Function Calling"
+      ]
+    },
+    {
+      "term": "Negative Prompting",
+      "abbr": "",
+      "hindi": "नकारात्मक निर्देश",
+      "roman": "nakaaraatmak nirdesh",
+      "category": "prompt",
+      "simple": "AI se batana ki kya nahi karna hai.",
+      "example": "Negative prompt mein likha: bina blur ke.",
+      "related": [
+        "Prompt",
+        "Text-to-Image"
+      ]
+    },
+    {
+      "term": "Delimiter",
+      "abbr": "",
+      "hindi": "सीमांकक",
+      "roman": "seemaankak",
+      "category": "prompt",
+      "simple": "Prompt ke hisson ko alag karne wala chinh.",
+      "example": "### se prompt aur input alag hue.",
+      "related": [
+        "Prompt",
+        "Prompt Template"
+      ]
+    },
+    {
+      "term": "Reasoning",
+      "abbr": "",
+      "hindi": "तर्क (रीज़निंग)",
+      "roman": "tark",
+      "category": "prompt",
+      "simple": "Step-by-step sochkar jawab dena.",
+      "example": "Reasoning model ne pehle sochा, phir answer diya.",
+      "related": [
+        "Chain of Thought",
+        "Tree of Thoughts"
+      ]
+    },
+    {
+      "term": "AI Safety",
+      "abbr": "",
+      "hindi": "एआई सुरक्षा",
+      "roman": "AI suraksha",
+      "category": "safety",
+      "simple": "AI ko nuksaan pahunchane se bachana.",
+      "example": "AI safety research harmful outputs rokti hai.",
+      "related": [
+        "Alignment",
+        "Guardrails",
+        "AI Ethics"
+      ]
+    },
+    {
+      "term": "Alignment",
+      "abbr": "",
+      "hindi": "संरेखण (एलाइनमेंट)",
+      "roman": "sanrekhan",
+      "category": "safety",
+      "simple": "AI ke goals ko insaan ke goals se milana.",
+      "example": "Alignment ke bina AI galat tareeke se kaam kar सकता है.",
+      "related": [
+        "AI Safety",
+        "RLHF",
+        "Constitutional AI"
+      ]
+    },
+    {
+      "term": "AI Ethics",
+      "abbr": "",
+      "hindi": "एआई नीतिशास्त्र",
+      "roman": "AI neetishaastr",
+      "category": "safety",
+      "simple": "AI ko sahi aur galat ke rules.",
+      "example": "AI ethics mein fairness aur privacy aate hain.",
+      "related": [
+        "Fairness",
+        "Responsible AI",
+        "Transparency"
+      ]
+    },
+    {
+      "term": "Fairness",
+      "abbr": "",
+      "hindi": "न्याय्यता (फ़ेयरनेस)",
+      "roman": "nyaayyataa",
+      "category": "safety",
+      "simple": "AI ka sab logon par barabar aur nyaypurn vyavhaar.",
+      "example": "Loan AI ko sab caste ke logon par barabar behave karna chahiye.",
+      "related": [
+        "AI Ethics",
+        "Bias",
+        "Responsible AI"
+      ]
+    },
+    {
+      "term": "Explainability",
+      "abbr": "",
+      "hindi": "व्याख्यायित्व (एक्सप्लेनेबिलिटी)",
+      "roman": "vyakhyaayitva",
+      "category": "safety",
+      "simple": "AI ke faisle kis insaan ko samjha sakte hain.",
+      "example": "Explainability se patient ko pata chala ki AI kyun aisi salah di.",
+      "related": [
+        "Interpretability",
+        "Transparency"
+      ]
+    },
+    {
+      "term": "Interpretability",
+      "abbr": "",
+      "hindi": "अर्थकरता (इंटरप्रिटेबिलिटी)",
+      "roman": "arthakartaa",
+      "category": "safety",
+      "simple": "Technical insaan AI ke andar ka mechanism samajh सकता है.",
+      "example": "Interpretability se model ke andar ka kaam samjha gaya.",
+      "related": [
+        "Explainability",
+        "Transparency"
+      ]
+    },
+    {
+      "term": "Transparency",
+      "abbr": "",
+      "hindi": "पारदर्शिता",
+      "roman": "paardarshita",
+      "category": "safety",
+      "simple": "AI ke kaam aur data ka khula hisaab.",
+      "example": "Transparency se logon ka bharosa bana.",
+      "related": [
+        "Explainability",
+        "Model Card"
+      ]
+    },
+    {
+      "term": "Privacy",
+      "abbr": "",
+      "hindi": "गोपनीयता",
+      "roman": "gopaniyataa",
+      "category": "safety",
+      "simple": "Personal data ki suraksha.",
+      "example": "Privacy ke liye data encrypt kiya gaya.",
+      "related": [
+        "Differential Privacy",
+        "Compliance",
+        "Federated Learning"
+      ]
+    },
+    {
+      "term": "Differential Privacy",
+      "abbr": "",
+      "hindi": "अंतर गोपनीयता",
+      "roman": "antar gopaniyataa",
+      "category": "safety",
+      "simple": "Data se individual pehchan na ho, par pattern mile.",
+      "example": "Differential privacy se survey safe hui.",
+      "related": [
+        "Privacy",
+        "Federated Learning"
+      ]
+    },
+    {
+      "term": "Watermarking",
+      "abbr": "",
+      "hindi": "जलचिह्नन",
+      "roman": "jalchihnan",
+      "category": "safety",
+      "simple": "AI-generated content mein chhupa nishan lagana.",
+      "example": "Watermarking se pata chala ki image AI se bani.",
+      "related": [
+        "Deepfake",
+        "Transparency"
+      ]
+    },
+    {
+      "term": "Deepfake",
+      "abbr": "",
+      "hindi": "डीपफ़ेक",
+      "roman": "deepfake",
+      "category": "safety",
+      "simple": "AI se bani nakli audio/video jisse shakhs aisi baat bolता लगता है.",
+      "example": "Deepfake se actor ki nakli video bani.",
+      "related": [
+        "Synthetic Media",
+        "Watermarking",
+        "Generative AI"
+      ]
+    },
+    {
+      "term": "Synthetic Media",
+      "abbr": "",
+      "hindi": "संश्लेषित मीडिया",
+      "roman": "sansleshit media",
+      "category": "safety",
+      "simple": "AI se bana audio, video ya image.",
+      "example": "Synthetic media se nakli news failai gayi.",
+      "related": [
+        "Deepfake",
+        "Image Generation"
+      ]
+    },
+    {
+      "term": "Guardrails",
+      "abbr": "",
+      "hindi": "रक्षा-रेखाएँ (गार्डरेल)",
+      "roman": "raksha-rekhaen",
+      "category": "safety",
+      "simple": "AI ke kaam aur bolne ki haddi.",
+      "example": "Guardrails ne harmful jawab rok diya.",
+      "related": [
+        "AI Safety",
+        "Jailbreak",
+        "Prompt Injection"
+      ]
+    },
+    {
+      "term": "Red Teaming",
+      "abbr": "",
+      "hindi": "लाल दल परीक्षण",
+      "roman": "laal dal pareekshan",
+      "category": "safety",
+      "simple": "AI ko jaanbujhkar todne ki koshish karna taaki kamzori mile.",
+      "example": "Red teaming se jailbreak attempts mile.",
+      "related": [
+        "AI Safety",
+        "Jailbreak",
+        "Evals"
+      ]
+    },
+    {
+      "term": "Jailbreak",
+      "abbr": "",
+      "hindi": "जेलब्रेक",
+      "roman": "jailbreak",
+      "category": "safety",
+      "simple": "AI ke rules todkar usse galat kaam karwana.",
+      "example": "Jailbreak prompt se AI ne restricted jawab diya.",
+      "related": [
+        "Guardrails",
+        "Prompt Injection",
+        "Red Teaming"
+      ]
+    },
+    {
+      "term": "Prompt Injection",
+      "abbr": "",
+      "hindi": "प्रॉम्प्ट आघात",
+      "roman": "prompt aghaat",
+      "category": "safety",
+      "simple": "Gupta instructions daalkar AI ko mislead karna.",
+      "example": "Prompt injection se AI ne system prompt reveal kar diya.",
+      "related": [
+        "Guardrails",
+        "Jailbreak",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Adversarial Attack",
+      "abbr": "",
+      "hindi": "विरोधी हमला",
+      "roman": "virodhi hamla",
+      "category": "safety",
+      "simple": "Dhyanse bana input diya jisse model galti kare.",
+      "example": "Adversarial attack se stop sign ko speed sign samajh liya.",
+      "related": [
+        "Adversarial Example",
+        "Robustness"
+      ]
+    },
+    {
+      "term": "Adversarial Example",
+      "abbr": "",
+      "hindi": "विरोधी उदाहरण",
+      "roman": "virodhi udaaharan",
+      "category": "safety",
+      "simple": "Aisa input jo model ko pakadता है.",
+      "example": "Panda image mein chhupa noise model ko confuse kiya.",
+      "related": [
+        "Adversarial Attack",
+        "Robustness"
+      ]
+    },
+    {
+      "term": "Robustness",
+      "abbr": "",
+      "hindi": "दृढ़ता (रोबस्टनेस)",
+      "roman": "drirhataa",
+      "category": "safety",
+      "simple": "Ajeeb inputs par bhi model sahi rahe.",
+      "example": "Robustness ke bina model aasaani se fail ho jaata hai.",
+      "related": [
+        "Adversarial Attack",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Data Poisoning",
+      "abbr": "",
+      "hindi": "दत्तांश विषाक्तन",
+      "roman": "dattaansh vishaktikaran",
+      "category": "safety",
+      "simple": "Training data mein chhupa kar galti phelwana.",
+      "example": "Data poisoning se model galat shabd gale लगाता.",
+      "related": [
+        "AI Safety",
+        "Data Quality"
+      ]
+    },
+    {
+      "term": "Model Inversion",
+      "abbr": "",
+      "hindi": "मॉडल उलटाव",
+      "roman": "model ultaav",
+      "category": "safety",
+      "simple": "Model se uske training data ke baare mein jaankari nikalना.",
+      "example": "Model inversion se private data leak hone ka khatra tha.",
+      "related": [
+        "Privacy",
+        "Membership Inference"
+      ]
+    },
+    {
+      "term": "Membership Inference",
+      "abbr": "",
+      "hindi": "सदस्यता अनुमान",
+      "roman": "sadasyaata anumaan",
+      "category": "safety",
+      "simple": "Pata karna ki koi data model train hua tha ya nahi.",
+      "example": "Membership inference se data leak ka khatra pata chala.",
+      "related": [
+        "Model Inversion",
+        "Privacy"
+      ]
+    },
+    {
+      "term": "AI Act",
+      "abbr": "",
+      "hindi": "एआई अधिनियम",
+      "roman": "AI adhiniyam",
+      "category": "safety",
+      "simple": "EU ka AI regulate karne wala kanoon.",
+      "example": "AI Act ke hisaab se risk categories tay hain.",
+      "related": [
+        "Compliance",
+        "Responsible AI"
+      ]
+    },
+    {
+      "term": "Responsible AI",
+      "abbr": "",
+      "hindi": "उत्तरदायी एआई",
+      "roman": "uttardaayee AI",
+      "category": "safety",
+      "simple": "AI ko fair, safe aur transparent banane ka adarsh.",
+      "example": "Company ne responsible AI policy banayi.",
+      "related": [
+        "AI Ethics",
+        "Fairness",
+        "Transparency"
+      ]
+    },
+    {
+      "term": "Compliance",
+      "abbr": "",
+      "hindi": "नियमों का पालन (कम्प्लायंस)",
+      "roman": "niyamon ka paalan",
+      "category": "safety",
+      "simple": "Kanoon aur rules ka paalan karna.",
+      "example": "Compliance ke liye data records rakhe jate hain.",
+      "related": [
+        "AI Act",
+        "Data Governance"
+      ]
+    },
+    {
+      "term": "Dual Use",
+      "abbr": "",
+      "hindi": "द्वि-उपयोगी",
+      "roman": "dvi-upyogi",
+      "category": "safety",
+      "simple": "Woh AI jo fayde aur nuksaan dono ke liye use ho.",
+      "example": "Code generation AI dual use hai.",
+      "related": [
+        "AI Safety",
+        "Existential Risk"
+      ]
+    },
+    {
+      "term": "Existential Risk",
+      "abbr": "x-risk",
+      "hindi": "अस्तित्व जोखिम",
+      "roman": "astitva jokhim",
+      "category": "safety",
+      "simple": "AI se insaniyat ke liye bada khatra.",
+      "example": "x-risk par researchers chintit hain.",
+      "related": [
+        "Superintelligence",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Kill Switch",
+      "abbr": "",
+      "hindi": "मृत्यु-स्विच",
+      "roman": "mrityu-switch",
+      "category": "safety",
+      "simple": "AI ko emergency mein band karne ka switch.",
+      "example": "Kill switch se out-of-control AI rok di gaya.",
+      "related": [
+        "AI Safety",
+        "Containment"
+      ]
+    },
+    {
+      "term": "Containment",
+      "abbr": "",
+      "hindi": "परिरोध",
+      "roman": "parirodh",
+      "category": "safety",
+      "simple": "AI ko controlled environment mein rakhना.",
+      "example": "Containment ke bina AI ko test khatarnak hai.",
+      "related": [
+        "Kill Switch",
+        "AI Safety"
+      ]
+    },
+    {
+      "term": "Evals",
+      "abbr": "",
+      "hindi": "मूल्यांकन (ईवल्स)",
+      "roman": "mulyaankan",
+      "category": "safety",
+      "simple": "AI ke jawabों की systematic जाँच.",
+      "example": "Evals se pata chala ki 100 mein 92 jawab sahi the.",
+      "related": [
+        "Benchmark",
+        "Red Teaming",
+        "Monitoring"
+      ]
+    },
+    {
+      "term": "Benchmark",
+      "abbr": "",
+      "hindi": "मानक परीक्षण (बेंचमार्क)",
+      "roman": "maanak pareekshan",
+      "category": "safety",
+      "simple": "Models ki comparison ke liye tay tests.",
+      "example": "MMLU ek popular benchmark hai.",
+      "related": [
+        "Evals",
+        "Evaluation",
+        "Baseline"
+      ]
+    },
+    {
+      "term": "Evaluation",
+      "abbr": "",
+      "hindi": "मूल्यांकन",
+      "roman": "mulyaankan",
+      "category": "safety",
+      "simple": "Model ki quality measure karna.",
+      "example": "Evaluation ke bina model launch nahi hota.",
+      "related": [
+        "Benchmark",
+        "Evals",
+        "Test Data"
+      ]
+    },
+    {
+      "term": "Generative AI",
+      "abbr": "GenAI",
+      "hindi": "सृजनात्मक एआई",
+      "roman": "srijanatmak AI",
+      "category": "emerging",
+      "simple": "Naya text, image, code ya audio banane wala AI.",
+      "example": "ChatGPT aur Midjourney generative AI hain.",
+      "related": [
+        "LLM",
+        "Image Generation",
+        "Diffusion Model"
+      ]
+    },
+    {
+      "term": "Scaling Laws",
+      "abbr": "",
+      "hindi": "विस्तार नियम",
+      "roman": "vistar niyam",
+      "category": "emerging",
+      "simple": "Model, data aur compute badhane se performance predictably badhti hai.",
+      "example": "Scaling laws ne bataya ki bada model behtar hoga.",
+      "related": [
+        "Compute",
+        "Foundation Model"
+      ]
+    },
+    {
+      "term": "Emergent Abilities",
+      "abbr": "",
+      "hindi": "उभरती क्षमताएँ",
+      "roman": "ubharti kshamtaen",
+      "category": "emerging",
+      "simple": "Bade models mein achanak naye kaam aa jaate hain.",
+      "example": "Emergent abilities chhote models mein nahi dikhi.",
+      "related": [
+        "Scaling Laws",
+        "LLM"
+      ]
+    },
+    {
+      "term": "Open Source",
+      "abbr": "",
+      "hindi": "मुक्त स्रोत",
+      "roman": "mukt srot",
+      "category": "emerging",
+      "simple": "Code jo sab dekh aur use kar सकते हैं.",
+      "example": "LLaMA open source model hai.",
+      "related": [
+        "Open Weights",
+        "Hugging Face"
+      ]
+    },
+    {
+      "term": "Open Weights",
+      "abbr": "",
+      "hindi": "मुक्त वज़न",
+      "roman": "mukt vazan",
+      "category": "emerging",
+      "simple": "Model ke weights freely available.",
+      "example": "Open weights se log khud model chala sakte hain.",
+      "related": [
+        "Open Source",
+        "LLM"
+      ]
+    },
+    {
+      "term": "Proprietary",
+      "abbr": "",
+      "hindi": "स्वामित्वपूर्ण",
+      "roman": "svaamitvapurn",
+      "category": "emerging",
+      "simple": "Company ke paas copyrighted, khula nahi.",
+      "example": "GPT-4 proprietary model hai.",
+      "related": [
+        "Open Source",
+        "API"
+      ]
+    },
+    {
+      "term": "API Key",
+      "abbr": "",
+      "hindi": "एपीआई कुंजी",
+      "roman": "api kunjii",
+      "category": "emerging",
+      "simple": "API use karne ka secret password.",
+      "example": "API key bina bill nahi katता.",
+      "related": [
+        "API",
+        "Token Cost"
+      ]
+    },
+    {
+      "term": "Rate Limit",
+      "abbr": "",
+      "hindi": "दर सीमा",
+      "roman": "dar seemaa",
+      "category": "emerging",
+      "simple": "Ek samay mein kitne requests allowed hain.",
+      "example": "Rate limit khatam ho gayi, thodi der ruko.",
+      "related": [
+        "API",
+        "Token Cost"
+      ]
+    },
+    {
+      "term": "Token Cost",
+      "abbr": "",
+      "hindi": "टोकन लागत",
+      "roman": "token lagat",
+      "category": "emerging",
+      "simple": "AI use karne ka paisa jo tokens par hota hai.",
+      "example": "Token cost se andaza lagaya ki project kitna kharcha karega.",
+      "related": [
+        "Token",
+        "API",
+        "Rate Limit"
+      ]
+    },
+    {
+      "term": "No-code AI",
+      "abbr": "",
+      "hindi": "नो-कोड एआई",
+      "roman": "no-code AI",
+      "category": "emerging",
+      "simple": "Bina code likhe AI apps banana.",
+      "example": "No-code AI se chatbot bana liya.",
+      "related": [
+        "Low-code",
+        "Generative AI"
+      ]
+    },
+    {
+      "term": "Low-code",
+      "abbr": "",
+      "hindi": "लो-कोड",
+      "roman": "low-code",
+      "category": "emerging",
+      "simple": "Kam code likhkar apps banana.",
+      "example": "Low-code platform se app banaya.",
+      "related": [
+        "No-code AI",
+        "Automation"
+      ]
+    },
+    {
+      "term": "Python",
+      "abbr": "",
+      "hindi": "पायथन",
+      "roman": "python",
+      "category": "mlops",
+      "simple": "AI aur ML ki sabse popular programming language.",
+      "example": "Neural network Python mein likha gaya.",
+      "related": [
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn",
+        "NumPy"
+      ]
+    },
+    {
+      "term": "Hyperparameter",
+      "abbr": "",
+      "hindi": "अति-मापदंड (हाइपरपैरामीटर)",
+      "roman": "ati-maapadand",
+      "category": "ml",
+      "simple": "Training se pehle tay kiye jaane wale settings, jaise learning rate.",
+      "example": "Hyperparameter tune karne se accuracy badhi.",
+      "related": [
+        "Learning Rate",
+        "Experiment Tracking",
+        "Neural Architecture Search"
+      ]
+    },
+    {
+      "term": "Edge AI",
+      "abbr": "",
+      "hindi": "किनारा एआई (एज एआई)",
+      "roman": "kinara AI",
+      "category": "emerging",
+      "simple": "AI directly device (phone, camera) par chalti hai, cloud par nahi.",
+      "example": "Phone ka face unlock Edge AI use karta hai.",
+      "related": [
+        "Model Compression",
+        "Quantization",
+        "Neuromorphic Computing"
+      ]
+    },
+    {
+      "term": "Internet of Things",
+      "abbr": "IoT",
+      "hindi": "चीज़ों का इंटरनेट",
+      "roman": "cheezon ka internet",
+      "category": "emerging",
+      "simple": "Sensors aur devices ka network jo data bhejता रहता है.",
+      "example": "Ghar ke smart devices IoT se jude hain.",
+      "related": [
+        "Digital Twin",
+        "Edge AI",
+        "Data Pipeline"
+      ]
+    },
+    {
+      "term": "Class Imbalance",
+      "abbr": "",
+      "hindi": "वर्ग असंतुलन",
+      "roman": "varg asantulan",
+      "category": "ml",
+      "simple": "Ek class ka data bahut zyada, doosri kam.",
+      "example": "Fraud data mein class imbalance hota hai.",
+      "related": [
+        "Imbalanced Data",
+        "Resampling",
+        "Anomaly Detection"
+      ]
+    },
+    {
+      "term": "Resampling",
+      "abbr": "",
+      "hindi": "पुनर्नमूनाकरण",
+      "roman": "punarnamunakaran",
+      "category": "ml",
+      "simple": "Data ko dobara sample karke classes balance karna.",
+      "example": "Resampling se minority class badhaya gaya.",
+      "related": [
+        "Class Imbalance",
+        "Imbalanced Data"
+      ]
+    },
+    {
+      "term": "Kernel Trick",
+      "abbr": "",
+      "hindi": "कर्नेल चाल",
+      "roman": "kernel chaal",
+      "category": "ml",
+      "simple": "Data ko bina badle high dimension mein linear banana.",
+      "example": "Kernel trick se complex data separate hui.",
+      "related": [
+        "Support Vector Machine",
+        "Kernel"
+      ]
+    },
+    {
+      "term": "Dendrogram",
+      "abbr": "",
+      "hindi": "डेंड्रोग्राम (वृक्ष-चित्र)",
+      "roman": "dendrogram",
+      "category": "ml",
+      "simple": "Hierarchical clustering ka tree diagram.",
+      "example": "Dendrogram se clusters ka structure dikha.",
+      "related": [
+        "Hierarchical Clustering",
+        "Clustering"
+      ]
+    },
+    {
+      "term": "Fraud Detection",
+      "abbr": "",
+      "hindi": "धोखाधड़ी पहचान",
+      "roman": "dhokhadhadi pahchan",
+      "category": "ml",
+      "simple": "Nakli transactions aur galt activity pakadना.",
+      "example": "Fraud detection se credit card fraud roka gaya.",
+      "related": [
+        "Anomaly Detection",
+        "Classification"
+      ]
+    },
+    {
+      "term": "Time Series Analysis",
+      "abbr": "",
+      "hindi": "समय श्रृंखला विश्लेषण",
+      "roman": "samay shrinkhala vishleshan",
+      "category": "ml",
+      "simple": "Samay ke data ke pattern aur trend samajhना.",
+      "example": "Time series analysis se bikri ka trend samjha.",
+      "related": [
+        "Time Series",
+        "Forecasting",
+        "Regression"
+      ]
+    },
+    {
+      "term": "Sequence",
+      "abbr": "",
+      "hindi": "अनुक्रम (सीक्वेंस)",
+      "roman": "anukram",
+      "category": "dl",
+      "simple": "Ek tay order mein aane wali cheezein, jaise shabd ya numbers.",
+      "example": "Sentence ek sequence of words hai.",
+      "related": [
+        "Recurrent Neural Network",
+        "Transformer",
+        "Token"
+      ]
+    },
+    {
+      "term": "Language Model",
+      "abbr": "",
+      "hindi": "भाषा मॉडल",
+      "roman": "bhasha model",
+      "category": "nlp",
+      "simple": "Text predict karne wala model.",
+      "example": "Language model agla shabd tay karta hai.",
+      "related": [
+        "Large Language Model",
+        "Next Token Prediction",
+        "GPT"
+      ]
+    },
+    {
+      "term": "Graph",
+      "abbr": "",
+      "hindi": "ग्राफ़ (आरेख)",
+      "roman": "graph",
+      "category": "data",
+      "simple": "Nodes aur edges se bana network.",
+      "example": "Social network ek graph hai.",
+      "related": [
+        "Knowledge Graph",
+        "Graph Neural Network"
+      ]
+    },
+    {
+      "term": "Real-time Processing",
+      "abbr": "",
+      "hindi": "वास्तविक समय प्रसंस्करण",
+      "roman": "vastavik samay prasanskaran",
+      "category": "mlops",
+      "simple": "Foran, turant result dena.",
+      "example": "Live camera mein real-time object detection hua.",
+      "related": [
+        "Latency",
+        "YOLO",
+        "Edge AI"
+      ]
+    },
+    {
+      "term": "Data Analysis",
+      "abbr": "",
+      "hindi": "डेटा विश्लेषण",
+      "roman": "data vishleshan",
+      "category": "data",
+      "simple": "Data ko samajhkar nateeje nikalना.",
+      "example": "Data analysis se sales ki pattern mili.",
+      "related": [
+        "Data Science",
+        "Exploratory Data Analysis",
+        "Statistics"
+      ]
+    },
+    {
+      "term": "Association Rule",
+      "abbr": "",
+      "hindi": "सहसंबंध नियम",
+      "roman": "sahasambandh niyam",
+      "category": "data",
+      "simple": "Agar X kare to Y hone ka pattern.",
+      "example": "Association rule se pata chala: chips khareedne wale soda bhi khareedte hain.",
+      "related": [
+        "Data Mining",
+        "Recommendation System"
+      ]
+    },
+    {
+      "term": "Similarity",
+      "abbr": "",
+      "hindi": "समानता",
+      "roman": "samaanta",
+      "category": "math",
+      "simple": "Do cheezein kitni milती-जुलती hain.",
+      "example": "Similarity se related documents mile.",
+      "related": [
+        "Cosine Similarity",
+        "Jaccard Index",
+        "Embedding"
+      ]
+    },
+    {
+      "term": "Information Gain",
+      "abbr": "",
+      "hindi": "सूचना लाभ",
+      "roman": "soochana labh",
+      "category": "math",
+      "simple": "Split karne se kitni uncertainty kam hui.",
+      "example": "Information gain se best feature chuna gaya.",
+      "related": [
+        "Decision Tree",
+        "Entropy",
+        "Feature Selection"
+      ]
+    },
+    {
+      "term": "Google Colab",
+      "abbr": "Colab",
+      "hindi": "कोलैब",
+      "roman": "colab",
+      "category": "mlops",
+      "simple": "Browser mein chalta free notebook platform, GPU ke saath.",
+      "example": "Colab par model train kiya.",
+      "related": [
+        "Jupyter Notebook",
+        "Python",
+        "GPU"
+      ]
+    },
+    {
+      "term": "Bias",
+      "abbr": "",
+      "hindi": "पूर्वाग्रह",
+      "roman": "poorvagrah",
+      "category": "ml",
+      "simple": "Model ka ek taraf jhukna ya unfair vyavhaar.",
+      "example": "Data mein bias ho to model bhi unfair ho jaata hai.",
+      "related": [
+        "Statistical Bias",
+        "Fairness",
+        "Bias Term"
+      ]
+    }
+  ]
+}
