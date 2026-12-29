@@ -1,5 +1,7 @@
 # 📘 AI ShabdKosh — एआई शब्दकोश
 
+Live app: https://ai-dictionary.streamlit.app/
+
 **English → Hindi dictionary of AI, Machine Learning and Data Science technical terms.**
 A free, open, Streamlit-powered dictionary that translates and explains technical jargon in simple Hindi —
 from core ML terms to the working vocabulary of current AI-safety research papers.
